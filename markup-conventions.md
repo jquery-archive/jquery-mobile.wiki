@@ -1,3 +1,24 @@
+**General page structure** *(todo: classes will move to data- attributes)* :
 
-General page structure:
-
+	<!DOCTYPE html> 
+	<html> 
+		<head> 
+			<title>Page Title</title> 
+			<link rel="stylesheet" type="text/css" href="..." /> 
+			<script type="text/javascript" src="..."></script>
+		</head> 
+		<body> 
+			<div data-role="page">
+				<div class="ui-header">
+					<h1>Page Title</h1>
+					<a href="index.html" class="ui-back" data-icon="arrow-l">Home</a>
+				</div>
+				<div class="ui-content">
+					...
+				</div>
+				<div class="ui-footer">
+					...
+				</div>
+			</div>
+		</body>
+	</html>
