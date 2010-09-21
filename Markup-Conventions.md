@@ -9,14 +9,14 @@
 		</head> 
 		<body> 
 			<div data-role="page">
-				<div class="ui-header">
+				<div data-role="header">
 					<h1>Page Title</h1>
 					<a href="index.html" class="ui-back" data-icon="arrow-l">Home</a>
 				</div>
-				<div class="ui-content">
+				<div data-role="content">
 					...
 				</div>
-				<div class="ui-footer">
+				<div data-role="footer">
 					...
 				</div>
 			</div>
