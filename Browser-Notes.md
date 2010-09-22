@@ -1,6 +1,6 @@
 ## Overview
 
-This page contains notes on the various problems, tips, and tricks that developers on the project should be aware of.
+This page contains notes on the various problems, tips, and tricks that exist for the mobile platforms we are targeting.
 
 ## Mobile WebKit
 
