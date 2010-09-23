@@ -30,4 +30,4 @@ Bugs
     * Can't synchronize hardware accelerated and non-accelerated transitions.
         * Hardware accelerated transitions run on a different clock than non-hardware accelerated transitions so even they are both triggered at the same time and have the same duration, the hardware accelerated transition will finish before the non-accelerated transition.
 
-    * A hardware accelerated transition for an element sometimes causes other elements, with hardware accelerated transitions, to go blank while it is animating.
+    * Running a hardware accelerated transition for an element sometimes causes other elements, with hardware accelerated transitions and after it in the flow/document, to go blank while it is animating.
