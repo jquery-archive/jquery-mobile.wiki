@@ -18,3 +18,10 @@ Operating System: Apple iOS 3.x/4.x
 * If you animate the opacity and 2d transform properties via JS, they are not hardware accelerated.
 * If you use 3d transforms, hardware acceleration will be used, even if animated via JS.
     * We need to be careful with transform animations since the items being animated are cached in memory.
+
+Bugs
+
+* iPads (1st Generation) running iOS 3.2
+    * Elements that have their positions animated via a translate() transition will flicker in the upper left corner of the browser window, even though they are located elsewhere on the page.
+    * Elements that have been animated with a transform, such as translate, will flicker badly if anything inside them is animated via JS.
+        * See this [[example|http://webpro.host.adobe.com/people/jblas/momentum/momentum-scroller-sample-04.html]].
