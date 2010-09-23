@@ -33,3 +33,11 @@ Bugs
     * Running a hardware accelerated transition for an element sometimes causes other elements, with hardware accelerated transitions and after it in the flow/document, to go blank while it is animating.
 
     * Transitions that trigger a layout, for example changing the height of something in the flow, can be very choppy on iPods and iPads. How bad it is really depends on the amount of content after the item transitioning.
+
+### Click Delay
+
+On iDevices, not sure of other mobile webkit implementations, there is a 300 ms pause between the time you tap on a link or element with an onClick handler, and the time the onClick event is actually dispatched. There is no delay experienced when tracking the touch events. Some folks have resorted to tracking touch events and then manually firing off click events in a timely manner:
+
+[[http://cubiq.org/remove-onclick-delay-on-webkit-for-iphone]]
+
+But you may have to add a hack to disable the OS delayed onclick event that occurs after you've manually fired off an onclick event.
