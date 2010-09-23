@@ -54,3 +54,17 @@ Some examples:
 
 * [[iScroll|http://code.google.com/p/iscroll-js/]]
 * [[http://www.macresearch.org/dynamics-scrolling]]
+
+### Proprietary CSS Properties
+
+* -webkit-touch-callout
+    * On iPhone OS, when you touch and hold a touch target such as a link, Safari displays a callout containing information about the link. You may need to use this proprietary CSS property to disable that behavior. The current allowable values are none and inherit.
+
+* -webkit-text-size-adjust: none;
+    * Prevents webkit from resizing text to fit.
+
+* -webkit-tap-highlight-color: rgba(0,0,0,0);
+    * On iPhone OS, when you click on an element that has an onclick handler on it, the OS will draw a hilighted box over the element while you have your finger down. Setting the alpha of the -webkit-tap-hilight-color property to zero makes this hilighted box invisible.
+
+* -webkit-user-select: none;
+    * Prevents selection of content. Valid values include 'none' and 'text' */ 
