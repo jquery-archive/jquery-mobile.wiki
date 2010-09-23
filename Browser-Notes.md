@@ -25,3 +25,7 @@ Bugs
     * Elements that have their positions animated via a translate() transition will flicker in the upper left corner of the browser window, even though they are located elsewhere on the page.
     * Elements that have been animated with a transform, such as translate, will flicker badly if anything inside them is animated via JS.
         * See this [[example|http://webpro.host.adobe.com/people/jblas/momentum/momentum-scroller-sample-04.html]].
+
+* iDevices running iOS 3.x/4.x
+    * Can't synchronize hardware accelerated and non-accelerated transitions.
+        * Hardware accelerated transitions run on a different clock than non-hardware accelerated transitions so even they are both triggered at the same time and have the same duration, the hardware accelerated transition will finish before the non-accelerated transition.
