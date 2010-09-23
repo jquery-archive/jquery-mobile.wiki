@@ -53,6 +53,7 @@ Some developers have resorted to simulating the momentum scrolling via JS and in
 Some examples:
 
 * [[iScroll|http://code.google.com/p/iscroll-js/]]
+* [[TouchScroll|http://uxebu.com/blog/2010/04/27/touchscroll-a-scrolling-layer-for-webkit-mobile/]]
 * [[http://www.macresearch.org/dynamics-scrolling]]
 
 ### Proprietary CSS Properties
