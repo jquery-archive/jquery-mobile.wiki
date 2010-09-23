@@ -32,6 +32,8 @@ This page contains notes on the various problems, tips, and tricks that exist fo
 
     * Transitions that trigger a layout, for example changing the height of something in the flow, can be very choppy on iPods and iPads. How bad it is really depends on the amount of content after the item transitioning.
 
+    * Can't transition from a fixed width or height CSS property to "auto". The Transition code treats "auto" as zero so during the transition the width/height property will transition from the fixed size, down to zero, and then snap open to fit all of its content.
+
 ### Click Delay
 
 #### Safari (iOS 3.x/4.x)
