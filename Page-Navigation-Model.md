@@ -66,7 +66,10 @@ Under certain conditions, normal http requests will be used instead of Ajax requ
 * note: we should probably add a custom attribute like data-request-type="http"
 
 ## Form submissions
-to-do: document how ajaxform plugin works here...
+When using the ajaxform plugin, form submissions can be automated through Ajax requests, and the results can either be appended into the existing page, or injected into a new page, causing a transition. In the case of the former, the "content" div of the current page will be replaced by the "content" div in the server's response HTML. 
+
+As is the case with 
+
 
 ## Known limitations
 The non-standard environment created by jQuery Mobile's page navigation model introduces some conditions for which you should be aware when building pages:
@@ -77,5 +80,6 @@ The non-standard environment created by jQuery Mobile's page navigation model in
 
 * Conversely, any non-unique assets (those used site-wide) should be referenced in the ```<head>``` section of an HTML document, or at the very least, outside of the "page" element, to prevent running scripts more than once.
 
+* The "ui-page" key name used in sub-hash url references can be set to any value you'd like, so as to blend into your URL structure. This value is stored in ```jQuery.mobile.subPageUrlKey```.
  
 
