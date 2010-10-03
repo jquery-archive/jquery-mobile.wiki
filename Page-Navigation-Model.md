@@ -1,6 +1,6 @@
 jQuery Mobile is designed to work with simple page linking conventions. Essentially, just link up your pages and assets as you normally would and jQuery Mobile will automatically handle page requests in a single-page model, using Ajax when possible, and when not possible -- such as a non-same-domain url,  or if specified using certain attributes on the link -- using a normal http request.
 
-The goal of this model is to allow developers to create websites using best practices where ordinary links will "just work" within our system, without having to do any special configuration.
+The goal of this model is to allow developers to create websites using best practices where ordinary links will "just work" without any special configuration, while creating a rich, native-like experience that can't be achieved with standard HTTP requests.
 
 That said, here's what's going on internally...
 
