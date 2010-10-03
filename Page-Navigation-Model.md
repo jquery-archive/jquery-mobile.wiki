@@ -1,3 +1,9 @@
+jQuery Mobile is designed to work with simple page linking conventions. Essentially, link between pages as you normally would and jQuery Mobile will handle page requests in a single-page-app model using Ajax, when possible (and when not possible (such as a non-same-domain url), or if specified using certain attributes on the link, it'll use a normal http request).
+
+The goal of this model is that links and bookmarks will "just work" without having to do any special configuration.
+
+That said, here's what's going on internally.
+
 All navigation within jQuery mobile is based on changes in location.hash, and whenever possible, new page requests are made via Ajax, with smooth transitions between them.
 
 Hash values are always normalized as full paths relative to the URL of the first real page visited.  The hash is always maintained as a valid URL, so any "page" in jQuery mobile can be bookmarked or referenced in a link.
