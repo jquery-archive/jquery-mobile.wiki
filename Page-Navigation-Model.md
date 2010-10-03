@@ -29,10 +29,13 @@ When a page is requested, jQuery Mobile knows to split the URL at "&ui-page" and
 
 *Note that the ID of the element contains the full URL path, not just the portion after &ui-page=. This allows jQuery Mobile to use a single consistent mechanism that matches URLs to page IDs.*
 
-## When Ajax navigation is not used
+## Cases when Ajax navigation will not be used
 Under certain conditions, normal http requests will be used instead of Ajax requests. One case where this is true is when linking to pages on external websites. You can also specify that a normal http request be made through the following link attributes:
+
 * rel=external
+
 * target (with any value, such as "_blank")
+
 * note: we should probably add a custom attribute like data-request-type="http"
 
 ## Form submissions
@@ -40,7 +43,9 @@ to-do: document how ajaxform plugin works here...
 
 ## Known limitations
 The non-standard environment created by jQuery Mobile's page navigation model introduces some conditions for which you should be aware when building pages:
+
 * When linking to directories, without a filename url, (such as href="typesofcats/" instead of href="typesofcats/index.html"), you must provide a trailing slash. This is because jQuery Mobile assumes the section after the last "/" character in a url is a filename, and it will remove that section when creating base urls from which future pages will be referenced.
+
 * Any unique assets referenced by pages in a jQuery Mobile-driven site should be placed inside the "page" element (the element with a data-role attribute of "page"). For example, links to styles and scripts that are specific to a particular page should be referenced inside that div.
 
  
