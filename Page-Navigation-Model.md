@@ -1,13 +1,20 @@
-jQuery Mobile is designed to work with simple page linking conventions. Essentially, just link up your pages and assets as you normally would and jQuery Mobile will automatically handle page requests in a single-page model using Ajax, when possible (when not possible -- such as a non-same-domain url,  or if specified using certain attributes on the link -- it'll use a normal http request).
+jQuery Mobile is designed to work with simple page linking conventions. Essentially, just link up your pages and assets as you normally would and jQuery Mobile will automatically handle page requests in a single-page model, using Ajax when possible, and when not possible -- such as a non-same-domain url,  or if specified using certain attributes on the link -- using a normal http request.
 
-The goal of this model is that links and bookmarks will "just work" without having to do any special configuration.
+The goal of this model is to allow developers to create websites using best practices where ordinary links will "just work" within our system, without having to do any special configuration.
 
 That said, here's what's going on internally...
 
-# jQuery Mobile's hash-based Ajax navigation
-All navigation within jQuery mobile is based on changes in location.hash, and whenever possible, new page requests are made via Ajax, with smooth transitions between them.
+## jQuery Mobile's "page" concept
+A "page" in jQuery Mobile consists of an element (usually a div) with a ```data-role``` attribute set to ```"page"```. Within that "page", the markup can be entirely free-form, but generally, the immediate children of a "page" tend to be divs with roles of ```"header"```, ```"content"```, and ```"footer"```, each of which contain markup that constitutes the content of a particular page, including common markup, forms, and custom jQuery Mobile widgets.
 
-Hash values are always normalized as full paths relative to the URL of the first real page visited.  The hash is always maintained as a valid URL, so any "page" in jQuery mobile can be bookmarked or referenced in a link.
+The basic workflow with page loading is as follows: first, a page is requested with a normal HTTP request, and subsequent "pages" are then requested and injected into that page's DOM. Because of this, the DOM may have a number of "pages" in it at a time, each of which can be re-visited by linking to their ID attribute.
+
+When a url is requested, there may be one or more "pages" in the response, but only the first one will be shown. The advantage of storing more than one "page" is that it allows you to pre-fetch static pages that are likely to be visited.
+
+## jQuery Mobile's hash-based Ajax navigation
+All navigation within jQuery Mobile is based on changes in location.hash. Whenever possible, hash changes will trigger a smooth transitions between the current "page" and another that is either already present in the DOM, or is automatically loaded via Ajax.
+
+Hash values created by jQuery Mobile are always normalized as full paths relative to the URL of the first "real" page that was loaded.  The hash is always maintained as a valid URL, so any "page" in jQuery mobile can be bookmarked or referenced in a link.
 
 In general, hash changes are created whenever a link is clicked  in jQuery mobile. Once clicked, jQuery mobile will make sure the link is referencing a local URL, and if so, it'll prevent the link's default click behavior from occurring, and set the location.hash to the value of the link's href attribute. However, before it can set the hash value, jQuery mobile must apply logic to convert a relative path into a full absolute path from the page that was initially loaded, because all Ajax requests are made relative to that initial page.
 
