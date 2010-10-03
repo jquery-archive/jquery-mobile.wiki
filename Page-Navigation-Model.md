@@ -38,7 +38,11 @@ jQuery Mobile core contains 3 internal functions for manipulating a base url to 
 * resetBaseURL: sets the ```<base>``` element's ```href``` attribute to ```location.pathname``` (the relative path of the initially-http-requested page).
 
 These are called at certain times during page requests and transitions:
-to-do - document the times these functions are called, at a high level
+On DOM ready, during the initial page load, a ```<base>``` element is created and appended to the ```<head>``` of the page. Immediately after that, ```resetBaseURL()``` is called to set the ```<base>``` element's href to ```location.pathname```. 
+
+Whenever a link with a relative URL is clicked, the location.hash is set to that link's href value, prefixed with the value of ```getBaseURL()```, which creates a full path to that file, relative to the document.
+
+Changing the hash value triggers our hashchange event handler, which first calls ```resetBaseURL()```, allowing jQuery Mobile to make an Ajax request to the full value of the hash (which is already a full path, requiring no base url). After that request is sent, ```setBaseURL()``` is called, which resets the ```<base>``` element's ```href``` attribute to the value of ```getBaseURL()``` and allows any references to images, stylesheets, and scripts within that page to be requested with a proper base path.
 
 
 ## auto-generated pages and sub-hash urls
@@ -70,6 +74,8 @@ The non-standard environment created by jQuery Mobile's page navigation model in
 * When linking to directories, without a filename url, (such as href="typesofcats/" instead of href="typesofcats/index.html"), you must provide a trailing slash. This is because jQuery Mobile assumes the section after the last "/" character in a url is a filename, and it will remove that section when creating base urls from which future pages will be referenced.
 
 * Any unique assets referenced by pages in a jQuery Mobile-driven site should be placed inside the "page" element (the element with a data-role attribute of "page"). For example, links to styles and scripts that are specific to a particular page should be referenced inside that div.
+
+* Conversely, any non-unique assets (those used site-wide) should be referenced in the ```<head>``` section of an HTML document, or at the very least, outside of the "page" element, to prevent running scripts more than once.
 
  
 
