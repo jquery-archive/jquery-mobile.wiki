@@ -5,7 +5,7 @@
 			* header
 			* content
 			* footer (footers can have a data-id attr to specify footers that should stay visible when transitioning to another page with a footer of the same data-id.)
-			*  **globalnav (to be renamed navlist)
+			*  **navlist
 			*  **listview**
 			*  **dialog**
 			*  **button**
