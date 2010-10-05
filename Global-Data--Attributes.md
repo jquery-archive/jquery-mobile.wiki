@@ -2,10 +2,10 @@
 * **data-role**: used to specify the type of enhanced control a particular element will play. Example: `<ul data-role="listview"...` will create a listview from a list.
 	* **supported roles**:
 		*  **page**
-			* header
-			* content
-			* footer (footers can have a data-id attr to specify footers that should stay visible when transitioning to another page with a footer of the same data-id.)
-			*  **navlist
+			* **header**
+			* **content**
+			* **footer** (note: footers can have a data-id attr to specify footers that should stay visible when transitioning to another page with a footer of the same data-id.)
+			*  **navlist**
 			*  **listview**
 			*  **dialog**
 			*  **button**
