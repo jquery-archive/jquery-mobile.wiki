@@ -50,21 +50,33 @@ The ```header``` div is the optional bar at the top of the page and usually cont
 	</div>
 ```
 
-By default, the header will be styled with the "a" color swatch from your theme which is black in the default theme because this bar is the top level in the visual hierarchy.To set the header color to any bar color in your theme, add the ```data-theme``` attribute and specify the letter of the theme swatch (a, b, c, etc.) you'd like. For example, this will set the bar to blue (b):
+By default, the header will be styled with the "a" color swatch (black in the default theme) because the header bar is normally primary in the visual hierarchy of a page. To set the header color to a different color in your theme, add the ```data-theme``` attribute and specify the letter of the theme swatch (a, b, c, etc.) and the framework will apply the correct theme classes. For example, this attribute will set the bar to swatch "b" (blue in the default theme):
 
 		<div data-role="header" data-theme="b">
 			<h1>Page Title</h1>
 		</div>
 
-Up to 2 buttons can be added to the header bar and each must be an anchor element that points to a valid URI. To place a button to the left of the title text -- DO WHAT? -- and to place one to the right -- DO WHAT? --. Buttons have a few styling options accessed through ``data-``` option attributes:
-* **data-icon** - specifies what icon to display: arrow-u, arrow-d, arrow-l (LINK TO AVAILABLE ICON CLASS REFERENCE)
-* **data-icon-pos** - position of the icon inside the button: left (default) or right
+Up to 2 buttons can be added to the header bar and each must be an anchor element that points to a valid URI. To place a button to the left of the title text -- DO WHAT? -- and to place one to the right -- DO WHAT? --. 
 
 ```html
 	<div data-role="page">
 		<div data-role="header">
 			<h1>Page Title</h1>
 			<a href="index.html" class="ui-back" data-icon="arrow-l">Home</a>
+		</div>
+	</div>
+```
+Buttons will adjust their width to fit the text length and have a few styling options accessed through ``data-``` attributes:
+
+* **data-icon** - specifies what icon to display: arrow-u (up), arrow-d (down), arrow-l (left), arrow-r (right), plus, minus (LINK TO AVAILABLE ICON CLASS REFERENCE)
+* **data-iconpos** - position of the icon inside the button: left (default) or right of the text
+
+
+```html
+	<div data-role="page">
+		<div data-role="header">
+			<h1>Page Title</h1>
+			<a href="index.html" class="ui-back" data-icon="plus" data-iconpos="right">New</a>
 		</div>
 	</div>
 ```
