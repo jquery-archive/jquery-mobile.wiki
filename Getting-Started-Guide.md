@@ -48,11 +48,10 @@ Here is an example of a 2 "page" site built with two jQuery Mobile divs navigate
 </div>
 ```
 
-jQuery Mobile automates the process of animating between pages, loading external pages via AJAX and tracking page history to support the Back button and deep linking. If linking between 2 "pages" inside the same HTML document, the framework will simply animate between the two page divs. If a link points to an external HTML page, jQuery Mobile will unobtrusively formulate an AJAX request based on the link's ``href``` (Hijax), display the loading spinner, then append the new page, apply the ```mobilize()``` functions, then animate the page into view. In either situation, jQuery Mobile updates the page's URL hash to track the current page view and enable Back button support, deep-linking and bookmarking. Learn more about the technical details of the [[Page-Navigation-Model]].
+jQuery Mobile automates the process of animating between pages, loading external pages via AJAX and tracking page history to support the Back button and deep linking. If linking between 2 "pages" inside the same HTML document, the framework will simply animate between the two page divs. If a link points to an external HTML page, jQuery Mobile will unobtrusively formulate an AJAX request based on the link's ``href``` (Hijax), display the loading spinner, append the new page's content, apply the ```mobilize()``` function, then animate the page into view. In either situation, jQuery Mobile updates the page's URL hash to track the current page view and enable Back button support, deep-linking and bookmarking. Learn more about the technical details of the [[Page-Navigation-Model]].
 
 
 **Page Structure** 
-
 
 Within the "page" container, any valid HTML markup can be used, but for typical pages in jQuery Mobile, the immediate children of a "page" are divs with data-roles of ```"header"```, ```"content"```, and ```"footer"```.  
 
@@ -115,7 +114,9 @@ Buttons and have a few additional styling options accessed through ``data-``` at
 		</div>
 	</div>
 ```
+The header bar sits in the page flow by default and can be scrolled out of view. Due to limitations of the current mobile browsers ```position:fixed``` and other techniques that would allow for fixed toolbars or internal scrolling regions are not an option. A few frameworks and plugins attempt to completely re-create the native scrolling behavior in JavaScript to achieve this effect but it is not yet lightweight or compatibile enough to include in jQuery Mobile but we are actively pursuing solutions that meet our criteria.
 
+In the current release, we offer a plugin to make the header animate back into view after you scroll the page, like the original GMail floaty bar. To apply this behavior, add the data-```position="floaty"``` attribute to the header or footer elements. When enabled, the bar will re-appear after each ```scrollStop``` event so the toolbar content is always available. The user can tap the page to toggle the visibility of the toolbars so they have control over the use of screen real estate.
 
 
 
