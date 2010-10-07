@@ -156,18 +156,29 @@ The Content Area is essentially the body of the 'page' and can contain custom HT
 
 * **Forms** are used for collecting user input and the framework includes fully themed and finger-friendly versions of all standard HTML form elements (text input, textarea, select, checkbox, radio button) and adds a few advanced form widgets (slider, flip switch, button toggles, search field). All forms elements start with semantic HTML markup to ensure that they will be functional and clearly organized in the absence of advanced scripts and styles. The Live Form plugin makes it easy to AJAX-ify forms so they submit based on used actions and process the AJAX response in a simple way. LINK TO WIDGET PAGE
 
-For custom page layouts, it's simple to add any HTML markup to the ```content``` container and apply styles to format the page. By default, the ```content```container is pretty much unstyled so there is no padding on the container (to allow for full-width widgets like list views). We
+For custom page layouts, it's simple to add any HTML markup to the ```content``` container and apply styles to format the page. By default, the ```content```container is pretty much unstyled so there is no padding on the container (to allow for full-width widgets like list views) and none of the theme fonts and styles will be applied. This is by design because it minimizes style conflicts and gives us a "blank slate" for styling the content area.
 
 ```html
 	<div data-role="page">
-		<div data-role="header">...</div>
+		<div data-role="header">My page</div>
 		<div data-role="content">
-		  My content goes here.
-		</div>
-		<div data-role="footer">...</div>
-	</div>
+		  I look unstyled.
+		</div><!-- end content -->
+	</div><!-- end page -->
 ```
 
+To add standard padding and typography styles to the content area, wrap the content block in a container with the ```class=ui-body```  attribute so it behaves like a content block. To apply the light gray theme color swatch to this container, add a second ```class``` of ```ui-body-c``` (or any other theme swatch letter) which will specify the background colors, font styles and link colors inside the content area.
+
+```html
+	<div data-role="page">
+		<div data-role="header">My page</div>
+		<div data-role="content">
+			<div class="ui-body ui-body-c">
+				  I look super stylish.
+			</div><!-- end ui-body -->
+		</div><!-- end content -->
+	</div><!-- end page -->
+```
 
 
 ** Footer **
