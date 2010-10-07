@@ -74,7 +74,7 @@ The ```header``` div is the optional bar at the top of the page that usually con
 	</div>
 ```
 
-By default, the header will be styled with the "a" color swatch (black in the default theme) because the header bar is normally primary in the visual hierarchy of a page. To set the header color to a different color in your theme, add the ```data-theme``` attribute and specify the letter of the theme swatch (a, b, c, etc.) and the framework will apply the correct theme classes. For example, this attribute will set the bar to swatch "b" (blue in the default theme):
+A header bar will be styled by default with the theme's "a" color swatch (black in the default theme) because the header is typically primary in the visual hierarchy of a page. To set the header bar to a different color in your theme, add the ```data-theme``` attribute and specify the letter of the theme swatch (a, b, c, etc.). For example, this will set the bar to swatch "b" (blue in the default theme):
 
 		<div data-role="header" data-theme="b">
 			<h1>Page Title</h1>
@@ -90,19 +90,19 @@ Up to 2 buttons can be added to the header bar and each must be an anchor elemen
 		</div>
 	</div>
 ```
-By default, any link added inside the header block will by automatically styled as a button that matches the bar color will adjust their width to fit the length of the button text and icons. To make a button stand out as a primary call to action, the ```data-theme``` attribute can be used to specify a contrasting button color from a different theme swatch. For example, if we set the header to theme "c" (light gray), both buttons would be styled as the "c" button by default. If we wanted the Save button to visually pop, we can override the color by setting the ```data-theme``` attribute to "b" (blue in our default theme) on the Save button's link.
+Any link added inside the header block will by automatically styled as a button that matches the bar color will adjust their width to fit the length of the button text and icons. To make a button stand out as a primary call to action, the ```data-theme``` attribute can be used to specify a contrasting button color from a different theme swatch. For example, if we set the header to theme "c" (light gray), both buttons would be styled as the "c" button by default. If we wanted the Save button to visually pop, we can override the color by setting the ```data-theme``` attribute to "b" (blue in our default theme) on the Save button's link.
 
 ```html
 	<div data-role="page">
 		<div data-role="header" data-theme="c">
 			<h1>Page Title</h1>
-			<a href="add-user.php">Cancel</a>
+			<a href="index.php">Cancel</a>
 			<a href="add-user.php" data-theme="b">Save</a>
 		</div>
 	</div>
 ```
 
-Buttons and have a few additional styling options accessed through ``data-``` attributes on the anchor:
+Buttons and have a few additional styling options accessed through ```data-``` attributes on the anchor:
 
 * **data-icon** - specifies what icon to display: arrow-u (up), arrow-d (down), arrow-l (left), arrow-r (right), plus, minus (LINK TO AVAILABLE ICON CLASS REFERENCE)
 * **data-iconpos** - position of the icon inside the button: left (default) or right of the text
