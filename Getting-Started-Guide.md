@@ -11,6 +11,7 @@ Every layout and widget is designed around a new object-oriented CSS framework t
 * All backgrounds now use CSS3 gradients to dramatically reduce file size and number of server requests 
 * A simplified icon set only includes the most commonly used icons in either black or white colors to reduce the image weight
 
+EXPLAIN THEMING WITH DIAGRAM AND FUTURE THEMEROLLER TOOL.
 
 **Basic page structure**
 
