@@ -73,7 +73,7 @@ Within the "page" container, any valid HTML markup can be used, but for typical 
 
 **Header bar**
 
-The ```header``` div is the optional bar at the top of the page that usually contains the page title text and buttons positioned in the the left or right of the bar for navigation or actions. The title text is coded as a heading element (H1-H6). All heading levels are all styled the same by default so you can pick the best semantic choice for your situation and maintain visual consistency. 
+The ```header``` div is the optional bar at the top of the page that usually contains the page title text and buttons positioned in the the left or right of the bar for navigation or actions. The title text is normally a H1 heading element but it's possible to use any heading level (H1-H6) to allow for semantic flexibility. For example, a page containing multiple mobile 'pages' may use a H1 element on the home 'page' and a H2 element on the secondary pages. All heading levels all styled identically by default to maintain visual consistency.
 
 ```html
 	<div data-role="page">
@@ -89,7 +89,7 @@ A header bar will be styled by default with the theme's "a" color swatch (black 
 			<h1>Page Title</h1>
 		</div>
 
-In the standard header configuration, there are slots for up to two buttons that sit to either side of the text heading. Each button is an anchor element that points to a valid URI. The header plugin looks for immediate children of the header container and will automatically set the first button found in the left slot and the second in the right slot. In this example, the Home button will appear in the left slot and Edit will appear in the right slot. If you want to add custom HTML markup (or embed a widget like Nav Bar) into the header bar, simply wrap the markup in a container ```div``` and the plugin won't apply the button slot logic.
+In the standard header configuration, there are slots for up to two buttons that sit on either side of the text heading. Each button is an ```anchor``` element that points to a valid ```URI```. The button's width fits the length of the text and icons it contains. The header plugin looks for immediate children of the header container and will automatically set the first button found in the left slot and the second in the right slot. In this example, the Home button will appear in the left slot and Edit will appear in the right slot. If you want to add custom HTML markup (or embed a widget like Nav Bar) into the header bar, simply wrap the markup in a container ```div``` and the plugin won't apply the automatic button slot logic.
 
 ```html
 	<div data-role="page">
@@ -101,7 +101,7 @@ In the standard header configuration, there are slots for up to two buttons that
 	</div>
 ```
 
-The button position can also be controlled by adding classes to the button anchors. This is especially useful if there isn't a left button and you only want a button in the right slot. To specify the position, add the class of ```ui-btn-left``` or ```ui-btn-right``` to the anchor. 
+The button position can also be controlled by adding classes to the button anchors. This is especially useful if there isn't a left button and you only want a button in the right slot. To specify the button position, add the class of ```ui-btn-left``` or ```ui-btn-right``` to the anchor. 
 
 ```html
 	<div data-role="page">
@@ -112,7 +112,7 @@ The button position can also be controlled by adding classes to the button ancho
 	</div>
 ```
 
-Any link added inside the header block will by automatically styled as a button that matches the bar color will adjust their width to fit the length of the button text and icons. To make a button stand out as a primary call to action, the ```data-theme``` attribute can be used to specify a contrasting button color from a different theme swatch. For example, if we set the header to theme "c" (light gray), both buttons would be styled as the "c" button by default. If we wanted the Save button to visually pop, we can override the color by setting the ```data-theme``` attribute to "b" (blue in our default theme) on the Save button's link.
+Any link added inside the header block will by automatically styled as a button that matches the color of the bar's theme swatch. To make a button stand out as a primary call to action, the ```data-theme``` attribute can be used to specify a contrasting button color from a different theme swatch. For example, if we set the header to theme "c" (light gray), both buttons would be styled as the "c" button by default. If we wanted the Save button to visually pop, we can override the color by setting the ```data-theme``` attribute to "b" (blue in our default theme) on the Save button's link.
 
 ```html
 	<div data-role="page">
