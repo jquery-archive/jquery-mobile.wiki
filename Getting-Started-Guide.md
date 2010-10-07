@@ -23,6 +23,8 @@ A jQuery Mobile site starts with an HTML5 'doctype'. In the 'head', references t
 	</html>
 ```
 
+**Pages** 
+
 Inside the ```<body>``` tag, each view or "page" on the mobile device is identified with an element (usually a ```div```) with the ```data-role="page"``` attribute:
 
 ```html
@@ -30,6 +32,27 @@ Inside the ```<body>``` tag, each view or "page" on the mobile device is identif
 		...
 	</div>
 ```
+A single HTML document can contain either a single 'page' or, by stacking multiple divs with a ```data-role``` of ```"page"```, multiple 'pages' can be assembled and loaded together. This allows you to build a small site of application within a single document and jQuery Mobile will simply display the first 'page' it finds in the source order when the page loads. 
+
+Here is an example of a 2 "page" site built with two jQuery Mobile divs navigated by linking to an ID placed on each page wrapper. Note that the IDs on the page wrappers are only needed to support the internal page linking and are optional if each page is a separate HTML document.
+
+```html
+<div data-role="page" id="foo">
+   I'm the "foo" page. Since I'm the first page in the source order, I will be displayed onLoad. 
+   <a href="#bar">Visit the bar "page"</a>
+</div>
+
+<!-- I'm the bar page -->
+<div data-role="page" id="bar">
+  I'm the "bar" page. I will be shown only if the anchor link on the <a href="#foo">foo</a> page is clicked. 
+</div>
+```
+
+jQuery Mobile automates the process of animating between pages, loading external pages via AJAX and tracking page history to support the Back button and deep linking. If linking between 2 "pages" inside the same HTML document, the framework will simply animate between the two page divs. If a link points to an external HTML page, jQuery Mobile will unobtrusively formulate an AJAX request based on the link's ``href``` (Hijax), display the loading spinner, then append the new page, apply the ```mobilize()``` functions, then animate the page into view. In either situation, jQuery Mobile updates the page's URL hash to track the current page view and enable Back button support, deep-linking and bookmarking. Learn more about the technical details of the [[Page-Navigation-Model]].
+
+
+**Page Structure** 
+
 
 Within the "page" container, any valid HTML markup can be used, but for typical pages in jQuery Mobile, the immediate children of a "page" are divs with data-roles of ```"header"```, ```"content"```, and ```"footer"```.  
 
@@ -66,7 +89,19 @@ Up to 2 buttons can be added to the header bar and each must be an anchor elemen
 		</div>
 	</div>
 ```
-Buttons will adjust their width to fit the text length and have a few styling options accessed through ``data-``` attributes:
+By default, any link added inside the header block will by automatically styled as a button that matches the bar color will adjust their width to fit the length of the button text and icons. To make a button stand out as a primary call to action, the ```data-theme``` attribute can be used to specify a contrasting button color from a different theme swatch. For example, if we set the header to theme "c" (light gray), both buttons would be styled as the "c" button by default. If we wanted the Save button to visually pop, we can override the color by setting the ```data-theme``` attribute to "b" (blue in our default theme) on the Save button's link.
+
+```html
+	<div data-role="page">
+		<div data-role="header" data-theme="c">
+			<h1>Page Title</h1>
+			<a href="add-user.php">Cancel</a>
+			<a href="add-user.php" data-theme="b">Save</a>
+		</div>
+	</div>
+```
+
+Buttons and have a few additional styling options accessed through ``data-``` attributes on the anchor:
 
 * **data-icon** - specifies what icon to display: arrow-u (up), arrow-d (down), arrow-l (left), arrow-r (right), plus, minus (LINK TO AVAILABLE ICON CLASS REFERENCE)
 * **data-iconpos** - position of the icon inside the button: left (default) or right of the text
@@ -80,33 +115,7 @@ Buttons will adjust their width to fit the text length and have a few styling op
 		</div>
 	</div>
 ```
-By default, any link added inside the header block will by automatically styled as a button that matches the bar color. To make a button stand out as a primary call to action, the ```data-theme``` attribute can be used to specify a contrasting button color from a different theme swatch. For example, if we set the header to theme "c" (light gray), both buttons would be styled as the "c" button by default. If we wanted the Save button to visually pop, we can override the color by setting the ```data-theme``` attribute to "b" (blue in our default theme) on the Save button's link.
 
-```html
-	<div data-role="page">
-		<div data-role="header" data-theme="c">
-			<h1>Page Title</h1>
-			<a href="add-user.php">Cancel</a>
-			<a href="add-user.php" data-theme="b">Save</a>
-		</div>
-	</div>
-```
-
-A single HTML document can contain either a single 'page' or, by stacking multiple divs with a ```data-role``` of ```"page"```, multiple 'pages' can be assembled and loaded together. This allows you to build a small site of application within a single document and jQuery Mobile will simply display the first 'page' it finds in the source order when the page loads. 
-
-Here is an example of a 2 "page" site built with two jQuery Mobile divs navigated by linking to an ID placed on each page wrapper. Note that the IDs on the page wrappers are only needed to support the internal page linking and are optional if each page is a separate HTML document.
-
-```html
-<div data-role="page" id="foo">
-   I'm the "foo" page. Since I'm the first page in the source order, I will be displayed onLoad. 
-   <a href="#bar">Visit the bar "page"</a>
-</div>
-
-<!-- I'm the bar page -->
-<div data-role="page" id="bar">
-  I'm the "bar" page. I will be shown only if the anchor link on the <a href="#foo">foo</a> page is clicked. 
-</div>
-```
 
 
 
