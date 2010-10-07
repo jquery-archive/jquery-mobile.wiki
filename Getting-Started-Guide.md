@@ -124,11 +124,7 @@ Any link added inside the header block will by automatically styled as a button 
 	</div>
 ```
 
-Buttons and have a few additional styling options accessed through ```data-``` attributes on the anchor:
-
-* **data-icon** - specifies what icon to display: arrow-u (up), arrow-d (down), arrow-l (left), arrow-r (right), plus, minus (LINK TO AVAILABLE ICON CLASS REFERENCE)
-* **data-iconpos** - position of the icon inside the button: left (default) or right of the text
-
+Icons can be added to buttons by adding a ```data-icon``` attributes on the anchor to specify what icon to display: ```arrow-u``` (up), ```arrow-d``` (down), ```arrow-l``` (left), ```arrow-r``` (right), ```plus```, ```minus```, ```delete```, ```search```(magnifying glass). To minimize the download size of the core icons, jQuery Mobile only includes these icons in white and automatically adds a semi-transparent black circle behind the icon to make sure it has good contrast on all background colors. By default, icons in buttons are added to the left of the text, but the ```data-iconpos``` attribute specifies the icon position: ```left``` (default) or ```right``` of the text. In this example, we're adding a plus (+) icon and positioning it to the right of the text with our ```data-``` attributes on the link.
 
 ```html
 	<div data-role="page">
@@ -138,7 +134,10 @@ Buttons and have a few additional styling options accessed through ```data-``` a
 		</div>
 	</div>
 ```
- The header bar sits in the page flow by default and can be scrolled out of view. Due to limitations of the current mobile browsers ```position:fixed``` and other techniques that would allow for fixed toolbars or internal scrolling regions are not an option. A few frameworks and plugins attempt to completely re-create the native scrolling behavior in JavaScript to achieve this effect but it is not yet lightweight or compatibile enough to include in jQuery Mobile but we are actively pursuing solutions that meet our criteria.
+
+To use custom icons, specify a ```data-icon``` value that has a unique name like ```myapp-email``` and the button plugin will generate a class by prefixing ```ui-icon-``` to the ```data-icon``` value and apply it to the button. You can then write a CSS rule that targets the ```ui-icon-myapp-email``` class to specify the icon background source. To maintain visual consistency, create a white icon 18x18 pixels saved as a PNG-8 with alpha transparency.
+
+The header bar sits in the page flow by default and can be scrolled out of view. Due to limitations of the current mobile browsers ```position:fixed``` and other techniques that would allow for fixed toolbars or internal scrolling regions are not an option. A few frameworks and plugins attempt to completely re-create the native scrolling behavior in JavaScript to achieve this effect but it is not yet lightweight or compatibile enough to include in jQuery Mobile but we are actively pursuing solutions that meet our criteria.
 
 In the current release, we offer a plugin to make the header animate back into view after you scroll the page, like the original GMail floaty bar. To apply this behavior, add the data-```position="floaty"``` (ADD REAL DETAILS) attribute to the header or footer elements. When enabled, the bar will re-appear after each ```scrollStop``` event so the toolbar content is always available. The user can tap the page to toggle the visibility of the toolbars so they have control over the use of screen real estate.
 
