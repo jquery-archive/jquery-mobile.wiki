@@ -1,12 +1,12 @@
 **General page structure** 
 
-All pages in jQuery Mobile are built with clean, semantic HTML to ensure broad compatibility with pretty much any web-enabled device. In devices that interpret CSS and JavaScript, jQuery Mobile applies progressive enhancement techniques to unobtrusively transform the page into a rich, interactive experience that leverages the power of jQuery and CSS3. This framework is designed to be very fast and easy to use so designers and developers can build complex mobile-optimized web apps and sites with little or no JavaScript knowledge but powerful and extensible enough to work for experienced developers.
+All pages in jQuery Mobile are built with clean, semantic HTML to ensure broad compatibility with pretty much any web-enabled device. In devices that interpret CSS and JavaScript, jQuery Mobile applies progressive enhancement techniques to unobtrusively transform the page into a rich, interactive experience that leverages the power of jQuery and CSS3. This framework is designed to be very fast and easy to use so designers and developers can build complex mobile-optimized web apps and sites with little or no JavaScript knowledge but powerful and extensible enough to work for experienced developers to build highly customized experiences.
 
-The jQuery Mobile library uses a "mobilize" function that automatically initializes the mobile plugins for all the widgets found on a page. Custom HTML5 data attributes in HTML markup are used to identify the role of the code and act as the trigger for the mobilize function. For example, a data-role="listview" attribute on an unordered list tells the mobilize function to apply all the CSS classes and JavaScript behaviors required to transform a simple list of links into a finger-friendly mobile list view widget.
+The jQuery Mobile library uses a 'mobilize()' function that automatically initializes the mobile plugins for all the widgets found on a page. Custom HTML5 'data' attributes in HTML markup are used to identify the role of the code and act as the trigger for the mobilize function. For example, a 'data-role="listview"' attribute on an unordered list tells the mobilize function to apply all the CSS classes and JavaScript behaviors required to transform a simple list of links into a finger-friendly mobile list view widget. Developers can choose to omit the 'mobilize()' function and write their own tools to trigger the jQuery Mobile plugins, but it is a convenient way to unobtrusively apply the plugins in consistent way.
 
-Following HTML markup conventions are essential to this approach because markup is the primary mechanism we use to configure the mobile experience. Validate your code and always avoid the use of inline styles or JavaScript event handlers to ensure the best results. 
+Following HTML markup conventions are essential to this approach because markup is the primary mechanism we use to configure the mobile experience in jQuery Mobile. Validate your code and always avoid the use of inline styles or JavaScript event handlers to ensure the best results. 
 
-A jQuery Mobile site starts with an HTML5 doctype. In the head, references to jQuery, jQuery Mobile and the mobile theme CSS are all required to start things off:
+A jQuery Mobile site starts with an HTML5 'doctype'. In the 'head', references to jQuery, jQuery Mobile and the mobile theme CSS are all required to start things off:
 
 ```html
 	<!DOCTYPE html> 
@@ -23,7 +23,7 @@ A jQuery Mobile site starts with an HTML5 doctype. In the head, references to jQ
 	</html>
 ```
 
-Inside the body tag, each view or "page" on the mobile device is identified with a div with a data-role of page:
+Inside the 'body' tag, each view or "page" on the mobile device is identified with a 'div' with a 'data-role' of 'page':
 
 ```html
 	<div data-role="page">
