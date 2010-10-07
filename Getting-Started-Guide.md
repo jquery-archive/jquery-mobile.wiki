@@ -126,7 +126,9 @@ Any link added inside the header block will by automatically styled as a button 
 	</div>
 ```
 
-Icons can be added to buttons by adding a ```data-icon``` attribute on the anchor to specify what icon to display. There are a handful of icons included in the framework: ```arrow-u``` (up), ```arrow-d``` (down), ```arrow-l``` (left), ```arrow-r``` (right), ```plus```, ```minus```, ```delete```, ```search```(magnifying glass). To minimize the download size of the core icons, jQuery Mobile only includes these icons in white and automatically adds a semi-transparent black circle behind the icon to make sure it has good contrast on all background colors. By default, icons in buttons are added to the left of the text, but the ```data-iconpos``` attribute specifies the icon position: ```left``` or ```right``` of the text. In this example, we're adding a plus (+) icon and positioning it to the right of the text with our ```data-``` attributes on the link.
+Icons can be added to buttons by adding a ```data-icon``` attribute on the anchor to specify what icon to display. There are a handful of icons included in the framework: ```arrow-u``` (up), ```arrow-d``` (down), ```arrow-l``` (left), ```arrow-r``` (right), ```plus```, ```minus```, ```delete```, ```search```(magnifying glass). To minimize the download size of the core icons, jQuery Mobile only includes these icons in white and automatically adds a semi-transparent black circle behind the icon to make sure it has good contrast on all background colors. 
+
+By default, icons in buttons are added to the left of the text, but the ```data-iconpos``` attribute specifies the icon position: ```left``` or ```right``` of the text. To create an icon-only button, set the ```data-iconpos``` to ```notext``` and the button plugin will hide the text and adds it as a ```title``` attribute on the link to provide context for screen readers and devices that support tooltips. In this example, we're adding a plus (+) icon and positioning it to the right of the text with our ```data-``` attributes on the link.
 
 ```html
 	<div data-role="page">
@@ -144,4 +146,25 @@ The header bar sits in the page flow by default and can be scrolled out of view.
 In the current release, we offer a plugin to make the header animate back into view after you scroll the page, like the original Gmail floaty bar. To apply this behavior, add the data-```position="fixed-fade"``` (defaults to ```inline```) attribute to the header or footer elements. When enabled, the bar will re-appear after each ```scrollStop``` event so the toolbar content is always available. The user can tap the page to toggle the visibility of the toolbars so they have control over the use of screen real estate.
 
 ** Content area **
+
+** Footer **
+
+The page footer is very similar to the header in terms of options and configuration. The primary differences are that the footer is designed to be less structured than the header to allow for more flexibility so the framework doesn't automatically place buttons to the left or right based on source order as it does in the header. A footer is identified with the ```data-role="footer``` attribute and can contain any markup.
+
+```html
+	<div data-role="footer">
+	   ...
+	</div>
+```
+One common scenario is to have a few buttons in the footer. Just like the header, adding a set of anchor links inside the footer bar will trigger the ```mobilize()``` function to transform the links into the styled mobile buttons. In the footer, each button will be as wide as the text and icon contents and the buttons will sit side-by-side because each has the CSS ```display:inline-block``` property. 
+
+```html
+	<div data-role="footer">
+		<a href="index.html" data-icon="plus">New</a>
+		<a href="index.html" data-icon="delete">Delete</a>
+		<a href="index.html" data-icon="search">Search</a>
+	</div>
+
+```
+
 
