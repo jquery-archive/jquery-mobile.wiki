@@ -63,7 +63,8 @@ Within the "page" container, any valid HTML markup can be used, but for typical 
 ```
 
 **Header bar**
-The ```header``` div is the optional bar at the top of the page and usually contains the page title text and buttons positioned at the the left or right of the bar. The title text is coded as a heading element (H1-H6 are all styled the same so you can pick the best semantic choice for your situation). 
+
+The ```header``` div is the optional bar at the top of the page that usually contains the page title text and buttons positioned in the the left or right of the bar for navigation or actions. The title text is coded as a heading element (H1-H6). All heading levels are all styled the same by default so you can pick the best semantic choice for your situation and maintain visual consistency. 
 
 ```html
 	<div data-role="page">
