@@ -42,7 +42,6 @@ Here is an example of a 2 "page" site built with two jQuery Mobile divs navigate
    <a href="#bar">Visit the bar "page"</a>
 </div>
 
-<!-- I'm the bar page -->
 <div data-role="page" id="bar">
   I'm the "bar" page. I will be shown only if the anchor link on the <a href="#foo">foo</a> page is clicked. 
 </div>
