@@ -6,8 +6,8 @@ The jQuery Mobile library uses a ```mobilize()``` function that automatically in
 
 Every layout and widget is designed around a new object-oriented CSS framework to support rich theming of sites and applications built with jQuery Mobile. Theming works similarly to the jQuery UI ThemeRoller system but with a few important improvements:
 
-* Richer designs are now possible because themes now include multiple color "swatches": 4 bars with matching buttons for each, 3 content areas that can be freely mixed and matched to create a lot of visual texture
-* Open-ended
+* Richer designs are now possible because themes now include multiple color "swatches": 4 bars with matching buttons for each, 3 content areas that can be freely mixed and matched to create visual texture
+* Additional theme swatches can be added (up to 26) to add almost unlimited more variety to designs
 * All backgrounds now use CSS3 gradients to dramatically reduce file size and number of server requests 
 * A simplified icon set only includes the most commonly used icons in either black or white colors to reduce the image weight
 
