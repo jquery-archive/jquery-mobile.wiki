@@ -31,6 +31,19 @@ Inside the ```<body>``` tag, each view or "page" on the mobile device is identif
 	</div>
 ```
 
+A single HTML document can contain either a single 'page' or, by stacking multiple divs with a ```data-role``` of ```"page"```, multiple 'pages' can be assembled and loaded together. This allows you to build a small site of application within a single document and jQuery Mobile will simply display the first 'page' it finds in the source order when the page loads. 
+
+```html
+<div data-role="page" id="foo">
+   I'm the "foo" page. Since I'm the first page in the source order, I will be displayed onLoad. <a href="#bar">Visit the bar "page"</a>
+</div>
+
+<!-- I'm the bar page -->
+<div data-role="page" id="bar">
+  I'm the "bar" page. I will be shown only if the anchor link on the <a href="#foo">foo</a> page is clicked. 
+</div>
+```
+
 Within the "page" container, any valid HTML markup can be  used, but for typical pages in jQuery Mobile, the immediate children of a "page" are divs with data-roles of ```"header"```, ```"content"```, and ```"footer"```.  
 
 ```html
@@ -50,15 +63,5 @@ The ```header``` div is the optional bar at the top of the page and usually cont
 		</div>
 	</div>
 ```
-A single HTML document can contain either a single 'page' or, by stacking multiple divs with a data-role of of "page", multiple 'pages' can be assembled and loaded together. This allows you to build a small site of application within a single document and jQuery Mobile will simply display the first 'page' it finds in the source order when the page loads. 
 
-<!-- I'm the first page and will be displayed onLoad -->
-<div data-role="page">
-...
-</div>
-
-<!-- I'm the second page and will be shown only if linked to -->
-<div data-role="page">
-...
-</div>
 
