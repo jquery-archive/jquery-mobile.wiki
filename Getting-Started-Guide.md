@@ -89,19 +89,30 @@ A header bar will be styled by default with the theme's "a" color swatch (black 
 			<h1>Page Title</h1>
 		</div>
 
-Up to 2 buttons can be added to the header bar and each must be an anchor element that points to a valid URI. To place a button to the left of the title text -- DO WHAT? -- and to place one to the right -- DO WHAT? --. 
+In the standard header configuration, there are slots for up to two buttons that sit to either side of the text heading. Each button is an anchor element that points to a valid URI. The header plugin looks for immediate children of the header container and will automatically set the first button found in the left slot and the second in the right slot. In this example, the Home button will appear in the left slot and Edit will appear in the right slot. If you want to add custom HTML markup (or embed a widget like Nav Bar) into the header bar, simply wrap the markup in a container ```div``` and the plugin won't apply the button slot logic.
+
+```html
+	<div data-role="page">
+		<div data-role="header">
+			<a href="index.php">Home</a>
+			<h1>Page Title</h1>
+			<a href="edit.php">Edit</a>
+		</div>
+	</div>
+```
+
+The button position can also be controlled by adding classes to the button anchors. This is especially useful if there isn't a left button and you only want a button in the right slot. To specify the position, add the class of ```ui-btn-left``` or ```ui-btn-right``` to the anchor. 
 
 ```html
 	<div data-role="page">
 		<div data-role="header">
 			<h1>Page Title</h1>
-			<a href="index.html">Home</a>
+			<a href="tools.php" class="ui-btn-right">Tools</a>
 		</div>
 	</div>
 ```
-Any link added inside the header block will by automatically styled as a button that matches the bar color will adjust their width to fit the length of the button text and icons. 
 
-To make a button stand out as a primary call to action, the ```data-theme``` attribute can be used to specify a contrasting button color from a different theme swatch. For example, if we set the header to theme "c" (light gray), both buttons would be styled as the "c" button by default. If we wanted the Save button to visually pop, we can override the color by setting the ```data-theme``` attribute to "b" (blue in our default theme) on the Save button's link.
+Any link added inside the header block will by automatically styled as a button that matches the bar color will adjust their width to fit the length of the button text and icons. To make a button stand out as a primary call to action, the ```data-theme``` attribute can be used to specify a contrasting button color from a different theme swatch. For example, if we set the header to theme "c" (light gray), both buttons would be styled as the "c" button by default. If we wanted the Save button to visually pop, we can override the color by setting the ```data-theme``` attribute to "b" (blue in our default theme) on the Save button's link.
 
 ```html
 	<div data-role="page">
@@ -127,7 +138,7 @@ Buttons and have a few additional styling options accessed through ```data-``` a
 		</div>
 	</div>
 ```
-The header bar sits in the page flow by default and can be scrolled out of view. Due to limitations of the current mobile browsers ```position:fixed``` and other techniques that would allow for fixed toolbars or internal scrolling regions are not an option. A few frameworks and plugins attempt to completely re-create the native scrolling behavior in JavaScript to achieve this effect but it is not yet lightweight or compatibile enough to include in jQuery Mobile but we are actively pursuing solutions that meet our criteria.
+ The header bar sits in the page flow by default and can be scrolled out of view. Due to limitations of the current mobile browsers ```position:fixed``` and other techniques that would allow for fixed toolbars or internal scrolling regions are not an option. A few frameworks and plugins attempt to completely re-create the native scrolling behavior in JavaScript to achieve this effect but it is not yet lightweight or compatibile enough to include in jQuery Mobile but we are actively pursuing solutions that meet our criteria.
 
 In the current release, we offer a plugin to make the header animate back into view after you scroll the page, like the original GMail floaty bar. To apply this behavior, add the data-```position="floaty"``` (ADD REAL DETAILS) attribute to the header or footer elements. When enabled, the bar will re-appear after each ```scrollStop``` event so the toolbar content is always available. The user can tap the page to toggle the visibility of the toolbars so they have control over the use of screen real estate.
 
