@@ -33,9 +33,12 @@ Inside the ```<body>``` tag, each view or "page" on the mobile device is identif
 
 A single HTML document can contain either a single 'page' or, by stacking multiple divs with a ```data-role``` of ```"page"```, multiple 'pages' can be assembled and loaded together. This allows you to build a small site of application within a single document and jQuery Mobile will simply display the first 'page' it finds in the source order when the page loads. 
 
+Here is an example of a 2 "page" site built with two jQuery Mobile divs navigated by linking to an ID placed on each page wrapper. Note that the IDs on the page wrappers are only needed to support the internal page linking and are optional if each page is a separate HTML document.
+
 ```html
 <div data-role="page" id="foo">
-   I'm the "foo" page. Since I'm the first page in the source order, I will be displayed onLoad. <a href="#bar">Visit the bar "page"</a>
+   I'm the "foo" page. Since I'm the first page in the source order, I will be displayed onLoad. 
+   <a href="#bar">Visit the bar "page"</a>
 </div>
 
 <!-- I'm the bar page -->
@@ -44,7 +47,7 @@ A single HTML document can contain either a single 'page' or, by stacking multip
 </div>
 ```
 
-Within the "page" container, any valid HTML markup can be  used, but for typical pages in jQuery Mobile, the immediate children of a "page" are divs with data-roles of ```"header"```, ```"content"```, and ```"footer"```.  
+Within the "page" container, any valid HTML markup can be used, but for typical pages in jQuery Mobile, the immediate children of a "page" are divs with data-roles of ```"header"```, ```"content"```, and ```"footer"```.  
 
 ```html
 	<div data-role="page">
@@ -53,7 +56,9 @@ Within the "page" container, any valid HTML markup can be  used, but for typical
 		<div data-role="footer">...</div>
 	</div>
 ```
-The ```header``` div is the optional bar at the top of the page and usually contains the page title text and buttons positioned at the the left or right of the bar. The title text is coded as a heading element (H1-H6) and each button is an anchor that points to a valid URI
+The ```header``` div is the optional bar at the top of the page and usually contains the page title text and buttons positioned at the the left or right of the bar. The title text is coded as a heading element (H1-H6 are all styled the same so you can pick the best semantic choice for your situation). 
+
+Up to 2 buttons can be added to the header bar, each an anchor element that points to a valid URI. To place a button to the left of the title text -- DO WHAT? -- and to place one to the right -- DO WHAT? --. Buttons have a few styling options accessed through ``data-``` option attributes.
 
 ```html
 	<div data-role="page">
