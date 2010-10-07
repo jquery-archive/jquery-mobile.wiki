@@ -150,7 +150,7 @@ The Nav Bar widget can be added to the page to provide a navigation bar that acc
 
 ** Content area **
 
-The Content Area is the main part of the page and it can contain a wide range of widgets or custom HTML markup. The jQuery Mobile framework includes a number of common mobile design patterns as widgets:
+The Content Area is essentially the body of the 'page' and can contain custom HTML markup in addition to standard jQuery Mobile widgets. The framework includes a number of common mobile design patterns as widgets for ease of implementation:
 
 * **List views** are used for listing information, providing navigation and displaying result sets. In the most basic form, a list is an unordered list where each item can contain a range of content such titles, descriptions, thumbnails, counts or other data. By adding a link to content inside a list item, the list becomes a navigation component that allows the whole list row to become clickable. The framework also supports split buttons that provides two linked paths for each row, nested and AJAX lists, and adds the ability to easily add a search filter capability that automatically winnows the list as you type. LINK TO WIDGET PAGE
 
@@ -178,5 +178,5 @@ One common scenario is to have a few buttons in the footer. Just like the header
 	</div>
 
 ```
-
+In situations where the footer is being used as a global navigation element, you may want the footer to appear like it is fixed in place between page transitions. This can be accomplished by ```data-id```
 
