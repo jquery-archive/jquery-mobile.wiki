@@ -1,4 +1,4 @@
-**General page structure** 
+**General page structure**
 
 All pages in jQuery Mobile are built with clean, semantic HTML to ensure broad compatibility with pretty much any web-enabled device. In devices that interpret CSS and JavaScript, jQuery Mobile applies progressive enhancement techniques to unobtrusively transform the page into a rich, interactive experience that leverages the power of jQuery and CSS3. This framework is designed to be very fast and easy to use so designers and developers can build complex mobile-optimized web apps and sites with little or no JavaScript knowledge but powerful and extensible enough to work for experienced developers to build highly customized experiences.
 
@@ -62,6 +62,8 @@ Within the "page" container, any valid HTML markup can be used, but for typical 
 		<div data-role="footer">...</div>
 	</div>
 ```
+
+**Header bar**
 The ```header``` div is the optional bar at the top of the page and usually contains the page title text and buttons positioned at the the left or right of the bar. The title text is coded as a heading element (H1-H6 are all styled the same so you can pick the best semantic choice for your situation). 
 
 ```html
@@ -116,7 +118,7 @@ Buttons and have a few additional styling options accessed through ``data-``` at
 ```
 The header bar sits in the page flow by default and can be scrolled out of view. Due to limitations of the current mobile browsers ```position:fixed``` and other techniques that would allow for fixed toolbars or internal scrolling regions are not an option. A few frameworks and plugins attempt to completely re-create the native scrolling behavior in JavaScript to achieve this effect but it is not yet lightweight or compatibile enough to include in jQuery Mobile but we are actively pursuing solutions that meet our criteria.
 
-In the current release, we offer a plugin to make the header animate back into view after you scroll the page, like the original GMail floaty bar. To apply this behavior, add the data-```position="floaty"``` attribute to the header or footer elements. When enabled, the bar will re-appear after each ```scrollStop``` event so the toolbar content is always available. The user can tap the page to toggle the visibility of the toolbars so they have control over the use of screen real estate.
+In the current release, we offer a plugin to make the header animate back into view after you scroll the page, like the original GMail floaty bar. To apply this behavior, add the data-```position="floaty"``` (ADD REAL DETAILS) attribute to the header or footer elements. When enabled, the bar will re-appear after each ```scrollStop``` event so the toolbar content is always available. The user can tap the page to toggle the visibility of the toolbars so they have control over the use of screen real estate.
 
-
+** Content area **
 
