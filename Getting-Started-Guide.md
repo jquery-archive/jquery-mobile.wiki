@@ -12,7 +12,8 @@ Every layout and widget is designed around a new object-oriented CSS framework t
 * A simplified icon set only includes the most commonly used icons in either black or white colors to reduce the image weight
 
 
-**General page structure**
+**Basic page structure**
+
 Following HTML markup conventions are essential to this approach because markup is the primary mechanism we use to configure the mobile experience in jQuery Mobile. Validate your code and always avoid the use of inline styles or JavaScript event handlers to ensure the best results. 
 
 A jQuery Mobile site starts with an HTML5 'doctype'. In the 'head', references to jQuery, jQuery Mobile and the mobile theme CSS are all required to start things off:
@@ -59,7 +60,7 @@ Here is an example of a 2 "page" site built with two jQuery Mobile divs navigate
 jQuery Mobile automates the process of animating between pages, loading external pages via AJAX and tracking page history to support the Back button and deep linking. If linking between 2 "pages" inside the same HTML document, the framework will simply animate between the two page divs. If a link points to an external HTML page, jQuery Mobile will unobtrusively formulate an AJAX request based on the link's ``href``` (Hijax), display the loading spinner, append the new page's content, apply the ```mobilize()``` function, then animate the page into view. In either situation, jQuery Mobile updates the page's URL hash to track the current page view and enable Back button support, deep-linking and bookmarking. Learn more about the technical details of the [[Page-Navigation-Model]].
 
 
-**Page Structure** 
+**Elements of a page** 
 
 Within the "page" container, any valid HTML markup can be used, but for typical pages in jQuery Mobile, the immediate children of a "page" are divs with data-roles of ```"header"```, ```"content"```, and ```"footer"```.  
 
@@ -145,7 +146,15 @@ The header bar sits in the page flow by default and can be scrolled out of view.
 
 In the current release, we offer a plugin to make the header animate back into view after you scroll the page, like the original Gmail floaty bar. To apply this behavior, add the data-```position="fixed-fade"``` (defaults to ```inline```) attribute to the header or footer elements. When enabled, the bar will re-appear after each ```scrollStop``` event so the toolbar content is always available. The user can tap the page to toggle the visibility of the toolbars so they have control over the use of screen real estate.
 
+The Nav Bar widget can be added to the page to provide a navigation bar that accommodates an unlimited number of options in a compact element. We recommend placing the nav bar inside the header, content or footer of the page. LINK TO DOCS FOR THIS.
+
 ** Content area **
+
+The Content Area is the main part of the page and it can contain a wide range of widgets or custom HTML markup. The jQuery Mobile framework includes a number of common mobile design patterns as widgets:
+
+* **List views** are used for listing information, providing navigation and displaying result sets. In the most basic form, a list is an unordered list where each item can contain a range of content such titles, descriptions, thumbnails, counts or other data. By adding a link to content inside a list item, the list becomes a navigation component that allows the whole list row to become clickable. The framework also suports split buttons that provides two linked paths for each row and adds the ability to easily add a search filter capability that automatically winnows the list as you type. LINK TO WIDGET PAGE
+
+* **Forms** are used for collecting user input and the framework includes fully themed and finger-friendly versions of all standard HTML form elements (text input, textarea, select, checkbox, radio button) and adds a few advanced form widgets (slider, flip switch). All forms elements start with semantic HTML markup to ensure that they will be functional and clearly organized in the absence of advanced scripts and styles. The Live Form plugin makes it easy to AJAX-ify forms so they submit based on used actions and process the AJAX response in a simple way.
 
 ** Footer **
 
