@@ -31,6 +31,45 @@ Inside the ```<body>``` tag, each view or "page" on the mobile device is identif
 	</div>
 ```
 
+Within the "page" container, any valid HTML markup can be used, but for typical pages in jQuery Mobile, the immediate children of a "page" are divs with data-roles of ```"header"```, ```"content"```, and ```"footer"```.  
+
+```html
+	<div data-role="page">
+		<div data-role="header">...</div>
+		<div data-role="content">...</div>
+		<div data-role="footer">...</div>
+	</div>
+```
+The ```header``` div is the optional bar at the top of the page and usually contains the page title text and buttons positioned at the the left or right of the bar. The title text is coded as a heading element (H1-H6 are all styled the same so you can pick the best semantic choice for your situation). 
+
+```html
+	<div data-role="page">
+		<div data-role="header">
+			<h1>Page Title</h1>
+		</div>
+	</div>
+```
+
+By default, the header will be styled with the "a" color swatch from your theme which is black in the default theme because this bar is the top level in the visual hierarchy.To set the header color to any bar color in your theme, add the ```data-theme``` attribute and specify the letter of the theme swatch (a, b, c, etc.) you'd like. For example, this will set the bar to blue (b):
+
+		<div data-role="header" data-theme="b">
+			<h1>Page Title</h1>
+		</div>
+
+Up to 2 buttons can be added to the header bar and each must be an anchor element that points to a valid URI. To place a button to the left of the title text -- DO WHAT? -- and to place one to the right -- DO WHAT? --. Buttons have a few styling options accessed through ``data-``` option attributes:
+* **data-icon** - specifies what icon to display: arrow-u, arrow-d, arrow-l (LINK TO AVAILABLE ICON CLASS REFERENCE)
+* **data-icon-pos** - position of the icon inside the button: left (default) or right
+
+```html
+	<div data-role="page">
+		<div data-role="header">
+			<h1>Page Title</h1>
+			<a href="index.html" class="ui-back" data-icon="arrow-l">Home</a>
+		</div>
+	</div>
+```
+By default, any link added inside the header block will by automatically styled as a button that matches the color of the bar's theme. So if you set your bar to s
+
 A single HTML document can contain either a single 'page' or, by stacking multiple divs with a ```data-role``` of ```"page"```, multiple 'pages' can be assembled and loaded together. This allows you to build a small site of application within a single document and jQuery Mobile will simply display the first 'page' it finds in the source order when the page loads. 
 
 Here is an example of a 2 "page" site built with two jQuery Mobile divs navigated by linking to an ID placed on each page wrapper. Note that the IDs on the page wrappers are only needed to support the internal page linking and are optional if each page is a separate HTML document.
@@ -47,26 +86,5 @@ Here is an example of a 2 "page" site built with two jQuery Mobile divs navigate
 </div>
 ```
 
-Within the "page" container, any valid HTML markup can be used, but for typical pages in jQuery Mobile, the immediate children of a "page" are divs with data-roles of ```"header"```, ```"content"```, and ```"footer"```.  
-
-```html
-	<div data-role="page">
-		<div data-role="header">...</div>
-		<div data-role="content">...</div>
-		<div data-role="footer">...</div>
-	</div>
-```
-The ```header``` div is the optional bar at the top of the page and usually contains the page title text and buttons positioned at the the left or right of the bar. The title text is coded as a heading element (H1-H6 are all styled the same so you can pick the best semantic choice for your situation). 
-
-Up to 2 buttons can be added to the header bar, each an anchor element that points to a valid URI. To place a button to the left of the title text -- DO WHAT? -- and to place one to the right -- DO WHAT? --. Buttons have a few styling options accessed through ``data-``` option attributes.
-
-```html
-	<div data-role="page">
-		<div data-role="header">
-			<h1>Page Title</h1>
-			<a href="index.html" class="ui-back" data-icon="arrow-l">Home</a>
-		</div>
-	</div>
-```
 
 
