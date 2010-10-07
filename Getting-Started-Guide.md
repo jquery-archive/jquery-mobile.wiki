@@ -85,9 +85,11 @@ The ```header``` div is the optional bar at the top of the page that usually con
 
 A header bar will be styled by default with the theme's "a" color swatch (black in the default theme) because the header is typically primary in the visual hierarchy of a page. To set the header bar to a different color in your theme, add the ```data-theme``` attribute and specify the letter of the theme swatch (a, b, c, etc.). For example, this will set the bar to swatch "b" (blue in the default theme):
 
+```html
 		<div data-role="header" data-theme="b">
 			<h1>Page Title</h1>
 		</div>
+```
 
 In the standard header configuration, there are slots for up to two buttons that sit on either side of the text heading. Each button is an ```anchor``` element that points to a valid ```URI```. The button's width fits the length of the text and icons it contains. The header plugin looks for immediate children of the header container and will automatically set the first button found in the left slot and the second in the right slot. In this example, the Home button will appear in the left slot and Edit will appear in the right slot. If you want to add custom HTML markup (or embed a widget like Nav Bar) into the header bar, simply wrap the markup in a container ```div``` and the plugin won't apply the automatic button slot logic.
 
@@ -124,7 +126,7 @@ Any link added inside the header block will by automatically styled as a button 
 	</div>
 ```
 
-Icons can be added to buttons by adding a ```data-icon``` attributes on the anchor to specify what icon to display: ```arrow-u``` (up), ```arrow-d``` (down), ```arrow-l``` (left), ```arrow-r``` (right), ```plus```, ```minus```, ```delete```, ```search```(magnifying glass). To minimize the download size of the core icons, jQuery Mobile only includes these icons in white and automatically adds a semi-transparent black circle behind the icon to make sure it has good contrast on all background colors. By default, icons in buttons are added to the left of the text, but the ```data-iconpos``` attribute specifies the icon position: ```left``` (default) or ```right``` of the text. In this example, we're adding a plus (+) icon and positioning it to the right of the text with our ```data-``` attributes on the link.
+Icons can be added to buttons by adding a ```data-icon``` attribute on the anchor to specify what icon to display. There are a handful of icons included in the framework: ```arrow-u``` (up), ```arrow-d``` (down), ```arrow-l``` (left), ```arrow-r``` (right), ```plus```, ```minus```, ```delete```, ```search```(magnifying glass). To minimize the download size of the core icons, jQuery Mobile only includes these icons in white and automatically adds a semi-transparent black circle behind the icon to make sure it has good contrast on all background colors. By default, icons in buttons are added to the left of the text, but the ```data-iconpos``` attribute specifies the icon position: ```left``` or ```right``` of the text. In this example, we're adding a plus (+) icon and positioning it to the right of the text with our ```data-``` attributes on the link.
 
 ```html
 	<div data-role="page">
@@ -139,7 +141,7 @@ To use custom icons, specify a ```data-icon``` value that has a unique name like
 
 The header bar sits in the page flow by default and can be scrolled out of view. Due to limitations of the current mobile browsers ```position:fixed``` and other techniques that would allow for fixed toolbars or internal scrolling regions are not an option. A few frameworks and plugins attempt to completely re-create the native scrolling behavior in JavaScript to achieve this effect but it is not yet lightweight or compatibile enough to include in jQuery Mobile but we are actively pursuing solutions that meet our criteria.
 
-In the current release, we offer a plugin to make the header animate back into view after you scroll the page, like the original GMail floaty bar. To apply this behavior, add the data-```position="floaty"``` (ADD REAL DETAILS) attribute to the header or footer elements. When enabled, the bar will re-appear after each ```scrollStop``` event so the toolbar content is always available. The user can tap the page to toggle the visibility of the toolbars so they have control over the use of screen real estate.
+In the current release, we offer a plugin to make the header animate back into view after you scroll the page, like the original Gmail floaty bar. To apply this behavior, add the data-```position="fixed-fade"``` (defaults to ```inline```) attribute to the header or footer elements. When enabled, the bar will re-appear after each ```scrollStop``` event so the toolbar content is always available. The user can tap the page to toggle the visibility of the toolbars so they have control over the use of screen real estate.
 
 ** Content area **
 
