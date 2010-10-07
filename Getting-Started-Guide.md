@@ -167,16 +167,30 @@ For custom page layouts, it's simple to add any HTML markup to the ```content```
 	</div><!-- end page -->
 ```
 
-To add standard block padding to the content area, add the ```class=ui-body```  attribute to the content container. To apply a theme color swatch to this page, add the ```data-theme="c"``` (or any other theme swatch letter) to specify the page background color, font styles and link colors inside the content area.
+To add standard block padding to the content area, add the ```class=ui-body```  attribute to the content container. To apply a theme color swatch to this page, add the ```data-theme="c"``` (or any other theme swatch letter) to the parent 'page' container to specify the page background color, font styles and link colors inside the content area. It's best to add the theme class to the page container instead of the content container to ensure that the page background color and gradient extend for the full height of the window.
 
 ```html
-	<div data-role="page">
+	<div data-role="page" data-theme="c">
 		<div data-role="header">My page</div>
 		<div data-role="content"  class="ui-body">
 			I look nicely padded and super stylish.
 		</div><!-- end content -->
 	</div><!-- end page -->
 ```
+Now that the page content block looks good, we can add any HTML markup you want to built a page. The framework provides a simple way to build CSS  based columns through the ```grid``` block styles. Grids have preset configurations for 2 and 3 column layouts. To build a 2 column (50/50%) layout, start by wrapping the column content in a parent container with a ```class``` of ```grid-a``` with child containers classed with ```block-a``` for the first column and and ```block-b``` for the second.
+
+```html
+	<div data-role="page" data-theme="c">
+		<div data-role="header">My page</div>
+		<div data-role="content"  class="ui-body">
+			<div class="grid-a">
+				<div class="block-a">I'm the 1st column</div>
+				<div class="block-b">I'm the 2nd column</div>
+			</div><!-- end grid-a wrapper -->
+		</div><!-- end content -->
+	</div><!-- end page -->
+```
+There is a second grid for a 3 column layout (33/33/33%) that uses the same confuguration but uses ```class=grid-b``` on the parent and 3 child wrapper, each with ```block-a/b/c``` for the column child containers.
 
 
 ** Footer **
