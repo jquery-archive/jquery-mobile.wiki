@@ -178,7 +178,7 @@ To add standard block padding to the content area, add the ```class=ui-body```  
 		</div><!-- end content -->
 	</div><!-- end page -->
 ```
-Now that the page content block looks good, we can add any HTML markup you want to built a page. The framework provides a simple way to build CSS  based columns through the ```grid``` block styles. Grids have preset configurations for 2 and 3 column layouts. To build a 2 column (50/50%) layout, start by wrapping the column content in a parent container with a ```class``` of ```grid-a``` with child containers classed with ```block-a``` for the first column and and ```block-b``` for the second.
+Now that the page content block are styled, you can add any HTML markup you want to built a page -- headers, lists, tables, etc. The framework provides a simple way to build CSS  based columns through the ```grid``` block styles. Grids have preset configurations for 2 and 3 column layouts that can be used in any situation that requires columns. To build a 2 column (50/50%) layout, start by wrapping the column content in a parent container with a ```class``` of ```grid-a``` with child containers classed with ```block-a``` for the first column and and ```block-b``` for the second.
 
 ```html
 	<div data-role="page" data-theme="c">
