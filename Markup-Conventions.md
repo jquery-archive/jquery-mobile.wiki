@@ -1,6 +1,10 @@
-**General page structure** *(todo: classes will move to data- attributes)* :
+**General page structure** 
 
-All pages in jQuery Mobile start with an HTML5 doctype. In the head, references to jQuery, jQuery Mobile and the mobile theme CSS are all required:
+All pages in jQuery Mobile are built with semantic HTML that will work on any browser or device. In capable browsers, jQuery Mobile uses progressive enhancement techniques to unobtrusively transform the page into a rich, interactive experience that leverages the power of jQuery and CSS3. This framework is designed to be very fast and easy to use so designers and developers can build complex mobile-optimized web apps and sites with little or no JavaScript knowledge but powerful and extensible enough to work for experienced developers.
+
+The jQuery Mobile library uses a "mobilize" function that automatically initializes the all plugins found on a page. Custom HTML5 data attributes in HTML markup are used to transform the markup into the mobile UI layouts and widgets. For example, a data-role="listview" attribute on an unordered list tells the mobilize function to apply all the CSS classes and JavaScript behaviors required to transform a simple list of links into a finger-friendly mobile list view widget.
+
+Following HTML markup conventions are essential to this approach because the markup is used to configure the mobile experience. Always avoid the use of inline styles or JavaScript event handlers. start with an HTML5 doctype. In the head, references to jQuery, jQuery Mobile and the mobile theme CSS are all required:
 
 	<!DOCTYPE html> 
 	<html> 
