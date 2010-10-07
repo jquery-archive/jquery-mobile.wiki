@@ -2,10 +2,13 @@
 
 All pages in jQuery Mobile are built with clean, semantic HTML to ensure broad compatibility with pretty much any web-enabled device. In devices that interpret CSS and JavaScript, jQuery Mobile applies progressive enhancement techniques to unobtrusively transform the page into a rich, interactive experience that leverages the power of jQuery and CSS3. This framework is designed to be very fast and easy to use so designers and developers can build complex mobile-optimized web apps and sites with little or no JavaScript knowledge but powerful and extensible enough to work for experienced developers.
 
-The jQuery Mobile library uses a "mobilize" function that automatically initializes the all plugins found on a page. Custom HTML5 data attributes in HTML markup are used to transform the markup into the mobile UI layouts and widgets. For example, a data-role="listview" attribute on an unordered list tells the mobilize function to apply all the CSS classes and JavaScript behaviors required to transform a simple list of links into a finger-friendly mobile list view widget.
+The jQuery Mobile library uses a "mobilize" function that automatically initializes the all plugins found on a page. Custom HTML5 data attributes in HTML markup are used to identify the role of the code and act as the trigger for the mobilize function. For example, a data-role="listview" attribute on an unordered list tells the mobilize function to apply all the CSS classes and JavaScript behaviors required to transform a simple list of links into a finger-friendly mobile list view widget.
 
-Following HTML markup conventions are essential to this approach because the markup is used to configure the mobile experience. Always avoid the use of inline styles or JavaScript event handlers. start with an HTML5 doctype. In the head, references to jQuery, jQuery Mobile and the mobile theme CSS are all required:
+Following HTML markup conventions are essential to this approach because markup is the primary mechanism we use to configure the mobile experience. Validate your code and always avoid the use of inline styles or JavaScript event handlers to ensure the best results. 
 
+A jQuery Mobile site starts with an HTML5 doctype. In the head, references to jQuery, jQuery Mobile and the mobile theme CSS are all required to start things off:
+
+```html
 	<!DOCTYPE html> 
 	<html> 
 		<head> 
@@ -18,21 +21,24 @@ Following HTML markup conventions are essential to this approach because the mar
           ...
 		</body>
 	</html>
+```
 
+Inside the body tag, each view or "page" on the mobile device is identified with a div with a data-role of page:
 
-Inside the body tag, each view or "page" on the mobile device is identified with a div with a data-role of of page:
-
+```html
 	<div data-role="page">
 		...
 	</div>
+```
 
 A page typically has 3 regions: a top header bar, content area and bottom footer bar. Each of these is identified with a semantic data-role.
-
+```html
 	<div data-role="page">
 		<div data-role="header">...</div>
 		<div data-role="content">...</div>
 		<div data-role="footer">...</div>
 	</div>
+```
 
 
 	<div data-role="page">
