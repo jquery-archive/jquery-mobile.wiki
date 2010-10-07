@@ -62,7 +62,7 @@ Up to 2 buttons can be added to the header bar and each must be an anchor elemen
 	<div data-role="page">
 		<div data-role="header">
 			<h1>Page Title</h1>
-			<a href="index.html" class="ui-back" data-icon="arrow-l">Home</a>
+			<a href="index.html">Home</a>
 		</div>
 	</div>
 ```
@@ -76,11 +76,21 @@ Buttons will adjust their width to fit the text length and have a few styling op
 	<div data-role="page">
 		<div data-role="header">
 			<h1>Page Title</h1>
-			<a href="index.html" class="ui-back" data-icon="plus" data-iconpos="right">New</a>
+			<a href="add-user.php" data-icon="plus" data-iconpos="right">New</a>
 		</div>
 	</div>
 ```
-By default, any link added inside the header block will by automatically styled as a button that matches the color of the bar's theme. So if you set your bar to s
+By default, any link added inside the header block will by automatically styled as a button that matches the bar color. To make a button stand out as a primary call to action, the ```data-theme``` attribute can be used to specify a contrasting button color from a different theme swatch. For example, if we set the header to theme "c" (light gray), both buttons would be styled as the "c" button by default. If we wanted the Save button to visually pop, we can override the color by setting the ```data-theme``` attribute to "b" (blue in our default theme) on the Save button's link.
+
+```html
+	<div data-role="page">
+		<div data-role="header" data-theme="c">
+			<h1>Page Title</h1>
+			<a href="add-user.php">Cancel</a>
+			<a href="add-user.php" data-theme="b">Save</a>
+		</div>
+	</div>
+```
 
 A single HTML document can contain either a single 'page' or, by stacking multiple divs with a ```data-role``` of ```"page"```, multiple 'pages' can be assembled and loaded together. This allows you to build a small site of application within a single document and jQuery Mobile will simply display the first 'page' it finds in the source order when the page loads. 
 
