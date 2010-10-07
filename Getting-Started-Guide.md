@@ -162,20 +162,18 @@ For custom page layouts, it's simple to add any HTML markup to the ```content```
 	<div data-role="page">
 		<div data-role="header">My page</div>
 		<div data-role="content">
-		  I look unstyled.
+		  I look unstyled and don't have padding.
 		</div><!-- end content -->
 	</div><!-- end page -->
 ```
 
-To add standard padding and typography styles to the content area, wrap the content block in a container with the ```class=ui-body```  attribute so it behaves like a content block. To apply the light gray theme color swatch to this container, add a second ```class``` of ```ui-body-c``` (or any other theme swatch letter) which will specify the background colors, font styles and link colors inside the content area.
+To add standard block padding to the content area, add the ```class=ui-body```  attribute to the content container. To apply a theme color swatch to this page, add the ```data-theme="c"``` (or any other theme swatch letter) to specify the page background color, font styles and link colors inside the content area.
 
 ```html
 	<div data-role="page">
 		<div data-role="header">My page</div>
-		<div data-role="content">
-			<div class="ui-body ui-body-c">
-				  I look super stylish.
-			</div><!-- end ui-body -->
+		<div data-role="content"  class="ui-body">
+			I look nicely padded and super stylish.
 		</div><!-- end content -->
 	</div><!-- end page -->
 ```
