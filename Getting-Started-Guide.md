@@ -1,9 +1,18 @@
+**Introduction**
+
+All pages in jQuery Mobile are built with clean, semantic HTML to ensure compatibility with pretty much any web-enabled device. In devices that interpret CSS and JavaScript, jQuery Mobile applies progressive enhancement techniques to unobtrusively transform the page into a rich, interactive experience that leverages the power of jQuery and CSS3. Accessibility features such as WAI-ARIA are also added when needed to ensure that the pages work for screen readers (like iOS's mobile VoceOver) and other assistive technologies. Events are normalized in jQuery Mobile to streamline the process of supporting touch, mouse and cursor focus-based user input methods with a simple API. The jQuery Mobile framework is designed to be very fast and easy enough to allow designers to build complex mobile-optimized web sites and apps with minimal JavaScript knowledge, yet powerful and extensible enough for experienced developers to build highly customized experiences.
+
+The jQuery Mobile library uses a ```mobilize()``` function that automatically initializes plugins for all the jQuery Mobile widgets found on a page. HTML5 ```data-role``` attributes in HTML markup act as the trigger for the mobilize function. For example, a ```data-role="listview"``` attribute on an simple unordered list tells the ```mobilize()``` function to apply all the CSS classes and JavaScript behaviors required to transform a list of links into a finger-friendly mobile list view widget. Developers can choose to omit the ```mobilize()``` function and write their own tools to trigger the jQuery Mobile plugins, but it is a convenient way to unobtrusively apply the plugins in consistent way.
+
+Every layout and widget is designed around a new object-oriented CSS framework to support rich theming of sites and applications built with jQuery Mobile. Theming works similarly to the jQuery UI ThemeRoller system but with a few important improvements:
+
+* Richer designs are now possible because themes now include multiple color "swatches": 4 bars with matching buttons for each, 3 content areas that can be freely mixed and matched to create a lot of visual texture
+* Open-ended
+* All backgrounds now use CSS3 gradients to dramatically reduce file size and number of server requests 
+* A simplified icon set only includes the most commonly used icons in either black or white colors to reduce the image weight
+
+
 **General page structure**
-
-All pages in jQuery Mobile are built with clean, semantic HTML to ensure broad compatibility with pretty much any web-enabled device. In devices that interpret CSS and JavaScript, jQuery Mobile applies progressive enhancement techniques to unobtrusively transform the page into a rich, interactive experience that leverages the power of jQuery and CSS3. This framework is designed to be very fast and easy to use so designers and developers can build complex mobile-optimized web apps and sites with little or no JavaScript knowledge but powerful and extensible enough to work for experienced developers to build highly customized experiences.
-
-The jQuery Mobile library uses a ```mobilize()``` function that automatically initializes the mobile plugins for all the widgets found on a page. Custom HTML5 ```data``` attributes in HTML markup are used to identify the role of the code and act as the trigger for the mobilize function. For example, a ```data-role="listview"``` attribute on an unordered list tells the mobilize function to apply all the CSS classes and JavaScript behaviors required to transform a simple list of links into a finger-friendly mobile list view widget. Developers can choose to omit the ```mobilize()``` function and write their own tools to trigger the jQuery Mobile plugins, but it is a convenient way to unobtrusively apply the plugins in consistent way.
-
 Following HTML markup conventions are essential to this approach because markup is the primary mechanism we use to configure the mobile experience in jQuery Mobile. Validate your code and always avoid the use of inline styles or JavaScript event handlers to ensure the best results. 
 
 A jQuery Mobile site starts with an HTML5 'doctype'. In the 'head', references to jQuery, jQuery Mobile and the mobile theme CSS are all required to start things off:
@@ -90,13 +99,15 @@ Up to 2 buttons can be added to the header bar and each must be an anchor elemen
 		</div>
 	</div>
 ```
-Any link added inside the header block will by automatically styled as a button that matches the bar color will adjust their width to fit the length of the button text and icons. To make a button stand out as a primary call to action, the ```data-theme``` attribute can be used to specify a contrasting button color from a different theme swatch. For example, if we set the header to theme "c" (light gray), both buttons would be styled as the "c" button by default. If we wanted the Save button to visually pop, we can override the color by setting the ```data-theme``` attribute to "b" (blue in our default theme) on the Save button's link.
+Any link added inside the header block will by automatically styled as a button that matches the bar color will adjust their width to fit the length of the button text and icons. 
+
+To make a button stand out as a primary call to action, the ```data-theme``` attribute can be used to specify a contrasting button color from a different theme swatch. For example, if we set the header to theme "c" (light gray), both buttons would be styled as the "c" button by default. If we wanted the Save button to visually pop, we can override the color by setting the ```data-theme``` attribute to "b" (blue in our default theme) on the Save button's link.
 
 ```html
 	<div data-role="page">
 		<div data-role="header" data-theme="c">
-			<h1>Page Title</h1>
 			<a href="index.php">Cancel</a>
+			<h1>Page Title</h1>
 			<a href="add-user.php" data-theme="b">Save</a>
 		</div>
 	</div>
