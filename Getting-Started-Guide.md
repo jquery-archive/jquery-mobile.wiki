@@ -152,9 +152,12 @@ The Nav Bar widget can be added to the page to provide a navigation bar that acc
 
 The Content Area is the main part of the page and it can contain a wide range of widgets or custom HTML markup. The jQuery Mobile framework includes a number of common mobile design patterns as widgets:
 
-* **List views** are used for listing information, providing navigation and displaying result sets. In the most basic form, a list is an unordered list where each item can contain a range of content such titles, descriptions, thumbnails, counts or other data. By adding a link to content inside a list item, the list becomes a navigation component that allows the whole list row to become clickable. The framework also suports split buttons that provides two linked paths for each row and adds the ability to easily add a search filter capability that automatically winnows the list as you type. LINK TO WIDGET PAGE
+* **List views** are used for listing information, providing navigation and displaying result sets. In the most basic form, a list is an unordered list where each item can contain a range of content such titles, descriptions, thumbnails, counts or other data. By adding a link to content inside a list item, the list becomes a navigation component that allows the whole list row to become clickable. The framework also supports split buttons that provides two linked paths for each row, nested and AJAX lists, and adds the ability to easily add a search filter capability that automatically winnows the list as you type. LINK TO WIDGET PAGE
 
-* **Forms** are used for collecting user input and the framework includes fully themed and finger-friendly versions of all standard HTML form elements (text input, textarea, select, checkbox, radio button) and adds a few advanced form widgets (slider, flip switch). All forms elements start with semantic HTML markup to ensure that they will be functional and clearly organized in the absence of advanced scripts and styles. The Live Form plugin makes it easy to AJAX-ify forms so they submit based on used actions and process the AJAX response in a simple way.
+* **Forms** are used for collecting user input and the framework includes fully themed and finger-friendly versions of all standard HTML form elements (text input, textarea, select, checkbox, radio button) and adds a few advanced form widgets (slider, flip switch, button toggles, search field). All forms elements start with semantic HTML markup to ensure that they will be functional and clearly organized in the absence of advanced scripts and styles. The Live Form plugin makes it easy to AJAX-ify forms so they submit based on used actions and process the AJAX response in a simple way. LINK TO WIDGET PAGE
+
+
+
 
 ** Footer **
 
