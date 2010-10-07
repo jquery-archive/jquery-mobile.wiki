@@ -156,6 +156,17 @@ The Content Area is essentially the body of the 'page' and can contain custom HT
 
 * **Forms** are used for collecting user input and the framework includes fully themed and finger-friendly versions of all standard HTML form elements (text input, textarea, select, checkbox, radio button) and adds a few advanced form widgets (slider, flip switch, button toggles, search field). All forms elements start with semantic HTML markup to ensure that they will be functional and clearly organized in the absence of advanced scripts and styles. The Live Form plugin makes it easy to AJAX-ify forms so they submit based on used actions and process the AJAX response in a simple way. LINK TO WIDGET PAGE
 
+For custom page layouts, it's simple to add any HTML markup to the ```content``` container and apply styles to format the page. By default, the ```content```container is pretty much unstyled so there is no padding on the container (to allow for full-width widgets like list views). We
+
+```html
+	<div data-role="page">
+		<div data-role="header">...</div>
+		<div data-role="content">
+		  My content goes here.
+		</div>
+		<div data-role="footer">...</div>
+	</div>
+```
 
 
 
@@ -178,5 +189,5 @@ One common scenario is to have a few buttons in the footer. Just like the header
 	</div>
 
 ```
-In situations where the footer is being used as a global navigation element, you may want the footer to appear like it is fixed in place between page transitions. This can be accomplished by ```data-id```
+In situations where the footer is being used as a global navigation element, you may want the footer to appear like it is fixed in place between page transitions. This can be accomplished by using the persistent footer feature included in jQuery Mobile. To make a footer appear to stay in place between transitions, simply add the ```data-id``` attribute to the footer of both pages and use the same ```id``` value for each. For example, by adding ```data-id="myfooter"``` to the current page and the target page, the framework will keep the footer anchors in the same spot during the page animation. This effect will only work correctly if the header and footer toolbars are set to sticky so they are in view during the transition.
 
