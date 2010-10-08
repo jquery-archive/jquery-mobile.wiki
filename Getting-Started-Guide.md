@@ -43,6 +43,17 @@ Inside the ```<body>``` tag, each view or "page" on the mobile device is identif
 		...
 	</div>
 ```
+
+Within the "page" container, any valid HTML markup can be used, but for typical pages in jQuery Mobile, the immediate children of a "page" are divs with data-roles of ```"header"```, ```"content"```, and ```"footer"```.  
+
+```html
+	<div data-role="page">
+		<div data-role="header">...</div>
+		<div data-role="content">...</div>
+		<div data-role="footer">...</div>
+	</div>
+```
+
 A single HTML document can contain either a single 'page' or, by stacking multiple divs with a ```data-role``` of ```"page"```, multiple 'pages' can be assembled and loaded together. This allows you to build a small site of application within a single document and jQuery Mobile will simply display the first 'page' it finds in the source order when the page loads. 
 
 Here is an example of a 2 "page" site built with two jQuery Mobile divs navigated by linking to an ID placed on each page wrapper. Note that the IDs on the page wrappers are only needed to support the internal page linking and are optional if each page is a separate HTML document.
@@ -61,17 +72,7 @@ Here is an example of a 2 "page" site built with two jQuery Mobile divs navigate
 jQuery Mobile automates the process of animating between pages, loading external pages via AJAX and tracking page history to support the Back button and deep linking. If linking between 2 "pages" inside the same HTML document, the framework will simply animate between the two page divs. If a link points to an external HTML page, jQuery Mobile will unobtrusively formulate an AJAX request based on the link's ``href``` (Hijax), display the loading spinner, append the new page's content, apply the ```mobilize()``` function, then animate the page into view. In either situation, jQuery Mobile updates the page's URL hash to track the current page view and enable Back button support, deep-linking and bookmarking. Learn more about the technical details of the [[Page-Navigation-Model]].
 
 
-**Elements of a page** 
 
-Within the "page" container, any valid HTML markup can be used, but for typical pages in jQuery Mobile, the immediate children of a "page" are divs with data-roles of ```"header"```, ```"content"```, and ```"footer"```.  
-
-```html
-	<div data-role="page">
-		<div data-role="header">...</div>
-		<div data-role="content">...</div>
-		<div data-role="footer">...</div>
-	</div>
-```
 
 **Header bar**
 
