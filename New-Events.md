@@ -1,7 +1,7 @@
 * hashchange
 * touchstart
 * touchmove
-* touchstop
+* touchend
 * scrollstart
 * scrollstop
 * orientationchange
