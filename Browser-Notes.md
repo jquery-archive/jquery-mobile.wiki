@@ -16,6 +16,7 @@ This page contains notes on the various problems, tips, and tricks that exist fo
 * If you animate the opacity and 2d transform properties via JS, they are not hardware accelerated.
 * If you use 3d transforms, hardware acceleration will be used, even if animated via JS.
     * We need to be careful with transform animations since the items being animated are cached in memory.
+    * If the dimension of an element being transformed exceeds 1024px in any dimension, flashing will occur as new areas are exposed within the view port (tile rendering).This can be reduced by placing translate3d() transforms on child elements that break what is being rendered into smaller pieces. This technique should be used with caution since this requires more memory.
 
 #####Bugs
 
