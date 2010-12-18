@@ -13,7 +13,7 @@
 			*  **controlgroup**
 			*  **fieldcontain**
 			*  **collapsible**
-			*  **collapsible**
+			*  **collapsible-set** A set that contains multiple collapsibles, when you open one the other gets closed.
 			*  **nojs**
 			*  **ajaxform**
 * **data-rel**: used on a link to specify the data-role of the linked page. Example: data-rel="dialog" will create a dialog.
