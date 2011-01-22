@@ -2,29 +2,70 @@
 
 **iOS 3.x-4.x**
 
-All features work as designed across all iOS test devices, including iPhone, iPod touch, iPad and emulators. We would like to improve overall responsiveness and smooth out page transitions but everything is working.
+All features work and pages render as designed across all iOS test devices, including iPhone, iPod touch, iPad and emulators. We would like to improve overall responsiveness and smooth out page transitions but everything is working.
 
 **Android 1.6-2.3**
 
-All features work as designed across our Android test devices: HTC Incredible (2.2), Motorola Droid (2.2), Nook Color (2.1), and Google G1 (1.6) or any of the emulators. Navigation with the touchscreen works great, but the navigation roller ball has some issues on some text inputs, the flip switch, slider and selects that can be solved. Older devices like the G1 can be laggy and become unresponsive on more complex pages.
+All features work and pages render as designed across our Android test devices: HTC Incredible (2.2), Motorola Droid (2.2), Nook Color (2.1), and Google G1 (1.6) or any of the emulators. Navigation with the touchscreen works great, but the navigation roller ball has some issues on some text inputs, the flip switch, slider and selects that can be solved. Older devices like the G1 can be laggy and become unresponsive on more complex pages.
 
 **Palm/HP WebOS**
 
-All features work as designed on the Palm Pixi or Pre test devices running 1.4 or the emulators. Known issues and workarounds:
+All features work and pages render as designed on the Palm Pixi or Pre test devices running 1.4 or the emulators. Known issues and workarounds:
 
 * The current scroll offset (scrollTop property) isn't reported correctly by this browser so it's not possible to accurately position an element like a overlay or toolbar on the screen. For this reason, we make sure that the fixed position toolbars will not by dynamically positioned on this platform on scroll and instead are positioned inline. On the custom select menus, we don't show the smaller, floating select menu for short lists and always use the full-page style menu to avoid positioning issues.
 
 * The native browser doesn't properly support select elements with the multiple attribute so choosing to use a native select menu for multi-select controls will result in a unusable form on this platform. We recommend using the custom control we provide in mobile for these situation.
 
+* The slider handle isn't draggable so you either need to enter a value into the text input or click the handle to focus it, then tap the slider track to jump it to a new position. We're looking into ways to make this work better on this browser.
+
+* CSS gradients aren't supported by this browser so the flat background color is rendered instead. Text- and box-shadow don't seem to be supported as well, but these gracefully degrade.
+
+* CSS transforms/animations aren't support so pages just switch without transitions
+
+
 **Blackberry 6**
 
-All features work as designed on the test devices, including the Torch and Style devices, as well as the emulators. We have been testing features with both touch input and the cursor-based input via the touchpad. Known issues and workarounds:
+All features work and pages render as designed on the test devices, including the Torch and Style devices, as well as the emulators. We have been testing features with both touch input and the cursor-based input via the touchpad. Known issues and workarounds:
 
 * The webkit-based browser has a serious display bug that causes the background color of an element to bleed outside of a rounded corner if both border-radius and box-shadow CSS properties are applied on the same element. This was causing all the lists, buttons and form elements to look very rough so we have implemented a workaround to not apply the box-shadow to elements on this browser to improve the rounded corners rendering.
+
+* The slider handle isn't draggable so you either need to enter a value into the text input or click the handle to focus it, then tap the slider track to jump it to a new position. We're looking into ways to make this work better on this browser.
+
+
+**Firefox Mobile (Fennic)**
+
+All features work and pages render as designed in the latest builds of Firefox Mobile on Android. Known issues and workarounds:
+
+* The slider handle isn't draggable so you either need to enter a value into the text input or click the handle to focus it, then tap the slider track to jump it to a new position. We're looking into ways to make this work better on this browser.
+
+
+** Opera Mobile/Mini **
+
+All features work and pages render as designed in Opera Mobile 10.1 and Opera Mini on Android. Known issues and workarounds:
+
+* The slider handle isn't draggable so you either need to enter a value into the text input or click the handle to focus it, then tap the slider track to jump it to a new position. We're looking into ways to make this work better on this browser.
+
+* On Opera mini, the custom select menus are positioned at the top of the screen so they look broken. We're looking into a fix for this.
 
 **Blackberry 5**
 
 We are still actively debugging this browser to see how good an experience we can provide. There are a fair amount of rendering and script issues and some clicks are being lost so this platform is pretty rough. Known issues and workarounds:
-* There is no support for hash change tracking in this browser so when using the Ajax-based navigation system, the Back button does not move you back through the history stack, instead you go the last web page before the first mobile page. We've had RIM look into this issue and there doesn't seem to be any way to get a hashchange to be added to the history stack so this isn't a fixable bug so we're actively looking into ways to detect hashchange support to downgrade failing browsers into a non-Ajax navigation system (i.e. each link will load a new page) which is probably our best option.
+
+* T there is no support for hash change tracking in this browser so all navigation within the jQuery Mobile Ajax experience isn't tracked as steps in the history and the Back button doesn't work as expected. We've had RIM engineers look into this issue and there doesn't seem to be any way to get a hashchange event to be added to the history stack so this isn't a fixable bug. We're actively looking into ways to detect hashchange support to downgrade failing browsers into a non-Ajax navigation system (i.e. each link will load a new page) which is probably our best option.
+
+**Nokia S60**
+
+We are still actively debugging this browser to see how good an experience we can provide. In alpha 3, we managed to track down a pretty major script bug related that was completely preventing the page from being enhanced at all. At this stage, the pages render pretty well but there are some rough spots that need debugging. Known issues and workarounds:
+
+* Like BB5, there is no support for hash change tracking in this browser so all navigation within the jQuery Mobile Ajax experience isn't tracked as steps in the history and the Back button doesn't work as expected. There doesn't seem to be any way to get a hashchange to be added to the history stack so this isn't a fixable bug. We're actively looking into ways to detect hashchange support to downgrade failing browsers into a non-Ajax navigation system (i.e. each link will load a new page) which is probably our best option.
+
+**Windows Phone 7**
+
+We currently exclude this platform from jQuery Mobile because we use media query support as the criteria for whether a browser is enhanced. We will be receiving a test device soon and once we're satisfied with the experience, we can let IE into the enhanced experience by using some conditional comments instead of making an exception based on UA detection. We plan on supporting this platform for the 1.0 release.
+
+**Samsung Bada**
+
+We don't currently have any test devices for this platform so support is unknown. We need to get better device and emulator coverage to assess the feasibility of supporting this for the 1.0 release.
+
 
 [[View All Pages|_pages]]
