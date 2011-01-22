@@ -1,6 +1,6 @@
-## Supported platforms // Updated January 22, 2010
+## Supported platforms 
 
-
+Updated January 22, 2010 // This is the current status of our supported platforms and browsers, listed in alphabetical order.
 
 # **Android 1.6-2.3**
 
