@@ -29,7 +29,7 @@ All features work and pages render as designed on the test devices, including th
 
 We are still actively debugging this browser to see how good an experience we can provide (can we provide and A grade experience?). There are a fair amount of rendering and script issues and some clicks are being lost so this platform is pretty rough. Known issues and workarounds:
 
-* T there is no support for hash change tracking in this browser so all navigation within the jQuery Mobile Ajax experience isn't tracked as steps in the history and the Back button doesn't work as expected. We've had RIM engineers look into this issue and there doesn't seem to be any way to get a hashchange event to be added to the history stack so this isn't a fixable bug. We're actively looking into ways to detect hashchange support to downgrade failing browsers into a non-Ajax navigation system (i.e. each link will load a new page) which is probably our best option.
+* There is no support for hash change tracking in this browser so all navigation within the jQuery Mobile Ajax experience isn't tracked as steps in the history and the Back button doesn't work as expected. We've had RIM engineers look into this issue and there doesn't seem to be any way to get a hashchange event to be added to the history stack so this isn't a fixable bug. We're actively looking into ways to detect hashchange support to downgrade failing browsers into a non-Ajax navigation system (i.e. each link will load a new page) which is probably our best option.
 
 ***
 
