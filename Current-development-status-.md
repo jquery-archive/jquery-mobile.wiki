@@ -11,9 +11,9 @@ Updated January 22, 2010 // This is the current status of our supported platform
 
 All features work and pages render as designed across our Android test devices: HTC Incredible (2.2), Motorola Droid (2.2), Nook Color (2.1), and Google G1 (1.6) or any of the emulators. Navigation with the touchscreen works great, but the navigation roller ball has some issues on some text inputs, the flip switch, slider and selects that can be solved. Older devices like the G1 can be laggy and become unresponsive on more complex pages.
 
-
+ 
 ***
-
+ 
 
 # **Blackberry 6**
 
