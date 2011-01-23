@@ -44,7 +44,7 @@ All features work and pages render as designed in the latest builds of Firefox M
 
 # **iOS 3.x-4.x**
 
-All features work and pages render as designed across all iOS test devices, including iPhone, iPod touch, iPad and emulators. We would like to improve overall responsiveness and smooth out page transitions but everything is working really weel and this platform probably has the best overall experience because of the hardware accelerated transitions and sull support of CSS3 properties for shadows, gradients and rounded corners. We have included a full set of retina display optimized icons that are automatically applied to any device with a very high resolution display.
+All features work and pages render as designed across all iOS test devices, including iPhone, iPod touch, iPad and emulators. We would like to improve overall responsiveness and smooth out page transitions but everything is working really well. The iOS platform probably has the best overall experience because of the hardware-accelerated transitions and full support of CSS3 properties for shadows, gradients and rounded corners. We have included a full set of retina display optimized icons that are automatically applied to any device with a very high resolution display.
 
 ***
 
