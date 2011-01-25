@@ -8,6 +8,9 @@
 * **WinMo 6.5** - HTC
 * **Win Phone 7** - HTC Surround (On order)
 * **Kindle 3**
+* **Firefox Mobile (Fennic)** - Android 2.2
+* **Opera Mobile (10.1)** - Android 2.2
+* **Opera Mini (Fennic)** - Android 2.2, iOS 4.2
 
 ***
 
