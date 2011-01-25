@@ -12,6 +12,12 @@
 * **Opera Mobile (10.1)** - Android 2.2
 * **Opera Mini (Fennic)** - Android 2.2, iOS 4.2
 
+# Kin Blas
+* **iOS** - iPodTouch (4.2.1), iPad (4.2.1) 
+* **Android** - HTC Incredible (2.2), Droid X (2.1) + emulators 
+* **Blackberry** - Torch (6)
+* **Palm WebOS** - emulators 
+
 ***
 
 
