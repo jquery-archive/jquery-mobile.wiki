@@ -18,8 +18,6 @@
 * **Blackberry** - Torch (6)
 * **Palm WebOS** - emulators 
 
-***
-
 # Jörn Zaefferer
 * **iOS** - iPhone 3GS (4.x) + emulators
 * **Symbian** C7 (+ emulators, probably, via QT SDK)
