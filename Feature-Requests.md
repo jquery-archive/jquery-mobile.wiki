@@ -7,3 +7,7 @@ As the project moves toward a beta and the eventual 1.0 we'll be focusing on pul
 ## core
 
 * $.mobile.autoInitialize - toreym - defer page initialization until invoked
+
+## navigation
+
+* $.mobile.pushStateNavigate - yappo - allow the user to toggle pushstate navigation support 
