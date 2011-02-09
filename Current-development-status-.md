@@ -107,6 +107,8 @@ We currently exclude this platform from jQuery Mobile because we use media query
 
 If our coding practices are followed (PE, semantic markup), sites built with jQuery Mobile should be functional on any device that understands HTML, including basic featurephones. We still need to develop an attractive basic stylesheet that can provide better baseline styles for these devices.
 
+The Amazon Kindle supports jquerymobile for most features.
+
 ***
 
 
