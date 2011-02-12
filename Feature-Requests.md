@@ -6,7 +6,7 @@ As the project moves toward a beta and the eventual 1.0 we'll be focusing on pul
 
 ## core
 
-* $.mobile.autoInitialize - toreym - defer page initialization until invoked
+* [$.mobile.autoInitialize](https://github.com/jquery/jquery-mobile/pull/974) - toreym - defer page initialization until invoked
 
 ## navigation
 
