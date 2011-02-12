@@ -10,7 +10,7 @@ As the project moves toward a beta and the eventual 1.0 we'll be focusing on pul
 
 ## navigation
 
-* $.mobile.pushStateNavigate - yappo - allow the user to toggle pushstate navigation support
+* [$.mobile.pushStateNavigate](https://github.com/jquery/jquery-mobile/pull/974) - yappo - allow the user to toggle pushstate navigation support
 
 ## slider
 
