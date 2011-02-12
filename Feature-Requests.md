@@ -14,4 +14,4 @@ As the project moves toward a beta and the eventual 1.0 we'll be focusing on pul
 
 ## slider
 
-* input range step support - a2ikm - slider step-wise movement
+* [input range step support](https://github.com/jquery/jquery-mobile/pull/620) - a2ikm - slider step-wise movement
