@@ -10,4 +10,8 @@ As the project moves toward a beta and the eventual 1.0 we'll be focusing on pul
 
 ## navigation
 
-* $.mobile.pushStateNavigate - yappo - allow the user to toggle pushstate navigation support 
+* $.mobile.pushStateNavigate - yappo - allow the user to toggle pushstate navigation support
+
+## slider
+
+* input range step support - a2ikm - slider step-wise movement
