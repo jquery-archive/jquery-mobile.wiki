@@ -55,9 +55,12 @@ As the project moves toward a beta and the eventual 1.0 we'll be focusing on pul
 
 ## new widgets
 
-* [Growl-style notification messages](https://github.com/jquery/jquery-mobile/issues/issue/499) - sunkencity 
-* [Window shade type pattern](https://github.com/jquery/jquery-mobile/issues/issue/76) - jblas 
-* [Add autocomplete from UI](https://github.com/jquery/jquery-mobile/issues/issue/298) - valkum 
+* [growl-style notification messages](https://github.com/jquery/jquery-mobile/issues/issue/499) - sunkencity 
+* [window shade type pattern](https://github.com/jquery/jquery-mobile/issues/issue/76) - jblas 
+* [add autocomplete from UI](https://github.com/jquery/jquery-mobile/issues/issue/298) - valkum 
+* [draggable element](https://github.com/jquery/jquery-mobile/issues/issue/630) - alx 
+* [swipe carousel](https://github.com/jquery/jquery-mobile/issues/issue/296) - victorhooi 
+
 
 ## build scripts
 
