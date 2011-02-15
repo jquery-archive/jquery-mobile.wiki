@@ -11,6 +11,7 @@ As the project moves toward a beta and the eventual 1.0 we'll be focusing on pul
 ## listview
 
 * [data-role=subpage](https://github.com/jquery/jquery-mobile/pull/512) - medovob - allow arbitrary nested content in list views
+* [animations](https://github.com/jquery/jquery-mobile/pull/675) - grandecomplex - add animations to listviews
 
 ## navigation
 
