@@ -32,7 +32,7 @@ As the project moves toward a beta and the eventual 1.0 we'll be focusing on pul
 
 * [$.mobile.pushStateNavigate](https://github.com/jquery/jquery-mobile/pull/974) - yappo - allow the user to toggle pushstate navigation support
 
-* [Growl-style notification messages](https://github.com/jquery/jquery-mobile/issues/issue/471) - tiegs - allow the user to toggle pushstate navigation support
+* [Parameters for pages](https://github.com/jquery/jquery-mobile/issues/issue/471) - tiegs 
 
 * [Add multiple pages at once](https://github.com/jquery/jquery-mobile/issues/issue/549) - morinel 
 
