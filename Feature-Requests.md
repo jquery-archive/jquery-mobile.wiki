@@ -21,6 +21,8 @@ As the project moves toward a beta and the eventual 1.0 we'll be focusing on pul
 
 * [$.mobile.pushStateNavigate](https://github.com/jquery/jquery-mobile/pull/974) - yappo - allow the user to toggle pushstate navigation support
 
+* [Growl-style notification messages](https://github.com/jquery/jquery-mobile/issues/issue/471) - tiegs - allow the user to toggle pushstate navigation support
+
 ## slider
 
 * [input range step support](https://github.com/jquery/jquery-mobile/pull/620) - a2ikm - slider step-wise movement
@@ -31,3 +33,7 @@ As the project moves toward a beta and the eventual 1.0 we'll be focusing on pul
 * [add filter to long selects](https://github.com/jquery/jquery-mobile/issues/issue/758) - naton - This may be a performance issue, but is a good idea
 
 * [horizontal alignment for multiple select menus](https://github.com/jquery/jquery-mobile/issues/issue/770) - psmiley - Perhaps look at extending the controlgroup mechanism for this
+
+## New widgets
+
+* [Growl-style notification messages](https://github.com/jquery/jquery-mobile/issues/issue/499) - sunkencity 
