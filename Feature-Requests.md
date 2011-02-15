@@ -6,7 +6,7 @@ As the project moves toward a beta and the eventual 1.0 we'll be focusing on pul
 
 ## controlGroup
 
-[refresh control groups](https://github.com/jquery/jquery-mobile/pull/1043) - stomlinson
+[refresh control groups](https://github.com/jquery/jquery-mobile/pull/1043) - stomlinson - refresh allows for alteration with js while maintaining the styling
 
 ## core
 
