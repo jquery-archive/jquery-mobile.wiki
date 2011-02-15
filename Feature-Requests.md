@@ -28,6 +28,9 @@ As the project moves toward a beta and the eventual 1.0 we'll be focusing on pul
 
 * [Touch-drag to re-order lists](https://github.com/jquery/jquery-mobile/issues/issue/271) - dlaidlaw 
 
+* [Nested lists behave like accordions](hhttps://github.com/jquery/jquery-mobile/issues/issue/958) - stoneface 
+
+
 ## navigation
 
 * [$.mobile.pushStateNavigate](https://github.com/jquery/jquery-mobile/pull/974) - yappo - allow the user to toggle pushstate navigation support
