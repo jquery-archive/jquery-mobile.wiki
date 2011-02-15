@@ -4,6 +4,10 @@ As the project moves toward a beta and the eventual 1.0 we'll be focusing on pul
 
 * Feature identification - github user handle - description
 
+## controlGroup
+
+[refresh control groups](https://github.com/jquery/jquery-mobile/pull/1043) - stomlinson
+
 ## core
 
 * [$.mobile.autoInitialize](https://github.com/jquery/jquery-mobile/pull/956) - toreym - defer page initialization until invoked
