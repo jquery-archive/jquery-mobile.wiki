@@ -4,6 +4,12 @@ As the project moves toward a beta and the eventual 1.0 we'll be focusing on pul
 
 * Feature identification - github user handle - description
 
+
+## buttons
+
+* [button-free style for toolbars](https://github.com/jquery/jquery-mobile/issues/issue/174) - toddparker 
+
+
 ## controlGroup
 
 [refresh control groups](https://github.com/jquery/jquery-mobile/pull/1043) - stomlinson - refresh allows for alteration with js while maintaining the styling
@@ -12,10 +18,15 @@ As the project moves toward a beta and the eventual 1.0 we'll be focusing on pul
 
 * [$.mobile.autoInitialize](https://github.com/jquery/jquery-mobile/pull/956) - toreym - defer page initialization until invoked
 
+* [Add version check and exception for jQuery version ](https://github.com/jquery/jquery-mobile/issues/issue/565) - umbrae 
+
 ## listview
 
 * [data-role=subpage](https://github.com/jquery/jquery-mobile/pull/512) - medovob - allow arbitrary nested content in list views
+
 * [animations](https://github.com/jquery/jquery-mobile/pull/675) - grandecomplex - add animations to listviews
+
+* [Touch-drag to re-order lists](https://github.com/jquery/jquery-mobile/issues/issue/271) - dlaidlaw 
 
 ## navigation
 
@@ -25,21 +36,28 @@ As the project moves toward a beta and the eventual 1.0 we'll be focusing on pul
 
 * [Add multiple pages at once](https://github.com/jquery/jquery-mobile/issues/issue/549) - morinel 
 
-## slider
-
-* [input range step support](https://github.com/jquery/jquery-mobile/pull/620) - a2ikm - slider step-wise movement
-* [step values < 1](https://github.com/jquery/jquery-mobile/pull/963) - mcculloughsean
-
 ## select
 
 * [add filter to long selects](https://github.com/jquery/jquery-mobile/issues/issue/758) - naton - This may be a performance issue, but is a good idea
 
 * [horizontal alignment for multiple select menus](https://github.com/jquery/jquery-mobile/issues/issue/770) - psmiley - Perhaps look at extending the controlgroup mechanism for this
 
+## slider
+
+* [input range step support](https://github.com/jquery/jquery-mobile/pull/620) - a2ikm - slider step-wise movement
+* [step values < 1](https://github.com/jquery/jquery-mobile/pull/963) - mcculloughsean
+* [add min/max fill](https://github.com/jquery/jquery-mobile/issues/issue/154) - toddparker
+
+## theme system
+
+* [Icons based on CSS](https://github.com/jquery/jquery-mobile/issues/issue/43) - toddparker 
+
+
 ## new widgets
 
 * [Growl-style notification messages](https://github.com/jquery/jquery-mobile/issues/issue/499) - sunkencity 
-
+* [Window shade type pattern](https://github.com/jquery/jquery-mobile/issues/issue/76) - jblas 
+* [Add autocomplete from UI](https://github.com/jquery/jquery-mobile/issues/issue/298) - valkum 
 
 ## build scripts
 
