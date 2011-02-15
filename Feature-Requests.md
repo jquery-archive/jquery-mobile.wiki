@@ -25,3 +25,7 @@ As the project moves toward a beta and the eventual 1.0 we'll be focusing on pul
 
 * [input range step support](https://github.com/jquery/jquery-mobile/pull/620) - a2ikm - slider step-wise movement
 * [step values < 1](https://github.com/jquery/jquery-mobile/pull/963) - mcculloughsean
+
+## select
+
+* [add filter to long selects](hhttps://github.com/jquery/jquery-mobile/issues/issue/758) - naton - This may be a performance issue, but is a good idea
