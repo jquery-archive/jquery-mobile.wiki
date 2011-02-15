@@ -28,4 +28,6 @@ As the project moves toward a beta and the eventual 1.0 we'll be focusing on pul
 
 ## select
 
-* [add filter to long selects](hhttps://github.com/jquery/jquery-mobile/issues/issue/758) - naton - This may be a performance issue, but is a good idea
+* [add filter to long selects](https://github.com/jquery/jquery-mobile/issues/issue/758) - naton - This may be a performance issue, but is a good idea
+
+* [horizontal alignment for multiple select menus](https://github.com/jquery/jquery-mobile/issues/issue/770) - psmiley - Perhaps look at extending the controlgroup mechanism for this
