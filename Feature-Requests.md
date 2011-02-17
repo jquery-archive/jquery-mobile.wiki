@@ -20,6 +20,11 @@ As the project moves toward a beta and the eventual 1.0 we'll be focusing on pul
 
 * [Add version check and exception for jQuery version ](https://github.com/jquery/jquery-mobile/issues/issue/565) - umbrae 
 
+## Form elements (general)
+
+* Consider creating a more compact form style like the iOS preferences panel. Many people have tried to add form elements to listviews to accomplish this effect but that causes a lot of issue because lists are only intended for link list navigation and can really cause formatting and click/tap issues with form elements.
+
+
 ## listview
 
 * [data-role=subpage](https://github.com/jquery/jquery-mobile/pull/512) - medovob - allow arbitrary nested content in list views
@@ -50,6 +55,10 @@ As the project moves toward a beta and the eventual 1.0 we'll be focusing on pul
 * [input range step support](https://github.com/jquery/jquery-mobile/pull/620) - a2ikm - slider step-wise movement
 * [step values < 1](https://github.com/jquery/jquery-mobile/pull/963) - mcculloughsean
 * [add min/max fill](https://github.com/jquery/jquery-mobile/issues/issue/154) - toddparker
+
+## text input
+
+* [controlgroup styling of vertically grouped text inputs](https://github.com/jquery/jquery-mobile/issues/1031) - codeconsole - like the iOS site login overlay
 
 ## theme system
 
