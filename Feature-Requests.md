@@ -20,7 +20,7 @@ As the project moves toward a beta and the eventual 1.0 we'll be focusing on pul
 
 * [Add version check and exception for jQuery version ](https://github.com/jquery/jquery-mobile/issues/issue/565) - umbrae 
 
-## Form elements (general)
+## form elements (general)
 
 * Consider creating a more compact form style like the iOS preferences panel. Many people have tried to add form elements to listviews to accomplish this effect but that causes a lot of issue because lists are only intended for link list navigation and can really cause formatting and click/tap issues with form elements.
 
@@ -33,7 +33,9 @@ As the project moves toward a beta and the eventual 1.0 we'll be focusing on pul
 
 * [Touch-drag to re-order lists](https://github.com/jquery/jquery-mobile/issues/issue/271) - dlaidlaw 
 
-* [Nested lists behave like accordions](hhttps://github.com/jquery/jquery-mobile/issues/issue/958) - stoneface 
+* [Nested lists behave like accordions](https://github.com/jquery/jquery-mobile/issues/issue/958) - stoneface 
+
+* [Expandable tree-like style for nested lists](https://github.com/jquery/jquery-mobile/issues/1111) - mojoaxel - for displaying nested lists not on sub pages, but on one single page by dropping down/inserting the sub elements below the parent list element
 
 
 ## navigation
