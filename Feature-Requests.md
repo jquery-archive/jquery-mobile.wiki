@@ -37,6 +37,7 @@ As the project moves toward a beta and the eventual 1.0 we'll be focusing on pul
 
 * [Expandable tree-like style for nested lists](https://github.com/jquery/jquery-mobile/issues/1111) - mojoaxel - for displaying nested lists not on sub pages, but on one single page by dropping down/inserting the sub elements below the parent list element
 
+* [aside element in place of class](https://github.com/jquery/jquery-mobile/pull/1062) - mohearn - asides are denoted by the class `ul-li-aside` where as use of the new element introduced in html5 would be nice.
 
 ## navigation
 
