@@ -76,7 +76,7 @@ As the project moves toward a beta and the eventual 1.0 we'll be focusing on pul
 * [draggable element](https://github.com/jquery/jquery-mobile/issues/issue/630) - alx 
 * [swipe carousel](https://github.com/jquery/jquery-mobile/issues/issue/296) - victorhooi 
 * [custom momentum scrolling](https://github.com/jquery/jquery-mobile/issues#issue/411) - dasch 
-
+* [photo viewer](https://github.com/jquery/jquery-mobile/issues/1167) - greenido
 
 ## build scripts
 
