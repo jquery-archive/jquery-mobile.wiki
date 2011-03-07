@@ -180,20 +180,20 @@ To add standard block padding to the content area, add the ```class=ui-body```  
 		</div><!-- end content -->
 	</div><!-- end page -->
 ```
-Now that the page content block is styled, you can add any HTML markup you want to built a page -- headers, lists, tables, etc. The framework provides a simple way to build CSS based columns through the ```grid``` block styles. Grids have preset configurations for 2 and 3 column layouts that can be used in any situation that requires columns. To build a 2 column (50/50%) layout, start by wrapping the column content in a parent container with a ```class``` of ```grid-a``` with child containers classed with ```block-a``` for the first column and and ```block-b``` for the second.
+Now that the page content block is styled, you can add any HTML markup you want to built a page -- headers, lists, tables, etc. The framework provides a simple way to build CSS based columns through the ```grid``` block styles. Grids have preset configurations for 2 and 3 column layouts that can be used in any situation that requires columns. To build a 2 column (50/50%) layout, start by wrapping the column content in a parent container with a ```class``` of ```ui-grid-a``` with child containers classed with ```ui-block-a``` for the first column and and ```ui-block-b``` for the second.
 
 ```html
 	<div data-role="page" data-theme="c">
 		<div data-role="header">My page</div>
 		<div data-role="content"  class="ui-body">
-			<div class="grid-a">
-				<div class="block-a">I'm the 1st column</div>
-				<div class="block-b">I'm the 2nd column</div>
-			</div><!-- end grid-a wrapper -->
+			<div class="ui-grid-a">
+				<div class="ui-block-a">I'm the 1st column</div>
+				<div class="ui-block-b">I'm the 2nd column</div>
+			</div><!-- end ui-grid-a wrapper -->
 		</div><!-- end content -->
 	</div><!-- end page -->
 ```
-There is a second grid for a 3 column layout (33/33/33%) that uses the same confuguration but uses ```class=grid-b``` on the parent and 3 child wrappers, each with ```block-a/b/c``` for the column child containers.
+There is a second grid for a 3 column layout (33/33/33%) that uses the same confuguration but uses ```class=ui-grid-b``` on the parent and 3 child wrappers, each with ```ui-block-a/b/c``` for the column child containers.
 
 
 ** Footer **
