@@ -83,4 +83,5 @@ As the project moves toward a beta and the eventual 1.0 we'll be focusing on pul
 
 ## build scripts
 
+* [Create a nightly JS file for easy testing](https://github.com/jquery/jquery-mobile/issues/602) -  kurteknikk 
 * [Add a compilation feature in Makefile to check for jQuery version](https://github.com/jquery/jquery-mobile/issues/issue/431) - bgrande 
