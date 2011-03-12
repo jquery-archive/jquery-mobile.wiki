@@ -8,6 +8,7 @@ As the project moves toward a beta and the eventual 1.0 we'll be focusing on pul
 ## buttons
 
 * [button-free style for toolbars](https://github.com/jquery/jquery-mobile/issues/issue/174) - toddparker 
+* [button styled as collapsible](https://github.com/jquery/jquery-mobile/issues/1035) - timtucker 
 
 
 ## controlGroup
