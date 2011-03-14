@@ -57,7 +57,7 @@ As the project moves toward a beta and the eventual 1.0 we'll be focusing on pul
 * [Customized ajax calls](https://github.com/jquery/jquery-mobile/issues/1183) - filip26 
 
 * [Loading and error functions](https://github.com/jquery/jquery-mobile/issues/950) - kurteknikk 
-
+** [also](https://github.com/jquery/jquery-mobile/pull/1158) - martinkou 
 
 ## select
 
