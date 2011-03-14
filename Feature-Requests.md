@@ -73,6 +73,7 @@ As the project moves toward a beta and the eventual 1.0 we'll be focusing on pul
 
 ## new widgets
 
+* Datepicker
 * [growl-style notification messages](https://github.com/jquery/jquery-mobile/issues/issue/499) - sunkencity (also here: https://github.com/jquery/jquery-mobile/pull/1122 )
 * [window shade type pattern](https://github.com/jquery/jquery-mobile/issues/issue/76) - jblas 
 * [add autocomplete from UI](https://github.com/jquery/jquery-mobile/issues/issue/298) - valkum 
@@ -82,6 +83,8 @@ As the project moves toward a beta and the eventual 1.0 we'll be focusing on pul
 * [photo viewer](https://github.com/jquery/jquery-mobile/issues/1167) - greenido
 * [scrolling segmented controls] (https://github.com/jquery/jquery-mobile/issues/1218) - phillpafford
 * [photo viewer] (https://github.com/jquery/jquery-mobile/issues/1167) - greenido
+* [themed modal overlay] (https://github.com/jquery/jquery-mobile/issues/1012) - jamesNK
+
 
 ## build scripts
 
