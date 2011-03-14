@@ -81,6 +81,7 @@ As the project moves toward a beta and the eventual 1.0 we'll be focusing on pul
 * [custom momentum scrolling](https://github.com/jquery/jquery-mobile/issues#issue/411) - dasch 
 * [photo viewer](https://github.com/jquery/jquery-mobile/issues/1167) - greenido
 * [scrolling segmented controls] (https://github.com/jquery/jquery-mobile/issues/1218) - phillpafford
+* [photo viewer] (https://github.com/jquery/jquery-mobile/issues/1167) - greenido
 
 ## build scripts
 
