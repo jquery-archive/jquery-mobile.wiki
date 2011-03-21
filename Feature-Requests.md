@@ -93,7 +93,7 @@ As the project moves toward a beta and the eventual 1.0 we'll be focusing on pul
 * [scrolling segmented controls] (https://github.com/jquery/jquery-mobile/issues/1218) - phillpafford
 * [photo viewer] (https://github.com/jquery/jquery-mobile/issues/1167) - greenido
 * [themed modal overlay] (https://github.com/jquery/jquery-mobile/issues/1012) - jamesNK
-
+* [signature ability with touch] (https://github.com/jquery/jquery-mobile/issues/1255) - phillpafford
 
 ## build scripts
 
