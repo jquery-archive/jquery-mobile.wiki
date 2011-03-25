@@ -48,6 +48,13 @@ All features work and pages render as designed across all iOS test devices, incl
 
 ***
 
+# **Windows Phone 7**
+
+As of Alpha 4, we now support WP7 and have been testing on a HTC Surround phone. All core features are fully functional and we're just working on tweaking performance and closing bugs. The browser in the current version of WP has similar capabilities as IE7 on the desktop so there is no support for advanced CSS properties like border-radius, bo- and text- shadow that we use extensively in the framework so some of the visual polish isn't present. In late 2011, Microsoft plans to replace the rendering engine with IE9 which will dramatically improve the speed and rendering quality. 
+
+***
+
+
 # **MeeGo**
 
 We don't currently have any test devices for this platform, so support is unknown. We need to get better device and emulator coverage to assess the feasibility of supporting this for the 1.0 release.
@@ -62,6 +69,8 @@ All features work and pages render as designed in Opera Mobile 10.1 and Opera Mi
 * The slider handle isn't draggable, so you either need to enter a value into the text input or click the handle to focus it, then tap the slider track to jump it to a new position. We're looking into ways to make this work better on this browser.
 
 * On Opera mini, the custom select menus are positioned at the top of the screen, so they look broken. We're looking into a fix for this.
+
+* On pera mini, pages don't scroll to the top during transitions which can lead to issues when linking back from the bottom of a long page because you end up viewing what appears to be a blank page. This is a critical issue we're working on solving.
 
 
 ***
@@ -94,12 +103,6 @@ We don't currently have any test devices for this platform, so support is unknow
 We are still actively debugging this browser to see how good an experience we can provide. In alpha 3, we managed to track down a pretty major script bug that was completely preventing the page from being enhanced at all. At this stage the pages render pretty well, but there are some rough spots that need debugging. Known issues and workarounds:
 
 * Like BB5, there is no support for hash change tracking in this browser, so all navigation within the jQuery Mobile Ajax experience isn't tracked as steps in the history and the Back button doesn't work as expected. There doesn't seem to be any way to get a hashchange to be added to the history stack, so this isn't a fixable bug. We're actively looking into ways to detect hashchange support to downgrade failing browsers into a non-Ajax navigation system (i.e. each link will load a new page), which is probably our best option.
-
-***
-
-# **Windows Phone 7**
-
-We currently exclude this platform from jQuery Mobile because we use media query support as the criterion for whether a browser is enhanced. We will be receiving a test device soon, and once we're satisfied with the experience, we can let IE into the enhanced experience by using some conditional comments instead of making an exception based on UA detection. We plan on supporting this platform for the 1.0 release.
 
 ***
 
