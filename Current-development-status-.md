@@ -1,6 +1,6 @@
-# Supported platforms 
+# Supported platforms in Alpha 4
 
-Updated January 22, 2010 // This is the current status of our supported platforms and browsers, listed in alphabetical order.
+Updated March 25, 2011 // This is the current status of our supported platforms and browsers, listed in alphabetical order.
 
 
 ***
