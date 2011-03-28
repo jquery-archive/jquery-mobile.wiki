@@ -16,13 +16,15 @@ We've spent a lot of time recently creating a completely synthetic set of "virtu
 To learn more about the details of event handling, Kin Blas, an Adobe developer and primary contributor of jQuery Mobile team, has <a href="http://blogs.adobe.com/adobeandjquery/">blogging about the process</a> and it's worth a read to really understand the complexity we're trying to solve.
 
 <h3>PhoneGap improvements</h3>
-We've spent a lot fo time trying to find way to make build building native apps easier with jQuery Mobile and have a lot of ideas in the pipeline. One common issue that cropped up with Alpha 3 was that [file URLs were breaking in PhoneGap [https://github.com/jquery/jquery-mobile/issuesearch?state=closed&q=phonegap#issue/991 ]] in PhoneGap. As it turns out, there were 3 URL issues we had to address:
+We've spent a lot fo time trying to find way to make build building native apps easier with jQuery Mobile and have a lot of ideas in the pipeline. One common issue that cropped up with Alpha 3 was that file URLs were mysteriously breaking in PhoneGap. As it turns out, there were 3 URL issues we had to address:
 
 * jQuery 1.5 broke file:// URLs 
 
 * jQuery 1.5.1 fixed file:// but was thinking HTML files were XML, we worked around it by specifying dataType at the time we made ajax call.
 
 * We weren't allowing JQM to load cross-domain JQM pages. We've since added a configuration option `$.mobile.allowCrossDomainPages` that restricts support to pages loaded via http/https. This is because that code path also handles mail:/tel: and other protocols. This change allows for URLs like: file://dir1/dir2/myPhoneGapApp.html#https://myHomeServer.com/dir1/dir2/foo
+
+All these PhoneGap issues are now fixed in ALpha 4 with jQuery 1.5.1. THanks for everyone who helped us track down and debug these tricky issues.
 
 <h3>Native select menus are now the default</h3>
 
