@@ -26,24 +26,11 @@ We've spent a lot fo time trying to find way to make build building native apps 
 
 All these PhoneGap issues are now fixed in ALpha 4 with jQuery 1.5.1. THanks for everyone who helped us track down and debug these tricky issues.
 
-<h2>Important upgrade changes</h2>
-Please note that code changes may need to be made before upgrading any existing jQuery Mobile sites and apps:
-
-<h3>Native select menus are now the default</h3>
-
-The custom select menus included in jQuery Mobile are great because they allow us to create a consistent, themeable menu that can support multiple-selection, placeholder attributes and other features. The downside is that this feature adds complexity which means slower performance and more opportunities for bugs. In Alpha 2, we introduced the ability to keep the custom-styled select button that would open the native select menu when activated by adding the <code>data-nativemenu="true"</code> attribute to a select. 
-
-In Alpha 4, we're making this the <strong>default</strong> behavior of select menus to ensure the fastest and most compatible experience out of the box. This will impact existing sites built with jQuery Mobile, so if you upgrade and want to keep the custom menus on specific select menus, just add the data-native-menu="false" attribute. Alternately, this can also programmatically set the select menu's nativeMenu configuration option to false in a callback bound to the mobileinit event to achieve the same effect. This will globally make all selects use the custom menu by default. The following must be included in the page after jQuery is loaded but before jQuery Mobile is loaded.
-
-
-<h2>Change log</h2>
+<h2>General fixes and improvements</h2>
 
 
 **Auto-generated Back button in the header now has a configurable theme **
 By default, generated back buttons match the swatch letter of the header toolbar. If you'd like to configure the back button theme swatch, you can use: <code>$.mobile.page.prototype.options.backBtnTheme = "a";</code>. If you're doing this programmatically, set this option inside the mobileinit event handler. (thanks mariozaizar)
-
-**List view anchor markup optimizations**
-For any list that uses complex formatting like thumbnails, text hierarchy, split buttons, etc. there is a new markup convention where we wrap the anchor around all the content in the list item (split buttons have two sibling anchors within a list item). Previously, we had many workarounds that dealt with anchor elements not filling the whole list dimension that required the framework to trigger clicks and mimic default anchor clicking when not using Ajax. Now, thanks to HTML5, we can just use simple anchors that wrap our list content so all the default link behaviors and features will work as expected. Note that you will need to update your markup before upgrading to alpha 4.
 
 **Listview cursor fixes**
 Read-only lists and list dividers get the default cursor now to indicate they aren't clickable.
@@ -67,7 +54,7 @@ The option can be configured for all dialogs by binding to the <code>mobileinit<
 Both the small, overlay style and full-page select menus work correctly within dialogs now that the hash tracking has been patched up - http://jquerymobile.com/test/docs/pages/dialog-with-select.html
 
 **Select improvements - IMPORTANT**
-The onChange event is now fired reliably on selects. By default, all selects now open the native browser menu picker by default for better responsiveness, performance and compatibility. To use custom menus on a specific select, just add the data-native-menu="false" attribute. Alternately, this can also programmatically set the select menu's nativeMenu configuration option to false in a callback bound to the mobileinit event to achieve the same effect. http://jquerymobile.com/test/docs/forms/forms-selects.html
+The onChange event is now fired reliably on selects. By default, all selects now open the native browser menu picker by default for better responsiveness, performance and compatibility. 
 
 **Disabled buttons now styled appropriately**
 When a button has the disabled attribute, it will now look disabled. If you dynamically disable a button, just call the button refresh() method to have the styles applied.
@@ -96,8 +83,29 @@ Added new methods for jqmRemoveData, and also their $-namepaced utility methods,
 **Icon cleanup and new HD icons for radio and checkbox icons**
 We now support retina display (Hd) icons for all icons and the check/radio elements. Merged the checkbox and radio button images into the 18 and 32px icon sprites to reduce requests and pre-load these images for better responsiveness. Themes only require 6 images total (SD + HS versions of the black and white icon sprites, ajax loader and search icon). Search icon will be dropped by beta to use the sprite version to get us to five total. Updated the retina sprite CSS selector targeting to specifically apply only to the icons in the sprite, and nothing broader to no tinterfere with custom icons (thanks adammessinger)
 
-**Meta viewport tag changes - IMPORTANT**
-WP7 doesn't recognize dynamically injected viewport meta tags so we now recommend placing the meta tags on each page instead of using the dynamic tags included int he global config. To avoid breaking existing sites, the framework looks to see if the meta tag is in the markup and will inject one only if one isn't present. NOTE: We will be deprecating the meta inject feature (metaViewportContent) and will remove it by 1.0.
+
+
+
+
+
+
+<h2>Important upgrade notes</h2>
+Although we strive for backwards compatibility, there are a few potentially breaking changes to note. The following code changes may need to be made before upgrading any existing jQuery Mobile sites and apps to Alpha 4:
+
+<h3>New list markup conventions</h3>
+Simple lists that only contain a text node or link will not be affected, but any list item that contains advanced formatting like thumbnails, text hierarchy, split buttons, etc. will need to be updated. In the new markup conventions, we wrap the anchor around *all* the content in the list item (split buttons have two sibling anchors within a list item). Previously, we had a link with sibling elements which required  workarounds trigger clicks and mimic default anchor clicking when not using Ajax in order to make the whole row clickable. Now, thanks to HTML5, we can just wrap all the list content in an anchor which makes all the default link behaviors and features work as expected, no scripting needed. 
+
+
+<h3>Meta viewport tag injection deprecated</h3>
+
+WP7 doesn't recognize dynamically injected viewport meta tags so we now recommend placing the meta tags on each page instead of using the dynamic tags injected by the metaViewportContent defined in the global configuration. To avoid breaking existing sites, the framework looks to see if the meta tag exists in the markup and will inject one only if one isn't present. NOTE: We will be deprecating the meta inject feature (metaViewportContent) and will remove it by 1.0 so please update your markup to include this meta tag now.
+
+
+<h3>Native select menus, not custom menus, are now the default</h3>
+
+The custom select menus included in jQuery Mobile are great because they allow us to create a consistent, themeable menu that can support multiple-selection, placeholder attributes and other features. The downside is that this feature adds complexity which means slower performance and more opportunities for bugs. In Alpha 2, we introduced the ability to keep the custom-styled select button that would open the native select menu when activated by adding the <code>data-nativemenu="true"</code> attribute to a select. 
+
+In Alpha 4, we're making this the <strong>default</strong> behavior of select menus to ensure the fastest and most compatible experience out of the box. This will impact existing sites built with jQuery Mobile, so if you upgrade and want to keep the custom menus on specific select menus, just add the data-native-menu="false" attribute. Alternately, this can also programmatically set the select menu's nativeMenu configuration option to false in a callback bound to the mobileinit event to achieve the same effect. This will globally make all selects use the custom menu by default. The following must be included in the page after jQuery is loaded but before jQuery Mobile is loaded.
 
 
 
