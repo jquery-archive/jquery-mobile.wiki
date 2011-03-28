@@ -1,19 +1,15 @@
-The jQuery Mobile team is happy to announce the release of Alpha 4. We're introducing a few global changes and want to give developers time to adjust and test these thoroughly before moving on to a Beta release. 
-
-We're feature-complete at this stage and are focusing on 2 key goals: performance & compatibility. We've increased our test coverage and are now using integrated testing on each build. 
-
-Here's a summary of what's new and improved in A4.
+The jQuery Mobile team is happy to announce the release of Alpha 4. We're introducing a few global changes and want to give developers time to adjust and test these thoroughly before moving on to a Beta release. In addition to a bunch of bug fixes, there are a few important changes:
 
 <h2>Windows Phone 7 (WP7) support</h2>
-We're thrilled to announce WP7 is now a supported platform and has a solid A- experience. All core features work great on both WP7 and desktop version of IE 7,8 and 9. WP7's browser is fairly close to IE7 so advanced CSS features like rounded corners and drop shadows aren't supported but the layouts and widgets all look great within the abilities of the browser. We've added a polyfill to bring media query support to this platform. We plan to support the future upgrade to an IE9-based rendering engine on WP7 later this year.
+We're thrilled to announce WP7 is now a supported platform and has a solid A- experience. All core features work great on both WP7 and desktop version of IE 7,8 and 9. WP7's browser is fairly close to IE7 so advanced CSS features like rounded corners and drop shadows aren't supported but the layouts and widgets all look great within the abilities of the browser. We've added a polyfill to bring pseudo-media query support to this platform, which we plan to improve with a native media query interpretation for beta. We plan to support the future upgrade to an IE9-based rendering engine on WP7 later this year.
 
 <h2>Namespaced data- attributes</h2>
-To avoid any potential HTML5 data attribute naming collisions with other frameworks or plugins, we're adding an optional configuration option to allow developers to add a namespace to these attributes. A new method called <code>elem.mobileData</code> provides our namespaced proxy to jQuery's <code>data()</code> in core which allows the the namespace to be modified. To prevent breaking all the existing jQuery Mobile sites out there, we're defaulting to an empty namespace so the current attribute conventions won't change. For example, you can continue to use the <code>data-icon</code> attribute by default, but if you choose to add a global namespace (eg. "foo"), then the attributes would look like this: <code>data-foo-icon</code>. This is similar to how jQuery handles noConflictMode: opt into adding this feature if you need it. Making this configurabe is <a href="http://dev.w3.org/html5/spec/Overview.html#embedding-custom-non-visible-data-with-the-data-attributes">recommended by the W3C</a>: 
+To work around any HTML5 data attribute naming collisions with other frameworks or plugins, we've added an optional configuration option to allow developers to add a namespace to these attributes. We've introduced new methods <code>jqmData</code> <code>jqmRemoveData</code> and <code>jqmHasData</code> to provide a namespaced proxy to jQuery's <code>data()</code> in core. To prevent breaking all the existing jQuery Mobile sites out there, we're defaulting to an empty namespace so the current attribute conventions won't change. For example, you can continue to use the <code>data-icon</code> attribute by default, but if you choose to add a global namespace (eg. "foo"), then the attributes would look like this: <code>data-foo-icon</code>. This is similar to how jQuery handles noConflict mode: opt into adding this feature if you need it. Making this configurabe is <a href="http://dev.w3.org/html5/spec/Overview.html#embedding-custom-non-visible-data-with-the-data-attributes">recommended by the W3C</a>: 
 
 <blockquote>"library authors are also encouraged to make the exact name used in the attribute names customizable, so that libraries whose authors unknowingly picked the same name can be used on the same page, and so that multiple versions of a particular library can be used on the same page even when those versions are not mutually compatible"</blockquote>
 
 <h2>Normalized touch/mouse event system</h2>
-In jQuery Mobile, we need to support both touch and mouse events within all our components because many mobile devices support both types of user input. Mouse events work everywhere, but don’t provide the real-time feedback/response that is necessary to make things feel snappy when the user is touching the screen. However, supporting both touch and mouse events is a big headache because it complicates event handling, especially when you consider how different each mobile platform is with dispatching events. 
+In jQuery Mobile, we need to support both touch and mouse events within all our components because many mobile devices support both types of user input. Mouse events work everywhere, but don’t provide the real-time feedback/response that is necessary to make things feel snappy when the user is touching the screen. However, supporting both touch and mouse events complicates event handling, especially when you consider how different each mobile platform is with dispatching events. 
 
 We've spent a lot of time recently creating a completely synthetic set of "virtual" events that normalize touch and mouse events across all the major platforms to provide a simple and consistent way to handle user input. This new event system will be rolled out as part of Alpha 4 so we can have a lot of time to refine the system. 
 
@@ -28,7 +24,7 @@ We've spent a lot fo time trying to find way to make build building native apps 
 
 * We weren't allowing JQM to load cross-domain JQM pages. We've since added a configuration option `$.mobile.allowCrossDomainPages` that restricts support to pages loaded via http/https. This is because that code path also handles mail:/tel: and other protocols. This change allows for URLs like: file://dir1/dir2/myPhoneGapApp.html#https://myHomeServer.com/dir1/dir2/foo
 
-All these PhoneGap issues are now fixed in Alpha 4 with jQuery 1.5.1. THanks for everyone who helped us track down and debug these tricky issues.
+All these PhoneGap issues are now fixed in ALpha 4 with jQuery 1.5.1. THanks for everyone who helped us track down and debug these tricky issues.
 
 <h2>General fixes and improvements</h2>
 
@@ -112,7 +108,5 @@ The custom select menus included in jQuery Mobile are great because they allow u
 In Alpha 4, we're making this the <strong>default</strong> behavior of select menus to ensure the fastest and most compatible experience out of the box. This will impact existing sites built with jQuery Mobile, so if you upgrade and want to keep the custom menus on specific select menus, just add the data-native-menu="false" attribute. Alternately, this can also programmatically set the select menu's nativeMenu configuration option to false in a callback bound to the mobileinit event to achieve the same effect. This will globally make all selects use the custom menu by default. The following must be included in the page after jQuery is loaded but before jQuery Mobile is loaded.
 
 
-<h2>Looking ahead</h2>
-Our current goal is to release a beta version of jQuery Mobile by mid-April for the jQuery conference. We're hoping to finalize 1.0 by late spring. We are now actively working on bringing support for Blackberry 5 and Symbian S60. 
 
-After 1.0 is out, the project be focusing on a few major themes: tablet support, dynamic applications, expanded widget set, and tools like ThemeRoller and a Download builder. A more detailed roadmap is underway and we'll share it as we get closer to our 1.0 release.
+
