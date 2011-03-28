@@ -16,7 +16,7 @@ We've spent a lot of time recently creating a completely synthetic set of "virtu
 To learn more about the details of event handling, Kin Blas, an Adobe developer and primary contributor of jQuery Mobile team, has <a href="http://blogs.adobe.com/adobeandjquery/">blogging about the process</a> and it's worth a read to really understand the complexity we're trying to solve.
 
 <h3>PhoneGap improvements</h3>
-We've spent a lot fo time trying to find way to make build building native apps easier with jQuery Mobile and have a lot of ideas in the pipeline. One common issue that cropped up with Alpha 3 was that [[https://github.com/jquery/jquery-mobile/issuesearch?state=closed&q=phonegap#issue/991 ]] in PhoneGap. As it turns out, there were 3 URL issues we had to address:
+We've spent a lot fo time trying to find way to make build building native apps easier with jQuery Mobile and have a lot of ideas in the pipeline. One common issue that cropped up with Alpha 3 was that [file URLs were breaking in PhoneGap [https://github.com/jquery/jquery-mobile/issuesearch?state=closed&q=phonegap#issue/991 ]] in PhoneGap. As it turns out, there were 3 URL issues we had to address:
 
 * jQuery 1.5 broke file:// URLs 
 
