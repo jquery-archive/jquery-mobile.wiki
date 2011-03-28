@@ -1,21 +1,21 @@
 The jQuery Mobile team is happy to announce the release of Alpha 4. We're introducing a few global changes and want to give developers time to adjust and test these thoroughly before moving on to a Beta release. In addition to a bunch of bug fixes, there are a few important changes:
 
-<h3>Windows Phone 7 (WP7) support</h3>
+<h2>Windows Phone 7 (WP7) support</h2>
 We're thrilled to announce WP7 is now a supported platform and has a solid A- experience. All core features work great on both WP7 and desktop version of IE 7,8 and 9. WP7's browser is fairly close to IE7 so advanced CSS features like rounded corners and drop shadows aren't supported but the layouts and widgets all look great within the abilities of the browser. We've added a polyfill to bring media query support to this platform. We plan to support the future upgrade to an IE9-based rendering engine on WP7 later this year.
 
-<h3>Namespaced data- attributes</h3>
+<h2>Namespaced data- attributes</h2>
 To avoid any potential HTML5 data attribute naming collisions with other frameworks or plugins, we're adding an optional configuration option to allow developers to add a namespace to these attributes. A new method called <code>elem.mobileData</code> provides our namespaced proxy to jQuery's <code>data()</code> in core which allows the the namespace to be modified. To prevent breaking all the existing jQuery Mobile sites out there, we're defaulting to an empty namespace so the current attribute conventions won't change. For example, you can continue to use the <code>data-icon</code> attribute by default, but if you choose to add a global namespace (eg. "foo"), then the attributes would look like this: <code>data-foo-icon</code>. This is similar to how jQuery handles noConflictMode: opt into adding this feature if you need it. Making this configurabe is <a href="http://dev.w3.org/html5/spec/Overview.html#embedding-custom-non-visible-data-with-the-data-attributes">recommended by the W3C</a>: 
 
 <blockquote>"library authors are also encouraged to make the exact name used in the attribute names customizable, so that libraries whose authors unknowingly picked the same name can be used on the same page, and so that multiple versions of a particular library can be used on the same page even when those versions are not mutually compatible"</blockquote>
 
-<h3>Normalized touch/mouse event system</h3>
+<h2>Normalized touch/mouse event system</h2>
 In jQuery Mobile, we need to support both touch and mouse events within all our components because many mobile devices support both types of user input. Mouse events work everywhere, but don’t provide the real-time feedback/response that is necessary to make things feel snappy when the user is touching the screen. However, supporting both touch and mouse events is a big headache because it complicates event handling, especially when you consider how different each mobile platform is with dispatching events. 
 
 We've spent a lot of time recently creating a completely synthetic set of "virtual" events that normalize touch and mouse events across all the major platforms to provide a simple and consistent way to handle user input. This new event system will be rolled out as part of Alpha 4 so we can have a lot of time to refine the system. 
 
 To learn more about the details of event handling, Kin Blas, an Adobe developer and primary contributor of jQuery Mobile team, has <a href="http://blogs.adobe.com/adobeandjquery/">blogging about the process</a> and it's worth a read to really understand the complexity we're trying to solve.
 
-<h3>PhoneGap improvements</h3>
+<h2>PhoneGap improvements</h2>
 We've spent a lot fo time trying to find way to make build building native apps easier with jQuery Mobile and have a lot of ideas in the pipeline. One common issue that cropped up with Alpha 3 was that file URLs were mysteriously breaking in PhoneGap. As it turns out, there were 3 URL issues we had to address:
 
 * jQuery 1.5 broke file:// URLs 
@@ -26,14 +26,17 @@ We've spent a lot fo time trying to find way to make build building native apps 
 
 All these PhoneGap issues are now fixed in ALpha 4 with jQuery 1.5.1. THanks for everyone who helped us track down and debug these tricky issues.
 
+<h2>Important upgrade changes</h2>
+Please note that code changes may need to be made before upgrading any existing jQuery Mobile sites and apps:
+
 <h3>Native select menus are now the default</h3>
 
 The custom select menus included in jQuery Mobile are great because they allow us to create a consistent, themeable menu that can support multiple-selection, placeholder attributes and other features. The downside is that this feature adds complexity which means slower performance and more opportunities for bugs. In Alpha 2, we introduced the ability to keep the custom-styled select button that would open the native select menu when activated by adding the <code>data-nativemenu="true"</code> attribute to a select. 
 
-In Alpha 4, we're making this the <strong>default</strong> behavior of select menus to ensure the fastest and most compatible experience out of the box. This will impact existing sites built with jQuery Mobile, so if you upgrade and want to keep the custom menus, be sure to add the <code>data-nativemenu="false"</code> attribute your selects or set this as the global default via the CODEGOESEHRE.
+In Alpha 4, we're making this the <strong>default</strong> behavior of select menus to ensure the fastest and most compatible experience out of the box. This will impact existing sites built with jQuery Mobile, so if you upgrade and want to keep the custom menus on specific select menus, just add the data-native-menu="false" attribute. Alternately, this can also programmatically set the select menu's nativeMenu configuration option to false in a callback bound to the mobileinit event to achieve the same effect. This will globally make all selects use the custom menu by default. The following must be included in the page after jQuery is loaded but before jQuery Mobile is loaded.
 
 
-<h3>Key fixes and changes</h3>
+<h2>Change log</h2>
 
 
 **Auto-generated Back button in the header now has a configurable theme **
