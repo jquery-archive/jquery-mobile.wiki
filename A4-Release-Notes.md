@@ -1,4 +1,8 @@
-The jQuery Mobile team is happy to announce the release of Alpha 4. We're introducing a few global changes and want to give developers time to adjust and test these thoroughly before moving on to a Beta release. In addition to a bunch of bug fixes, there are a few important changes:
+The jQuery Mobile team is happy to announce the release of Alpha 4. We're introducing a few global changes and want to give developers time to adjust and test these thoroughly before moving on to a Beta release.
+
+We're feature-complete at this stage and are focusing on 2 key goals: performance & compatibility. On those goals, we've made some very good progress in A4. We've also increased our test coverage and are now using integrated testing on each build. 
+
+Here's a summary of what's new and improved in A4.
 
 <h2>Windows Phone 7 (WP7) support</h2>
 We're thrilled to announce WP7 is now a supported platform and has a solid A- experience. All core features work great on both WP7 and desktop version of IE 7,8 and 9. WP7's browser is fairly close to IE7 so advanced CSS features like rounded corners and drop shadows aren't supported but the layouts and widgets all look great within the abilities of the browser. We've added a polyfill to bring pseudo-media query support to this platform, which we plan to improve with a native media query interpretation for beta. We plan to support the future upgrade to an IE9-based rendering engine on WP7 later this year.
@@ -24,7 +28,7 @@ We've spent a lot fo time trying to find way to make build building native apps 
 
 * We weren't allowing JQM to load cross-domain JQM pages. We've since added a configuration option `$.mobile.allowCrossDomainPages` that restricts support to pages loaded via http/https. This is because that code path also handles mail:/tel: and other protocols. This change allows for URLs like: file://dir1/dir2/myPhoneGapApp.html#https://myHomeServer.com/dir1/dir2/foo
 
-All these PhoneGap issues are now fixed in ALpha 4 with jQuery 1.5.1. THanks for everyone who helped us track down and debug these tricky issues.
+All these PhoneGap issues are now fixed in Alpha 4 with jQuery 1.5.1. Thanks for everyone who helped us track down and debug these tricky issues.
 
 <h2>General fixes and improvements</h2>
 
@@ -53,7 +57,7 @@ The option can be configured for all dialogs by binding to the <code>mobileinit<
 **Custom select menus now work well within dialogs**
 Both the small, overlay style and full-page select menus work correctly within dialogs now that the hash tracking has been patched up - http://jquerymobile.com/test/docs/pages/dialog-with-select.html
 
-**Select improvements - IMPORTANT**
+**Select improvements**
 The onChange event is now fired reliably on selects. By default, all selects now open the native browser menu picker by default for better responsiveness, performance and compatibility. 
 
 **Disabled buttons now styled appropriately**
@@ -107,6 +111,9 @@ The custom select menus included in jQuery Mobile are great because they allow u
 
 In Alpha 4, we're making this the <strong>default</strong> behavior of select menus to ensure the fastest and most compatible experience out of the box. This will impact existing sites built with jQuery Mobile, so if you upgrade and want to keep the custom menus on specific select menus, just add the data-native-menu="false" attribute. Alternately, this can also programmatically set the select menu's nativeMenu configuration option to false in a callback bound to the mobileinit event to achieve the same effect. This will globally make all selects use the custom menu by default. The following must be included in the page after jQuery is loaded but before jQuery Mobile is loaded.
 
+<h2>Looking ahead</h2>
+Our current goal is to release a beta version of jQuery Mobile by mid-April for the jQuery conference. We're hoping to finalize 1.0 by late spring. We are now actively working on bringing support for Blackberry 5 and Symbian S60. Improved test support and API documentation are also in the works.
 
+After 1.0 is out, the project be focusing on a few major themes: tablet support, dynamic applications, expanded widget set, and tools like ThemeRoller and a Download builder. A more detailed roadmap is underway and we'll share it as we get closer to our 1.0 release.
 
 
