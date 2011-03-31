@@ -1,8 +1,4 @@
-The jQuery Mobile team is happy to announce the release of Alpha 4. We're introducing a few global changes and want to give developers time to adjust and test these thoroughly before moving on to a Beta release.
-
-We're feature-complete at this stage and are focusing on 2 key goals: performance & compatibility. On those goals, we've made some very good progress in A4. We've also increased our test coverage and are now using integrated testing on each build. 
-
-Here's a summary of what's new and improved in A4.
+The jQuery Mobile team is excited to announce the release of Alpha 4. This alpha brings some important new features and a long list of bug fixes and performance tweaks. We're introducing a few global changes and want to give developers time to adjust and test these thoroughly before moving on to a Beta release. Here's a summary of what's new and improved in A4.
 
 <h2>Windows Phone 7 (WP7) support</h2>
 We're thrilled to announce WP7 is now a supported platform and has a solid A- experience. All core features work great on both WP7 and desktop version of IE 7,8 and 9. WP7's browser is fairly close to IE7 so advanced CSS features like rounded corners and drop shadows aren't supported but the layouts and widgets all look great within the abilities of the browser. We've added a polyfill to bring pseudo-media query support to this platform, which we plan to improve with a native media query interpretation at a later stage. We plan to support the future upgrade to an IE9-based rendering engine on WP7 later this year.
@@ -36,7 +32,7 @@ As a first step towards making internationalization (i18n) support a bit easier,
 * The close button text for dialogs can now be configured by adding the <code>data-close-btn-text</code> attribute to the dialog's page container or by binding to the <code>mobileinit</code> event and setting the <code>$.mobile.dialog.prototype.options.closeBtnText</code> property to a string.
 
 <h2>Automatically updating page titles for Ajax navigation</h2>
-When you load the first page of a jQuery Mobile based site, then click a link or submit a form, the framework uses use Ajax to pull in the content of the requested page. Having both pages in the DOM is essential to enable the [animated page transitions](http://jquerymobile.com/test/docs/pages/docs-transitions.html) but one downside of this approach is that the page title is always that of the first page, not the subsequent page you're viewing. To remedy this, we've added a feature in A4 that automatically grabs the title of the page pulled via Ajax and changes the title attribute of the document to match. Since we already support the browser's history stack, back button and bookmarking of these Ajax-based pages, this is a helpful feature.
+When you load the first page of a jQuery Mobile based site, then click a link or submit a form, the framework uses use Ajax to pull in the content of the requested page. Having both pages in the DOM is essential to enable the [animated page transitions](http://jquerymobile.com/test/docs/pages/docs-transitions.html) but one downside of this approach is that the page title is always that of the first page, not the subsequent page you're viewing. To remedy this, we've added a feature in A4 that automatically grabs the title of the page pulled via Ajax and changes the title attribute of the document to match. On multi-page sites, add the `data-title` attribute to each page container to manually define a title. Since we already support the browser's history stack, back button and bookmarking of these Ajax-based pages, this is a helpful feature. 
 
 
 <h2>General fixes and improvements</h2>
@@ -73,12 +69,12 @@ When a button has the disabled attribute, it will now look disabled. If you dyna
 Forms with the method or action is undefined will now work without errors. Added support for the target attribute on forms (such as target="_blank"). When set, the form handler simply allows the native handling to apply. Unlike anchors however, the rel attribute is not allowed on forms. If you're purely looking to submit a single form without ajax, you can use the data-ajax="false" attribute as well. Also added support for data-transition and data-direction on form elements to allow the page transition to be controlled when a form is submitted.
 
 **Navbar improvements**
-Adds a fallback for navbars that have one item, so they simply fill 100% (thanks kennedyr)
+Adds a fallback for navbars that have one item they simply fill 100% (thanks kennedyr)
 
 **Fixed and persistent toolbar performance**
 The fixed toolbars in jQuery Mobile dynamically re-position themselves when the page is scrolled. In A4, we've improved the scripts so these toolbars are less likely to scroll with the document or fail to re-appear in the correct position after scroll. Because many mobile browsers prevent us from re-positioning or hiding the toolbars during a scroll, these are still far from perfect but we're planning on doing a deep re-factor for beta to make these perform at their best.
 
-**Persistent footers and navbar active state improvements**
+**Navbar active state in persistent footers**
 Navbars in [persistent footers](http://jquerymobile.com/test/docs/toolbars/footer-persist-a.html) now will correctly maintain the active state of the requested page after the page transition. As with fixed toolbars, these still need a deeper dive to smooth out transitions and performance for beta but they are much more functional now.  Note: In A4, ff you'd like an active button in your navbar to remain active when you return to it again, add a class of `ui-state-persist` in addition to `ui-btn-active`.
 
 **Grid fixes**
@@ -106,10 +102,10 @@ We now support retina display (Hd) icons for all icons and the check/radio eleme
 
 
 <h2>Important upgrade notes</h2>
-Although we strive for backwards compatibility, there are a few potentially breaking changes to note. The following code changes may need to be made before upgrading any existing jQuery Mobile sites and apps to Alpha 4:
+Although we strive for backwards compatibility, there are a few potentially breaking changes to note when upgrading. The following code changes may need to be made before upgrading any existing jQuery Mobile sites and apps to Alpha 4:
 
 <h3>New list markup conventions</h3>
-Simple lists that only contain a text node or link will not be affected, but any list item that contains advanced formatting like thumbnails, text hierarchy, split buttons, etc. will need to be updated. In the new markup conventions, we wrap the anchor around *all* the content in the list item (split buttons have two sibling anchors within a list item). Previously, we had a link with sibling elements which required  workarounds trigger clicks and mimic default anchor clicking when not using Ajax in order to make the whole row clickable. Now, thanks to HTML5, we can just wrap all the list content in an anchor which makes all the default link behaviors and features work as expected, no scripting needed. 
+In the new list markup conventions, we wrap the anchor around *all* the content in the list item ([split buttons](http://jquerymobile.com/test/docs/lists/lists-split.html) have two sibling anchors within a list item). Previously, we had a link with sibling elements which required  workarounds trigger clicks and mimic default anchor clicking when not using Ajax in order to make the whole row clickable. Now, thanks to HTML5, we can just wrap all the list content in an anchor which makes all the default link behaviors and features work as expected, no scripting needed. Simple lists that only contain a text node or link will not be affected, but any list item that contains advanced formatting like thumbnails, text hierarchy, split buttons, etc. will need to be updated.
 
 
 <h3>Meta viewport tag injection deprecated</h3>
