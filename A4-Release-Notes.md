@@ -110,7 +110,7 @@ In the new list markup conventions, we wrap the anchor around *all* the content 
 
 <h3>Meta viewport tag injection deprecated</h3>
 
-WP7 doesn't recognize dynamically injected viewport meta tags so we now recommend placing the meta tags on each page instead of using the dynamic tags injected by the metaViewportContent defined in the global configuration. To avoid breaking existing sites, the framework looks to see if the meta tag exists in the markup and will inject one only if one isn't present. NOTE: We will be deprecating the meta inject feature (metaViewportContent) and will remove it by 1.0 so please update your markup to include this meta tag now.
+WP7 doesn't recognize dynamically injected viewport meta tags so we now recommend placing the meta tags on each page instead of using the dynamic tags injected by the `metaViewportContent` defined in the global configuration. To avoid breaking existing sites, the framework looks to see if the meta tag exists in the markup and will inject one only if one isn't present. NOTE: We are deprecating the meta inject feature and will remove it by 1.0 so please update your markup to include this meta tag now.
 
 
 <h3>Native select menus, not custom menus, are now the default</h3>
