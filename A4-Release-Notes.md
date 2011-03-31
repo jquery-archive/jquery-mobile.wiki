@@ -22,13 +22,18 @@ To learn more about the details of event handling, Kin Blas, an Adobe developer 
 <h2>PhoneGap improvements</h2>
 We've spent a lot of time trying to find way to make build building native apps easier with jQuery Mobile and have a lot of ideas in the pipeline. One common issue that cropped up with Alpha 3 was that file URLs were mysteriously breaking in PhoneGap. As it turns out, there were 3 URL issues we had to address:
 
-* jQuery 1.5 broke file:// URLs 
+* jQuery 1.5 broke the handling of file:// URLs 
 
 * jQuery 1.5.1 fixed file:// but was thinking HTML files were XML, we worked around it by specifying dataType at the time we made ajax call.
 
 * We weren't allowing JQM to load cross-domain JQM pages. We've since added a configuration option `$.mobile.allowCrossDomainPages` that restricts support to pages loaded via http/https. This is because that code path also handles mail:/tel: and other protocols. This change allows for URLs like: file://dir1/dir2/myPhoneGapApp.html#https://myHomeServer.com/dir1/dir2/foo
 
 All these PhoneGap issues are now fixed in Alpha 4 with jQuery 1.5.1. Thanks for everyone who helped us track down and debug these tricky issues.
+
+<h2>Configurable text strings</h2>
+As a first steps towards making internationalization (i18n) support a bit easier, the text strings for the "loading" overlay, Ajax error message, and the search input placeholder text are now all configurable via options. Now you can translate these messages or tweak the text to fit your needs. 
+
+There are [global config options](http://jquerymobile.com/test/docs/api/globalconfig.html) for `loadingMessage` (string, default: "loading"): and `pageLoadErrorMessage` (string, default: "Error Loading Page"). The [search filter](http://jquerymobile.com/test/#docs/lists/docs-lists.html) placeholder text can now be configured by adding the data-attribute `data-filter-placeholder` attribute on your listview or binding to the `mobileinit` event and set the `$.mobile.listview.prototype.options.filterPlaceholder` option to a string of your choosing. (thanks Ernesto Jiménez) 
 
 <h2>General fixes and improvements</h2>
 
@@ -43,7 +48,7 @@ Read-only lists and list dividers get the default cursor now to indicate they ar
 Previously, only basic list markup would work in nested list markup but not you can use images, text hierarchy, count bubbles and all other list formatting - http://jquerymobile.com/test/docs/lists/lists-nested.html
 
 **List search filter improvements**
-Improved styling for search filter input on inset lists. The search filter placeholder text can now be configured by adding the data-attribute data-filter-placeholder attribute on your listview or binding to the mobileinit event and set the $.mobile.listview.prototype.options.filterPlaceholder option to a string of your choosing. (thanks Ernesto Jiménez) http://jquerymobile.com/test/#docs/lists/docs-lists.html
+Improved styling for search filter input on inset lists. 
 
 **Free-form list images  **
 All images in a list item were being styled as thumbnails but now this style is only applied if image tag an immediate child of the list item or link. This fixes the problem when you want multiple images on each li element, like a 5 star rating for each element for example. Now to add multiple images you just have to put them in a div and the framework won't apply any special styling.
@@ -112,7 +117,7 @@ The custom select menus included in jQuery Mobile are great because they allow u
 In Alpha 4, we're making this the <strong>default</strong> behavior of select menus to ensure the fastest and most compatible experience out of the box. This will impact existing sites built with jQuery Mobile, so if you upgrade and want to keep the custom menus on specific select menus, just add the data-native-menu="false" attribute. Alternately, this can also programmatically set the select menu's nativeMenu configuration option to false in a callback bound to the mobileinit event to achieve the same effect. This will globally make all selects use the custom menu by default. The following must be included in the page after jQuery is loaded but before jQuery Mobile is loaded.
 
 <h2>Looking ahead</h2>
-Our current goal is to release a beta version of jQuery Mobile by mid-April for the jQuery conference. We're hoping to finalize 1.0 by late spring. We are now actively working on bringing support for Blackberry 5 and Symbian S60. Improved test support and API documentation are also in the works.
+Our current goal is to release a beta version of jQuery Mobile by mid-April for the jQuery conference and are planning on finalizing 1.0 by the late spring timeframe. We are now feature-complete for 1.0 and will be focusing on increasing our device support to include Blackberry 5 and Symbian S60, improving performance, fixing bugs, and expanding our documentation and test coverage. 
 
 After 1.0 is out, the project be focusing on a few major themes: tablet support, dynamic applications, expanded widget set, and tools like ThemeRoller and a Download builder. A more detailed roadmap is underway and we'll share it as we get closer to our 1.0 release.
 
