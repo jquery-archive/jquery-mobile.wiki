@@ -27,13 +27,15 @@ Additionally, we weren't allowing jQuery Mobile to load cross-domain JQM pages w
 All these PhoneGap issues are now fixed in Alpha 4 with jQuery 1.5.1. Thanks for everyone who helped us track down and debug these tricky issues.
 
 <h2>Configurable text strings</h2>
-As a first step towards making internationalization (i18n) support a bit easier, the text strings for the "loading" overlay, Ajax error message, and the search input placeholder message, and dialog close button text are now all configurable via options. Now you can translate these messages or tweak the text to fit your needs. 
+As a first step towards making internationalization (i18n) support a bit easier, the text strings for the "loading" overlay, Ajax error message, and the search input placeholder message, auto-generated back button label, and dialog close button label are now all configurable via options. Now you can translate these messages or tweak the text to fit your needs. 
 
 * There are [global config options](http://jquerymobile.com/test/docs/api/globalconfig.html) for `loadingMessage` (string, default: "loading"): and `pageLoadErrorMessage` (string, default: "Error Loading Page"). 
 
-* The [search filter](http://jquerymobile.com/test/#docs/lists/docs-lists.html) placeholder text can now be configured by adding the data-attribute `data-filter-placeholder` attribute on your listview or binding to the `mobileinit` event and set the `$.mobile.listview.prototype.options.filterPlaceholder` option to a string of your choosing (thanks Ernesto Jiménez).
+* The [search filter](http://jquerymobile.com/test/#docs/lists/docs-lists.html) placeholder text can now be configured by adding the `data-filter-placeholder` attribute on your listview or binding to the `mobileinit` event and set the `$.mobile.listview.prototype.options.filterPlaceholder` option to a string (thanks Ernesto Jiménez).
  
-* The close button text for dialogs can now be configured by adding the data attribute <code>data-close-btn-text</code> to the dialog's page container or by binding to the <code>mobileinit</code> event and setting the <code>$.mobile.dialog.prototype.options.closeBtnText</code> property to a string of your choosing.
+* The text for the auto-generated Back buttons can be configured by adding the `data-back-btn-text="previous"` attribute on the page container element, or by binding to the <code>mobileinit</code> event and setting the  `$.mobile.page.prototype.options.backBtnText` property to a string. Note that the close button is set to be icon-only but event though the text isn't show on-screen, the text is still read aloud to screen readers so it's important to configure.
+
+* The close button text for dialogs can now be configured by adding the <code>data-close-btn-text</code> attribute to the dialog's page container or by binding to the <code>mobileinit</code> event and setting the <code>$.mobile.dialog.prototype.options.closeBtnText</code> property to a string.
 
 <h2>General fixes and improvements</h2>
 
