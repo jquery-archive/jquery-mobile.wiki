@@ -27,9 +27,13 @@ Additionally, we weren't allowing jQuery Mobile to load cross-domain JQM pages w
 All these PhoneGap issues are now fixed in Alpha 4 with jQuery 1.5.1. Thanks for everyone who helped us track down and debug these tricky issues.
 
 <h2>Configurable text strings</h2>
-As a first step towards making internationalization (i18n) support a bit easier, the text strings for the "loading" overlay, Ajax error message, and the search input placeholder text are now all configurable via options. Now you can translate these messages or tweak the text to fit your needs. 
+As a first step towards making internationalization (i18n) support a bit easier, the text strings for the "loading" overlay, Ajax error message, and the search input placeholder message, and dialog close button text are now all configurable via options. Now you can translate these messages or tweak the text to fit your needs. 
 
-There are [global config options](http://jquerymobile.com/test/docs/api/globalconfig.html) for `loadingMessage` (string, default: "loading"): and `pageLoadErrorMessage` (string, default: "Error Loading Page"). The [search filter](http://jquerymobile.com/test/#docs/lists/docs-lists.html) placeholder text can now be configured by adding the data-attribute `data-filter-placeholder` attribute on your listview or binding to the `mobileinit` event and set the `$.mobile.listview.prototype.options.filterPlaceholder` option to a string of your choosing. (thanks Ernesto Jiménez) 
+* There are [global config options](http://jquerymobile.com/test/docs/api/globalconfig.html) for `loadingMessage` (string, default: "loading"): and `pageLoadErrorMessage` (string, default: "Error Loading Page"). 
+
+* The [search filter](http://jquerymobile.com/test/#docs/lists/docs-lists.html) placeholder text can now be configured by adding the data-attribute `data-filter-placeholder` attribute on your listview or binding to the `mobileinit` event and set the `$.mobile.listview.prototype.options.filterPlaceholder` option to a string of your choosing (thanks Ernesto Jiménez).
+ 
+* The close button text for dialogs can now be configured by adding the data attribute <code>data-close-btn-text</code> to the dialog's page container or by binding to the <code>mobileinit</code> event and setting the <code>$.mobile.dialog.prototype.options.closeBtnText</code> property to a string of your choosing.
 
 <h2>General fixes and improvements</h2>
 
@@ -41,19 +45,16 @@ By default, generated back buttons match the swatch letter of the header toolbar
 Read-only lists and list dividers not are styled with the default cursor to indicate they aren't clickable.
 
 **Nested lists can handle all types of formatting**
-Previously, only basic list markup would work in nested list markup but not you can use images, text hierarchy, count bubbles and all other list formatting - http://jquerymobile.com/test/docs/lists/lists-nested.html
+Previously, only basic list markup would work in nested list markup but not you can use images, text hierarchy, count bubbles and all other [list formatting](http://jquerymobile.com/test/docs/lists/lists-nested.html). 
 
 **List search filter improvements**
-Improved styling for search filter input on inset lists. 
+Improved styling for [search filter on inset lists](http://jquerymobile.com/test/docs/lists/lists-search-inset.html) so it is more visually integrated and properly aligned. 
 
 **Free-form list images**
 All images in a list item were being styled as thumbnails but now this style is only applied if image tag an immediate child of the list item or link. This fixes the problem when you want multiple images on each li element, like a 5 star rating for each element for example. Now to add multiple images you just have to put them in a div and the framework won't apply any special styling.
 
 **Dialog hash tracking improvements**
-Fixed a number of issues where the dialogs we not being properly tracked in the hash history and should work as expected. Dialogs are purposely not deep-linkable, but you can navigate away from them with the browser's Back button by tapping into the history stack. 
-
-**Dialog's close button text can be set through option or data attribute**
-The option can be configured for all dialogs by binding to the <code>mobileinit</code> event and setting the <code>$.mobile.dialog.prototype.options.closeBtnText</code> property to a string of your choosing, or you can place the data attribute <code>data-close-btn-text</code> to configure the text from your markup.
+Fixed a number of issues where the dialogs we not being properly tracked in the hash history and should now work as expected. Dialogs are purposely not deep-linkable, but you can navigate away from them with the browser's Back button by tapping into the history stack.  
 
 **Custom select menus now work well within dialogs**
 Both the small, overlay style and full-page select menus work correctly within dialogs now that the hash tracking has been patched up - http://jquerymobile.com/test/docs/pages/dialog-with-select.html
