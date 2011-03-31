@@ -8,7 +8,7 @@ To work around any HTML5 data attribute naming collisions with other frameworks 
 
 <blockquote>"library authors are also encouraged to make the exact name used in the attribute names customizable, so that libraries whose authors unknowingly picked the same name can be used on the same page, and so that multiple versions of a particular library can be used on the same page even when those versions are not mutually compatible"</blockquote>
 
-<h2>Normalized touch/mouse event system</h2>
+<h2>Normalized touch/mouse event system (aka "Fastclick")</h2>
 In jQuery Mobile, we need to support both touch and mouse events within all our components because many mobile devices support both types of user input. Mouse events work everywhere, but don’t provide the real-time feedback/response that is necessary to make things feel snappy when the user is touching the screen. However, supporting both touch and mouse events complicates event handling, especially when you consider how different each mobile platform is with dispatching events. To learn more about the details of event handling, Kin Blas, an Adobe developer and jQuery Mobile team member, has <a href="http://blogs.adobe.com/adobeandjquery/">blogging about the process</a> and it's worth a read to really understand the complexity we're trying to solve.
 
 We've spent a lot of time recently creating a completely synthetic set of "virtual" events that normalize touch and mouse events across all the major platforms to provide a simple and consistent way to handle user input. This new event system is powerful because it allows you to use event delegation...**SCOTT/KIN NEEDS TO FLESH OUT THIS SECTION!!**!! 
