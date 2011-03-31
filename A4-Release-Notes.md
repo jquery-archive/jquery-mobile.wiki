@@ -5,7 +5,7 @@ We're feature-complete at this stage and are focusing on 2 key goals: performanc
 Here's a summary of what's new and improved in A4.
 
 <h2>Windows Phone 7 (WP7) support</h2>
-We're thrilled to announce WP7 is now a supported platform and has a solid A- experience. All core features work great on both WP7 and desktop version of IE 7,8 and 9. WP7's browser is fairly close to IE7 so advanced CSS features like rounded corners and drop shadows aren't supported but the layouts and widgets all look great within the abilities of the browser. We've added a polyfill to bring pseudo-media query support to this platform, which we plan to improve with a native media query interpretation for beta. We plan to support the future upgrade to an IE9-based rendering engine on WP7 later this year.
+We're thrilled to announce WP7 is now a supported platform and has a solid A- experience. All core features work great on both WP7 and desktop version of IE 7,8 and 9. WP7's browser is fairly close to IE7 so advanced CSS features like rounded corners and drop shadows aren't supported but the layouts and widgets all look great within the abilities of the browser. We've added a polyfill to bring pseudo-media query support to this platform, which we plan to improve with a native media query interpretation at a later stage. We plan to support the future upgrade to an IE9-based rendering engine on WP7 later this year.
 
 <h2>Namespaced data- attributes</h2>
 To work around any HTML5 data attribute naming collisions with other frameworks or plugins, we've added an optional configuration option to allow developers to add a namespace to these attributes. We've introduced new methods <code>jqmData</code> <code>jqmRemoveData</code> and <code>jqmHasData</code> to provide a namespaced proxy to jQuery's <code>data()</code> in core. To prevent breaking all the existing jQuery Mobile sites out there, we're defaulting to an empty namespace so the current attribute conventions won't change. For example, you can continue to use the <code>data-icon</code> attribute by default, but if you choose to add a global namespace (eg. "foo"), then the attributes would look like this: <code>data-foo-icon</code>. This is similar to how jQuery handles noConflict mode: opt into adding this feature if you need it. Making this configurable is <a href="http://dev.w3.org/html5/spec/Overview.html#embedding-custom-non-visible-data-with-the-data-attributes">recommended by the W3C</a>: 
@@ -20,18 +20,14 @@ We've spent a lot of time recently creating a completely synthetic set of "virtu
 To learn more about the details of event handling, Kin Blas, an Adobe developer and primary contributor of jQuery Mobile team, has <a href="http://blogs.adobe.com/adobeandjquery/">blogging about the process</a> and it's worth a read to really understand the complexity we're trying to solve.
 
 <h2>PhoneGap improvements</h2>
-We've spent a lot of time trying to find way to make build building native apps easier with jQuery Mobile and have a lot of ideas in the pipeline. One common issue that cropped up with Alpha 3 was that file URLs were mysteriously breaking in PhoneGap. As it turns out, there were 3 URL issues we had to address:
+We've spent a lot of time trying to find way to make build building native apps easier with jQuery Mobile and have a lot of ideas in the pipeline. One common issue that cropped up with Alpha 3 was that file URLs were mysteriously breaking in PhoneGap. As it turns out, there were a number URL issues we had to address. We discovered that jQuery 1.5 broke the handling of file:// URLs. jQuery 1.5.1 fixed this but incorrectly assumed that files were XML, not HTML, so we worked around this in mobile by specifying dataType at the time we made ajax call. 
 
-* jQuery 1.5 broke the handling of file:// URLs 
-
-* jQuery 1.5.1 fixed file:// but was thinking HTML files were XML, we worked around it by specifying dataType at the time we made ajax call.
-
-* We weren't allowing JQM to load cross-domain JQM pages. We've since added a configuration option `$.mobile.allowCrossDomainPages` that restricts support to pages loaded via http/https. This is because that code path also handles mail:/tel: and other protocols. This change allows for URLs like: file://dir1/dir2/myPhoneGapApp.html#https://myHomeServer.com/dir1/dir2/foo
+Additionally, we weren't allowing jQuery Mobile to load cross-domain JQM pages which is common in PhoneGap and other application frameworks. We've since added a configuration option `$.mobile.allowCrossDomainPages` that restricts support to pages loaded via http/https. This is because that code path also handles `mail:/tel:` and other protocols. This change allows for URLs like: `file://dir1/dir2/myPhoneGapApp.html#https://myHomeServer.com/dir1/dir2/foo`
 
 All these PhoneGap issues are now fixed in Alpha 4 with jQuery 1.5.1. Thanks for everyone who helped us track down and debug these tricky issues.
 
 <h2>Configurable text strings</h2>
-As a first steps towards making internationalization (i18n) support a bit easier, the text strings for the "loading" overlay, Ajax error message, and the search input placeholder text are now all configurable via options. Now you can translate these messages or tweak the text to fit your needs. 
+As a first step towards making internationalization (i18n) support a bit easier, the text strings for the "loading" overlay, Ajax error message, and the search input placeholder text are now all configurable via options. Now you can translate these messages or tweak the text to fit your needs. 
 
 There are [global config options](http://jquerymobile.com/test/docs/api/globalconfig.html) for `loadingMessage` (string, default: "loading"): and `pageLoadErrorMessage` (string, default: "Error Loading Page"). The [search filter](http://jquerymobile.com/test/#docs/lists/docs-lists.html) placeholder text can now be configured by adding the data-attribute `data-filter-placeholder` attribute on your listview or binding to the `mobileinit` event and set the `$.mobile.listview.prototype.options.filterPlaceholder` option to a string of your choosing. (thanks Ernesto Jiménez) 
 
@@ -42,15 +38,15 @@ There are [global config options](http://jquerymobile.com/test/docs/api/globalco
 By default, generated back buttons match the swatch letter of the header toolbar. If you'd like to configure the back button theme swatch, you can use: <code>$.mobile.page.prototype.options.backBtnTheme = "a";</code>. If you're doing this programmatically, set this option inside the mobileinit event handler. (thanks mariozaizar)
 
 **Listview cursor fixes**
-Read-only lists and list dividers get the default cursor now to indicate they aren't clickable.
+Read-only lists and list dividers not are styled with the default cursor to indicate they aren't clickable.
 
-**Nested lists can handle all types of formatting **
+**Nested lists can handle all types of formatting**
 Previously, only basic list markup would work in nested list markup but not you can use images, text hierarchy, count bubbles and all other list formatting - http://jquerymobile.com/test/docs/lists/lists-nested.html
 
 **List search filter improvements**
 Improved styling for search filter input on inset lists. 
 
-**Free-form list images  **
+**Free-form list images**
 All images in a list item were being styled as thumbnails but now this style is only applied if image tag an immediate child of the list item or link. This fixes the problem when you want multiple images on each li element, like a 5 star rating for each element for example. Now to add multiple images you just have to put them in a div and the framework won't apply any special styling.
 
 **Dialog hash tracking improvements**
@@ -73,6 +69,12 @@ Forms with the method or action is undefined will now work without errors. Added
 
 **Navbar improvements**
 Adds a fallback for navbars that have one item, so they simply fill 100% (thanks kennedyr)
+
+**Fixed and persistent toolbar performance**
+The fixed toolbars in jQuery Mobile dynamically re-position themselves when the page is scrolled. In A4, we've improved the scripts so these toolbars are less likely to scroll with the document or fail to re-appear in the correct position after scroll. Because many mobile browsers prevent us from re-positioning or hiding the toolbars during a scroll, these are still far from perfect but we're planning on doing a deep re-factor for beta to make these perform at their best.
+
+**Persistent footers and navbar active state improvements**
+Navbars in [persistent footers](http://jquerymobile.com/test/docs/toolbars/footer-persist-a.html) now will correctly maintain the active state of the requested page after the page transition. As with fixed toolbars, these still need a deeper dive to smooth out transitions and performance for beta but they are much more functional now.  Note: In A4, ff you'd like an active button in your navbar to remain active when you return to it again, add a class of `ui-state-persist` in addition to `ui-btn-active`.
 
 **Grid fixes**
 Empty layout grids don't collapse now, even if they don't contain any content
@@ -116,9 +118,14 @@ The custom select menus included in jQuery Mobile are great because they allow u
 
 In Alpha 4, we're making this the <strong>default</strong> behavior of select menus to ensure the fastest and most compatible experience out of the box. This will impact existing sites built with jQuery Mobile, so if you upgrade and want to keep the custom menus on specific select menus, just add the data-native-menu="false" attribute. Alternately, this can also programmatically set the select menu's nativeMenu configuration option to false in a callback bound to the mobileinit event to achieve the same effect. This will globally make all selects use the custom menu by default. The following must be included in the page after jQuery is loaded but before jQuery Mobile is loaded.
 
+<h3>Active state of links in persistent footer navbars need an additional class</h3>
+The active navbar button link within [persistent footers](http://jquerymobile.com/test/docs/toolbars/footer-persist-a.html)  needs an additional class of `ui-state-persist` in addition to `ui-btn-active` in order for the navbar to remain active when you navigate back to that page. Normally, the framework removes the active class on links after page transitions but in navbars we don't want this to happen because the `ui-btn-active` is added to indicate the "on" state and this class is used to trigger this exception.
+
 <h2>Looking ahead</h2>
 Our current goal is to release a beta version of jQuery Mobile by mid-April for the jQuery conference and are planning on finalizing 1.0 by the late spring timeframe. We are now feature-complete for 1.0 and will be focusing on increasing our device support to include Blackberry 5 and Symbian S60, improving performance, fixing bugs, and expanding our documentation and test coverage. 
 
 After 1.0 is out, the project be focusing on a few major themes: tablet support, dynamic applications, expanded widget set, and tools like ThemeRoller and a Download builder. A more detailed roadmap is underway and we'll share it as we get closer to our 1.0 release.
+
+
 
 
