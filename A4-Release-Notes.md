@@ -86,9 +86,6 @@ Fixed event issues that prevented scrolling and/or toggled collapsibles open the
 **Page backgrounds now fill the height of the browser**
 Regardless of page content length, the page backgrounds and general page height fills the height of the browser. This was a particular issue with dialogs.
 
-**Ajax error message text is now configurable**
-A global option is now added for pageLoadErrorMessage (<em>string</em>, default: "Error Loading Page")
-
 **Major simplification of jqmData method**
 Added new methods for jqmRemoveData, and also their $-namepaced utility methods, including $.jqmHasData. Commit includes 20 new unit tests included to test compatibility with jQuery core's data methods.
 
