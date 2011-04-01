@@ -59,6 +59,8 @@ As the project moves toward a beta and the eventual 1.0 we'll be focusing on pul
 * [Loading and error functions](https://github.com/jquery/jquery-mobile/issues/950) - kurteknikk 
 ** [also](https://github.com/jquery/jquery-mobile/pull/1158) - martinkou 
 
+* [navigating within iframes workaround](https://github.com/jquery/jquery-mobile/issues/560)
+
 ## select
 
 * [add filter to long selects](https://github.com/jquery/jquery-mobile/issues/issue/758) - naton - This may be a performance issue, but is a good idea
