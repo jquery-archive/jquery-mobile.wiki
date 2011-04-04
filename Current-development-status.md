@@ -33,7 +33,7 @@ We are still actively debugging this browser to see how good an experience we ca
 
 ***
 
-# **Firefox Mobile (Fennic)**
+# **Firefox Mobile (Fennec)**
 
 All features work and pages render as designed in the latest builds of Firefox Mobile on Android. Known issues and workarounds:
 
