@@ -4,6 +4,10 @@ As the project moves toward a beta and the eventual 1.0 we'll be focusing on pul
 
 * Feature identification - github user handle - description
 
+## icon (css sprites)
+
+* [telephone icon for css sprites](https://github.com/jquery/jquery-mobile/issues/1377) - phillpafford
+
 
 ## buttons
 
