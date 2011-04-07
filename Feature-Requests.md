@@ -22,6 +22,7 @@ As the project moves toward a beta and the eventual 1.0 we'll be focusing on pul
 ## core
 
 * [$.mobile.autoInitialize](https://github.com/jquery/jquery-mobile/pull/956) - toreym - defer page initialization until invoked
+* [$.mobile.loadingMessage](https://github.com/jquery/jquery-mobile/issues/1397#issue/1397) - phillpafford - Ability to change Loading Message programmably 
 
 * [Add version check and exception for jQuery version ](https://github.com/jquery/jquery-mobile/issues/issue/565) - umbrae 
 
