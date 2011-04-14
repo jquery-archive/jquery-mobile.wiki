@@ -82,6 +82,10 @@ As the project moves toward a beta and the eventual 1.0 we'll be focusing on pul
 
 * [controlgroup styling of vertically grouped text inputs](https://github.com/jquery/jquery-mobile/issues/1031) - codeconsole - like the iOS site login overlay
 
+## labels
+
+* data-label="label for element" (the ability to generate labels on the fly instead of hard coding them) Use case: I use placeholders instead of labels on smaller devices and labels on larger devices
+
 ## theme system
 
 * [Icons based on CSS](https://github.com/jquery/jquery-mobile/issues/issue/43) - toddparker 
