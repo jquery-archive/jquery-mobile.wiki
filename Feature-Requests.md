@@ -108,7 +108,7 @@ As the project moves toward a beta and the eventual 1.0 we'll be focusing on pul
 
 ## build scripts
 
-* [Create a nightly JS file for easy testing](https://github.com/jquery/jquery-mobile/issues/602) -  kurteknikk 
+* [Create a nightly JS file for easy testing](https://github.com/jquery/jquery-mobile/issues/602) - Done - kurteknikk 
 * [Add a compilation feature in Makefile to check for jQuery version](https://github.com/jquery/jquery-mobile/issues/issue/431) - bgrande 
-* [Make should build into a directory](https://github.com/jquery/jquery-mobile/issues#issue/1177 - eddiemonge 
+* [Make should build into a directory](https://github.com/jquery/jquery-mobile/issues#issue/1177) - Done - eddiemonge 
 
