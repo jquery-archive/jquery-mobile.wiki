@@ -15,7 +15,14 @@
 *** function pageChangeComplete()
 *** function addContainerClass(className)
 *** function removeContainerClasses()
-*** function enhancePage()
+** function enhancePage()
+** Reckon url
+** Then either
+*** call enhancePages()
+*** call transitionPages
+** or
+*** Ajax call
+*** call enhancePages()
 * Event bindings
 ** submit binding
 ** vclick binding
