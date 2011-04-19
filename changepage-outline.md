@@ -1,19 +1,23 @@
 changepage:
 
 arguments:
-	- to: page you're changing to
+	
+- to: page you're changing to
 		types:
+
 		- string: page url or id
+
 		- object: jquery element or form object containing {url, data, type}
+
 		- array: defines from and to (allows you to transition from a different page than current - deprecate?)
 
-	- transition: which transition class to use (defaults to global default transition)
+- transition: which transition class to use (defaults to global default transition)
 	
-	- direction: forward/reverse
+- direction: forward/reverse
 	
-	- changeHash: update the hash on complete?
+- changeHash: update the hash on complete?
 	
-	- fromHashChange: changePage came from hashchange event
+- fromHashChange: changePage came from hashchange event
 
 1. determine type of "to" arg (one call to $.type(to) is best)
 
