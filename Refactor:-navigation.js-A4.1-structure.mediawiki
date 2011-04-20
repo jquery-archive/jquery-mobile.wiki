@@ -29,5 +29,4 @@
 ** vclick binding
 ** click binding
 ** hashchange binding
-** click binding
-** hashchange binding
+
