@@ -1,4 +1,4 @@
-==jquery.mobile.navigation.js Contents==
+==jquery.mobile.navigation.js meta listing==
 
 * Path helper functions -- mostly generic, some task-specific (path.setOrigin), some self-coupling (using hardwired name "path")
 * urlHistory manager
