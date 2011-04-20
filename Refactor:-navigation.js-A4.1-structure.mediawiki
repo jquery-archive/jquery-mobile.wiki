@@ -23,7 +23,7 @@
 ** or
 *** Ajax call
 *** enhancePages()
-*** transitionPages in a setTimeout.
+*** transitionPages() in a setTimeout.
 * Event bindings
 ** submit binding
 ** vclick binding
