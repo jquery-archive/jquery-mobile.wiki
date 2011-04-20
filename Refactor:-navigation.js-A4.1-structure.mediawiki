@@ -18,11 +18,12 @@
 ** function enhancePage()
 ** Reckon url
 ** Then either
-*** call enhancePages()
-*** call transitionPages
+*** enhancePages()
+*** transitionPages
 ** or
 *** Ajax call
-*** call enhancePages()
+*** enhancePages()
+*** transitionPages in a setTimeout.
 * Event bindings
 ** submit binding
 ** vclick binding
