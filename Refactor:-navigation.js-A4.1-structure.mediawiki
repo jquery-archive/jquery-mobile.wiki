@@ -19,7 +19,7 @@
 ** Reckon url
 ** Then either
 *** enhancePages()
-*** transitionPages
+*** transitionPages()
 ** or
 *** Ajax call
 *** enhancePages()
