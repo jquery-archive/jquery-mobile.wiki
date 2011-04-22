@@ -10,6 +10,13 @@ Array, queue to hold simultanious page transitions, referenced in two areas of `
 ### $.mobile.urlHistory.isPageTransitioning
 Boolean, indicates whether or not page is in process of transitioning, referenced in two areas of `function changePage()`, always in close conjunction with  `$.mobile.urlHistory.pageTransitionQueue`.
 
+### Potential to gather and extract some of the _internal utility functions_
+`function removeActiveLinkClass( forceRemoval )`
+https://github.com/jquery/jquery-mobile/blob/master/js/jquery.mobile.navigation.js#L275
+
+`$.fn.animationComplete`, the animation complete callback
+https://github.com/jquery/jquery-mobile/blob/master/js/jquery.mobile.navigation.js#L284
+
 ### Transition-relates in class-setting code between L501 and L530, including the pageChangeComplete() call.
 See https://github.com/jquery/jquery-mobile/blob/master/js/jquery.mobile.navigation.js#L500
 
