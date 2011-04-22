@@ -14,5 +14,5 @@ See https://github.com/jquery/jquery-mobile/blob/master/js/jquery.mobile.navigat
 ### defaultTransition() call, L563
 https://github.com/jquery/jquery-mobile/blob/master/js/jquery.mobile.navigation.js#L563
 
-### transitionPages() calls buried in the `if()` that starts on line 566
+### transitionPages() calls buried in the `if(){...} else {...}` that starts on line 566
 https://github.com/jquery/jquery-mobile/blob/master/js/jquery.mobile.navigation.js#L566
