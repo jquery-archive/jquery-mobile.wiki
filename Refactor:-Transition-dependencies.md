@@ -17,7 +17,7 @@ https://github.com/jquery/jquery-mobile/blob/master/js/jquery.mobile.navigation.
 `$.fn.animationComplete`, the animation complete callback
 https://github.com/jquery/jquery-mobile/blob/master/js/jquery.mobile.navigation.js#L284
 
-### Transition-relates in class-setting code between L501 and L530, including the pageChangeComplete() call.
+### Transition-related class-setting code between L501 and L530, including the pageChangeComplete() call.
 See https://github.com/jquery/jquery-mobile/blob/master/js/jquery.mobile.navigation.js#L500
 
 ### defaultTransition() call, L563
