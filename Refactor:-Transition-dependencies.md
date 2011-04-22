@@ -1,6 +1,8 @@
 **List of potential Transition dependencies and gotchas**
 
-Assumption is, _if we removing transitions out of changePage(), what could bite?_
+Assumption is, _if we remove transitions out of changePage(), what could bite?_
+
+----
 
 ### $.mobile.urlHistory.pageTransitionQueue
 Array, queue to hold simultanious page transitions, referenced in two areas of `changePage()`
