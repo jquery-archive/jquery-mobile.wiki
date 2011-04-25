@@ -51,7 +51,7 @@ I did some testing a few months back on the types of paths (relative, site relat
 
 ## Loading An External Page
 
-When the user clicks on a navigation link or programatically calls changePage() with a URL, we should be able to handle any of the URLs mentioned in the "Overview" section above. How each type of URL is handled is slightly different. Below are my thoughts on how they should be handled.
+When the user clicks on a navigation link or programmatically calls changePage() with a URL, we should be able to handle any of the URLs mentioned in the "Overview" section above. How each type of URL is handled is slightly different. Below are my thoughts on how they should be handled.
 
 ### Resolving Relative Paths
 
@@ -137,3 +137,21 @@ After walking through each path case above, I've come to the following conclusio
 I'm not sure of the implications of some of these changes on our deep linking.
 
 ---
+
+**Open issues that may be related**
+
+Links have invalid href property values in sub-directory documents.
+https://github.com/jquery/jquery-mobile/issues/1508
+
+Ampersands in URLs cause issues
+https://github.com/jquery/jquery-mobile/issues/1251
+
+Parameter passing between pages does not work
+https://github.com/jquery/jquery-mobile/issues/450
+
+Href handling - make sure internal vs. external is as robust as needed
+https://github.com/jquery/jquery-mobile/issues/384
+
+https://github.com/jquery/jquery-mobile/issues/1501
+Firefox 3 fails to navigate to pages containing data-ajax='false' form attribute
+
