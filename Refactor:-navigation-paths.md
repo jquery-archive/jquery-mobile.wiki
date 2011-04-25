@@ -141,30 +141,25 @@ I'm not sure of the implications of some of these changes on our deep linking.
 **Open issues that may be related**
 
 Links have invalid href property values in sub-directory documents.
-
 https://github.com/jquery/jquery-mobile/issues/1508
 
 Ampersands in URLs cause issues
-
 https://github.com/jquery/jquery-mobile/issues/1251
 
 Parameter passing between pages does not work
-
 https://github.com/jquery/jquery-mobile/issues/450
 
 Href handling - make sure internal vs. external is as robust as needed
-
 https://github.com/jquery/jquery-mobile/issues/384
 
-https://github.com/jquery/jquery-mobile/issues/1501
 
 Firefox 3 fails to navigate to pages containing data-ajax='false' form attribute
+https://github.com/jquery/jquery-mobile/issues/1501
+
 
 Absolute URLs in page navigation
-
 https://github.com/jquery/jquery-mobile/issues/1484
 
 Parenthesis in URL leads to javascript errors in Firefox
-
 https://github.com/jquery/jquery-mobile/issues/1408
 
