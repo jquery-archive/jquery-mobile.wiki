@@ -43,11 +43,13 @@ There is a twist to this though. The new page could have a @data-url attribute d
 
 Key take aways here are that the path used for the base tag can be *EITHER* the value of a data-url *OR* the directory path used to load the page.
 
+---
+
 **NOTE**
 
 I did some testing a few months back on the types of paths (relative, site relative, absolute) that browsers support as the @href value of a base tag. What I found was that the only reliable format was absolute.
 
-
+---
 
 ## Loading An External Page
 
@@ -66,6 +68,7 @@ and the URL bar of the browser contains:
 JQM will resolve the path to be:
 
     http://jquerymobile.com/test/demos/index.html
+---
 
 **ISSUE**
 
@@ -75,39 +78,44 @@ Also, if the page containing the link was an externally loaded page, it may have
 
 Shouldn't we be resolving the relative URL against the data-url value placed on the page containing the link? Or alternately, shouldn't we be extracting the href property from the link element instead of retrieving the @href attribute off the element since the property should contain the fully resolved URL?
 
+---
 ### Resolving Site Relative Paths
 
 To resolve a site relative URL, you need 2 additional pieces of info, the protocol, and the server.
 
 The server and the protocol need to come from the URL that was used to load the page containing the link. Today, I believe we don't factor in the protocol or host into our page loading. That is, we simply pass a relative or site relative path to our $.ajax() call.
 
+---
+
 **ISSUE**
 
 As of 04/22/2011 PhoneGap is broken for the case where the document is loaded via file:// URL and the document contains a base tag that is a remote http:// server. The path JQM attempts to load seems to be a site relative path, where the path is actually the path from the document's file:// URL. The actual resolved href property on the link has the correct http:// path in it.
 
-
+---
 
 **ISSUE**
 
 When we reduce an URL to its path component via path.clean(), we assume we are using the same protocol and host as the document. This may not be true.
 
-
+---
 
 **POTENTIAL ISSUE**
 
 Today, we don't factor in the optional server port number. Should we?
 
-
+---
 
 ### Resolving Protocol Relative Paths
 
 To resolve a protocol relative path, we simply need the protocol used to load the page that contains the link.
 
+---
+
 **ISSUE**
 
 I'm not sure if we handle protocol relative paths today, but I doubt it. Even if we did, we're probably pulling the protocol off the location.protocol property instead of the actual URL/base used to load the page where the link came from.
 
-
+---
 
 ### Absolute Paths
 
@@ -129,6 +137,10 @@ After walking through each path case above, I've come to the following conclusio
 * Switch to using the href property on any links we hijack. This will eliminate any guessing we have to do when processing the link URL since it will have already been resolved by the browser.
 * We need to make sure we store the absolute URL used to load a given page in the @data-url attribute. The main reason for this is that we need to make sure we have the protocol and host available just in case a non-absolute URL is given to changePage().
 
+---
+
 **ISSUE**
 
 I'm not sure of the implications of some of these changes on our deep linking.
+
+---
