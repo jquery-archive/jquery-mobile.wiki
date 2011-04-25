@@ -155,3 +155,9 @@ https://github.com/jquery/jquery-mobile/issues/384
 https://github.com/jquery/jquery-mobile/issues/1501
 Firefox 3 fails to navigate to pages containing data-ajax='false' form attribute
 
+Absolute URLs in page navigation
+https://github.com/jquery/jquery-mobile/issues/1484
+
+Parenthesis in URL leads to javascript errors in Firefox
+https://github.com/jquery/jquery-mobile/issues/1408
+
