@@ -39,7 +39,7 @@ When the initial JQM document is loaded, the navigation code checks for an exist
 
 When the user navigates to an external page within their application, JQM first loads the content as HTML source, it then sets the base tag's @href attribute to the URL directory path of the page it just loaded. It has to do this prior to injecting the HTML source into the document so that any relative links or image paths get resolved relative to the new page's directory path.
 
-There is a twist to this though. The new page could have a @data-url attribute defined, and the value of that attribute 
+There is a twist to this though. The new page could have a @data-url attribute defined, and the value of that attribute should be used as the base for any content related @href/@src attributes. 
 
 Key take aways here are that the path used for the base tag can be *EITHER* the value of a data-url *OR* the directory path used to load the page.
 
