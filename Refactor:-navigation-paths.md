@@ -49,8 +49,6 @@ Key take aways here are that the path used for the base tag can be *EITHER* the 
 
 I did some testing a few months back on the types of paths (relative, site relative, absolute) that browsers support as the @href value of a base tag. What I found was that the only reliable format was absolute.
 
----
-
 ## Loading An External Page
 
 When the user clicks on a navigation link or programatically calls changePage() with a URL, we should be able to handle any of the URLs mentioned in the "Overview" section above. How each type of URL is handled is slightly different. Below are my thoughts on how they should be handled.
@@ -78,7 +76,6 @@ Also, if the page containing the link was an externally loaded page, it may have
 
 Shouldn't we be resolving the relative URL against the data-url value placed on the page containing the link? Or alternately, shouldn't we be extracting the href property from the link element instead of retrieving the @href attribute off the element since the property should contain the fully resolved URL?
 
----
 ### Resolving Site Relative Paths
 
 To resolve a site relative URL, you need 2 additional pieces of info, the protocol, and the server.
@@ -103,8 +100,6 @@ When we reduce an URL to its path component via path.clean(), we assume we are u
 
 Today, we don't factor in the optional server port number. Should we?
 
----
-
 ### Resolving Protocol Relative Paths
 
 To resolve a protocol relative path, we simply need the protocol used to load the page that contains the link.
@@ -114,8 +109,6 @@ To resolve a protocol relative path, we simply need the protocol used to load th
 **ISSUE**
 
 I'm not sure if we handle protocol relative paths today, but I doubt it. Even if we did, we're probably pulling the protocol off the location.protocol property instead of the actual URL/base used to load the page where the link came from.
-
----
 
 ### Absolute Paths
 
