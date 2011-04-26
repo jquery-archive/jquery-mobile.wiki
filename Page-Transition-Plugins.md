@@ -74,7 +74,7 @@ After the new page is loaded, the $.mobile.transitionHandlers dictionary is used
 
 By default, the $.mobile.transitionHandlers dictionary is only populated with a single handler entry called "none". This handler simply removes the "ui-page-active" class off of the page we are transitioning "from", and places it on the page we are transitioning "to". The transition is instantaneous, no animation, no fan-fare.
 
-The $.defaultTransitionHandler is set to point to a handler function that assumes any name you give it is a CSS class name, and performs all of the functionality mentioned in the "Pure CSS3 Based Transitions" section above.
+The $.defaultTransitionHandler is set to point to a [[handler function|https://github.com/jquery/jquery-mobile/blob/pluggable-transitions/js/jquery.mobile.transition.js]] that assumes any name you give it is a CSS class name, and performs all of the functionality mentioned in the "Pure CSS3 Based Transitions" section above.
 
 Both the "none" and "css3" transition handlers are available off of the $.mobile namespace:
 
