@@ -126,3 +126,28 @@ Once you have created a transition handler function, you need to tell jQuery Mob
 Once you've registered your handler, you can invoke your transition by placing a data-transition attribute on a link:
 
     <a href="#page2" data-transition="myTransition">Page 2</a>
+
+When the user clicks the link above, your transition handler will be invoked after the page is loaded and it is ready to be shown.
+
+### Overriding the Default Transition Handler
+
+The $.mobile.css3TransitionHandler function is the default transition handler that gets invoked when a transition name is used and not found in the $.mobile.transitionHandlers dictionary. If you want to install your own custom default handler, you simply set the $.mobile.defaultTransitionHandler to your handler:
+
+    // Define your default transition handler:
+
+    function myTransitionHandler(name, reverse, $to, $from)
+    {
+        var deferred = new $.Deferred();
+
+        // Perform any actions or set-up necessary to kick-off
+        // your transition here. The only requirement is that
+        // whenever the transition completes, your code calls
+        // deferred.resolve(name, reverse, $to, $from).
+
+        // Return a promise.
+        return deferred.promise();
+    }
+
+    $.mobile.defaultTransitionHandler = myTransitionHandler;
+
+Once you do this, your handler will be invoked any time a transition name is used but not found within the $.mobile.transitionHandlers dictionary.
