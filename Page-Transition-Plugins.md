@@ -81,7 +81,7 @@ Both the "none" and "css3" transition handlers are available off of the $.mobile
     $.mobile.noneTransitionHandler
     $.mobile.css3TransitionHandler
 
-## Transition Handlers
+### Transition Handlers
 
 A transition handler is a simple function with the following call signature:
 
@@ -98,4 +98,4 @@ A transition handler is a simple function with the following call signature:
         return deferred.promise();
     }
 
-Your handler must create a Deferred object and return a promise to the caller. The promise is used to communicate to the caller when your transition is actually complete. It is up to you to call deferred.resolve() at the correct time.
+Your handler must create a Deferred object and return a promise to the caller. The promise is used to communicate to the caller when your transition is actually complete. It is up to you to call deferred.resolve() at the correct time. If you are new to Deferred objects, you can find documentation [[here|http://api.jquery.com/category/deferred-object/]].
