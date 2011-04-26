@@ -4,8 +4,62 @@ The jQuery Mobile (post 1.0a4.1) page transitions code was modified to allow dev
 
 ## Pure CSS3 Based Transitions
 
-Up until jQuery Mobile 1.0a4.1, the only way to add a custom transition was to implement it via CSS transitions and animations. To add a new CSS transition all you had to do was select a class name for your transition, define your CSS rules to take advantage of transitions or animation keyframes, and then use that class name within an @data-transitions attribute. All of the built-in jQuery Mobile transitions are implemented in this way.
+Up until jQuery Mobile 1.0a4.1, the only way to add a custom page transition was to implement it via CSS, leveraging CSS3 transitions or animation keyframes. To add a new CSS transition all you had to do was select a class name, for example "slide" for your transition, then define your "in" and "out" CSS rules to take advantage of transitions or animation keyframes:
 
+    .slide.in {
+        -webkit-transform: translateX(0);
+        -webkit-animation-name: slideinfromright;
+    }
+
+    .slide.out {
+        -webkit-transform: translateX(-100%);
+        -webkit-animation-name: slideouttoleft;
+    }
+
+    @-webkit-keyframes slideinfromright {
+        from { -webkit-transform: translateX(100%); }
+        to { -webkit-transform: translateX(0); }
+    }
+    @-webkit-keyframes slideouttoleft {
+        from { -webkit-transform: translateX(0); }
+        to { -webkit-transform: translateX(-100%); }
+    }
+
+And optionally if your transition allowed for reverse transitions:
+
+    .slide.in.reverse {
+        -webkit-transform: translateX(0);
+        -webkit-animation-name: slideinfromleft;
+    }
+
+    .slide.out.reverse {
+        -webkit-transform: translateX(100%);
+        -webkit-animation-name: slideouttoright;
+    }
+
+    @-webkit-keyframes slideinfromleft {
+        from { -webkit-transform: translateX(-100%); }
+        to { -webkit-transform: translateX(0); }
+    }
+
+    @-webkit-keyframes slideouttoright {
+        from { -webkit-transform: translateX(0); }
+        to { -webkit-transform: translateX(100%); }
+    }
+
+and then use that class name within an @data-transitions attribute. All of the built-in jQuery Mobile transitions are implemented in this way.
+
+    <a href="#page2" data-transition="">Page 2</a>
+
+    .slide.in.reverse {
+        -webkit-transform: translateX(0);
+        -webkit-animation-name: slideinfromleft;
+    }
+
+    .slide.out.reverse {
+        -webkit-transform: translateX(100%);
+        -webkit-animation-name: slideouttoright;
+    }
 
 
 ## JavaScript Based Transitions
