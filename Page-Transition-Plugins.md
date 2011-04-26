@@ -99,3 +99,30 @@ A transition handler is a simple function with the following call signature:
     }
 
 Your handler must create a Deferred object and return a promise to the caller. The promise is used to communicate to the caller when your transition is actually complete. It is up to you to call deferred.resolve() at the correct time. If you are new to Deferred objects, you can find documentation [[here|http://api.jquery.com/category/deferred-object/]].
+
+### Registering and Invoking Your Transition Handler
+
+Once you have created a transition handler function, you need to tell jQuery Mobile about it. To do this, simply add your handler to the $.mobile.transitionHandlers dictionary. Remember, the key used should be the name of your transition. This name is also the same name that will be used within the @data-transition attribute of any navigation links.
+
+    // Define your transition handler:
+
+    function myTransitionHandler(name, reverse, $to, $from)
+    {
+        var deferred = new $.Deferred();
+
+        // Perform any actions or set-up necessary to kick-off
+        // your transition here. The only requirement is that
+        // whenever the transition completes, your code calls
+        // deferred.resolve(name, reverse, $to, $from).
+
+        // Return a promise.
+        return deferred.promise();
+    }
+
+    // Register it with jQuery Mobile:
+
+    $.mobile.transitionHandlers["myTransition"] = myTransitionHandler;
+
+Once you've registered your handler, you can invoke your transition by placing a data-transition attribute on a link:
+
+    <a href="#page2" data-transition="myTransition">Page 2</a>
