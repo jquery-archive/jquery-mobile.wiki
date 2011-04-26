@@ -72,9 +72,9 @@ When a user clicks on a link within a page, the navigation code in jQuery Mobile
 
 After the new page is loaded, the $.mobile.transitionHandlers dictionary is used to see if any transition handler function is registered for the given transition name. If a handler is found, that handler is invoked to start and manage the transition. If no handler is found the handler specified by the configuration option $.mobile.defaultTransitionHandler is invoked.
 
-By default, the $.mobile.transitionHandlers dictionary is only populated with a single handler entry called "none". This handler simply removes the "ui-page-active" class off of the page we are transitioning "from", and places it on the page we are transitioning "to". The transition is instantaneous, no animation, no fan-fare.
+By default, the $.mobile.transitionHandlers dictionary is only populated with a single handler entry called [["none"|https://github.com/jquery/jquery-mobile/blob/pluggable-transitions/js/jquery.mobile.navigation.js#L315]]. This handler simply removes the "ui-page-active" class off of the page we are transitioning "from", and places it on the page we are transitioning "to". The transition is instantaneous, no animation, no fan-fare.
 
-The $.defaultTransitionHandler is set to point to a [[handler function|https://github.com/jquery/jquery-mobile/blob/pluggable-transitions/js/jquery.mobile.transition.js]] that assumes any name you give it is a CSS class name, and performs all of the functionality mentioned in the "Pure CSS3 Based Transitions" section above.
+The $.defaultTransitionHandler is set to point to a [[handler function|https://github.com/jquery/jquery-mobile/blob/pluggable-transitions/js/jquery.mobile.transition.js#L12]] that assumes any name you give it is a CSS class name, and performs all of the functionality mentioned in the "Pure CSS3 Based Transitions" section above.
 
 Both the "none" and "css3" transition handlers are available off of the $.mobile namespace:
 
