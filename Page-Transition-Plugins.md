@@ -25,7 +25,7 @@ Up until jQuery Mobile 1.0a4.1, the only way to add a custom page transition was
         to { -webkit-transform: translateX(-100%); }
     }
 
-And optionally if your transition allowed for reverse transitions:
+If your transition supported a reverse direction, those rules would also need to be defined using the "reverse" class:
 
     .slide.in.reverse {
         -webkit-transform: translateX(0);
@@ -47,20 +47,9 @@ And optionally if your transition allowed for reverse transitions:
         to { -webkit-transform: translateX(100%); }
     }
 
-and then use that class name within an @data-transitions attribute. All of the built-in jQuery Mobile transitions are implemented in this way.
+Then, all that was left to do was instantiate the transition by using its name in the @data-transition attribute of a navigation link:
 
-    <a href="#page2" data-transition="">Page 2</a>
-
-    .slide.in.reverse {
-        -webkit-transform: translateX(0);
-        -webkit-animation-name: slideinfromleft;
-    }
-
-    .slide.out.reverse {
-        -webkit-transform: translateX(100%);
-        -webkit-animation-name: slideouttoright;
-    }
-
+    <a href="#page2" data-transition="slide">Page 2</a>
 
 ## JavaScript Based Transitions
 
