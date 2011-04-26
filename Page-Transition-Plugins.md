@@ -68,11 +68,34 @@ If you need to specify a different easing or duration, simply add the appropriat
 
 ## JavaScript Based Transitions
 
+When a user clicks on a link within a page, the navigation code in jQuery Mobile checks to see if the link specifies a @data-transition attribute. The value within this attribute is the name of the transition to use when displaying the page referred to by the link. If there is no @data-transition attribute, the default transition name specified by the configuration option $.mobile.defaultTransition is used.
+
+After the new page is loaded, the $.mobile.transitionHandlers dictionary is used to see if any transition handler function is registered for the given transition name. If a handler is found, that handler is invoked to start and manage the transition. If no handler is found the handler specified by the configuration option $.mobile.defaultTransitionHandler is invoked.
+
+By default, the $.mobile.transitionHandlers dictionary is only populated with a single handler entry called "none". This handler simply removes the "ui-page-active" class off of the page we are transitioning "from", and places it on the page we are transitioning "to". The transition is instantaneous, no animation, no fan-fare.
+
+The $.defaultTransitionHandler is set to point to a handler function that assumes any name you give it is a CSS class name, and performs all of the functionality mentioned in the "Pure CSS3 Based Transitions" section above.
+
+Both the "none" and "css3" transition handlers are available off of the $.mobile namespace:
+
+    $.mobile.noneTransitionHandler
+    $.mobile.css3TransitionHandler
+
 ## Transition Handlers
 
+A transition handler is a simple function with the following call signature:
 
-## $.mobile.transitionHandlers
+    function myTransitionHandler(name, reverse, $to, $from)
+    {
+        var deferred = new $.Deferred();
 
-$.mobile.transitionHandlers is a dictionary of named transition handlers. The keys for this dictionary are the names of custom transitions. These names are the same names you would specify within a @data-transition attribute on a navigation link. The handler stored at that key has 
+        // Perform any actions or set-up necessary to kick-off
+        // your transition here. The only requirement is that
+        // whenever the transition completes, your code calls
+        // deferred.resolve(name, reverse, $to, $from).
 
-By default, there is only one handler called "none" within this dictionary.
+        // Return a promise.
+        return deferred.promise();
+    }
+
+Your handler must create a Deferred object and return a promise to the caller. The promise is used to communicate to the caller when your transition is actually complete. It is up to you to call deferred.resolve() at the correct time.
