@@ -27,7 +27,7 @@ To create a custom CSS transition, you select a class name that corresponds to t
         to { -webkit-transform: translateX(-100%); }
     }
 
-During a CSS-based page transition, jQuery Mobile will place the class name of the transition on both the "from" and "to" pages involved in the transition. I then places an "out" class on the "from" page, and "in" class on the "to" page. The presence of these classes on the "from" and "to" page elements then triggers the animation CSS rules defined above.
+During a CSS-based page transition, jQuery Mobile will place the class name of the transition on both the "from" and "to" pages involved in the transition. It then places an "out" class on the "from" page, and "in" class on the "to" page. The presence of these classes on the "from" and "to" page elements then triggers the animation CSS rules defined above.
 
 If your transition supports a reverse direction, you need to create CSS rules that use the "reverse" class in addition to the transition class name and the "in" and "out" classes:
 
@@ -128,6 +128,29 @@ Once you've registered your handler, you can invoke your transition by placing a
     <a href="#page2" data-transition="myTransition">Page 2</a>
 
 When the user clicks the link above, your transition handler will be invoked after the page is loaded and it is ready to be shown.
+
+### Overriding a CSS Transition With Your Own Handler
+
+As previously mentioned the default transition handler assumes that any transition name other than "none" is a CSS class to be placed on the "from" and "to" elements to kick off a CSS3 animation. If you would like to override one of these built-in CSS transitions, you simply register your own handler with the same name as the CSS page transition you want to override. So for example, if I wanted to override the built-in "slide" CSS transition with my own JavaScript based transition, I would simply do the following:
+
+    // Define your transition handler:
+
+    function myTransitionHandler(name, reverse, $to, $from)
+    {
+        var deferred = new $.Deferred();
+
+        // Perform any actions or set-up necessary to kick-off
+        // your transition here. The only requirement is that
+        // whenever the transition completes, your code calls
+        // deferred.resolve(name, reverse, $to, $from).
+
+        // Return a promise.
+        return deferred.promise();
+    }
+
+    // Register it with jQuery Mobile:
+
+    $.mobile.transitionHandlers["slide"] = myTransitionHandler;
 
 ### Overriding the Default Transition Handler
 
