@@ -152,6 +152,8 @@ As previously mentioned the default transition handler assumes that any transiti
 
     $.mobile.transitionHandlers["slide"] = myTransitionHandler;
 
+Once you do this, anytime the "slide" transition is invoked, your handler, instead of the default one, will be called to perform the transition.
+
 ### Overriding the Default Transition Handler
 
 The `$.mobile.css3TransitionHandler` function is the default transition handler that gets invoked when a transition name is used and not found in the `$.mobile.transitionHandlers` dictionary. If you want to install your own custom default handler, you simply set the `$.mobile.defaultTransitionHandler` to your handler:
