@@ -166,3 +166,6 @@ https://github.com/jquery/jquery-mobile/issues/1408
 Absolute url cause page reload in 1.0a4.1 even when the host is the same
 https://github.com/jquery/jquery-mobile/issues/1534
 
+duplicateCachedPage delete wrong page if using REST principles
+https://github.com/jquery/jquery-mobile/issues/1537
+
