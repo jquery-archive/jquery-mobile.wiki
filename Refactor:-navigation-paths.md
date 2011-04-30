@@ -44,6 +44,10 @@ There is a twist to this though. The new page could have a @data-url attribute d
 Key take aways here are that the path used for the base tag can be *EITHER* the value of a data-url *OR* the directory path used to load the page.
 
 ---
+**For Clarification (for docs, mostly)**
+The relationship (authoritative hierarchy?) between the `id` attribute and the `data-url` property.  In particular, if we know a page is in the DOM, and it has both, do we address it by `id` or `data-url`?
+
+---
 
 **NOTE**
 
