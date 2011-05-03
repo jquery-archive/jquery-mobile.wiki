@@ -137,14 +137,13 @@ After walking through each path case above, I've come to the following conclusio
 * Switch to using the href property on any links we hijack. This will eliminate any guessing we have to do when processing the link URL since it will have already been resolved by the browser.
 * We need to make sure we store the absolute URL used to load a given page in the @data-url attribute. The main reason for this is that we need to make sure we have the protocol and host available just in case a non-absolute URL is given to changePage().
 * Base tags we set must contain the full file path, not the directory path to the file. This is necessary so that query relative and hash-only @href values get resolved properly by the browser.
+* If possible make use of href expando properties on links instead of the @href attribute since it contains the fully resolved URL as calculated by the browser.
 
 ---
 
 **ISSUE**
 
 I'm not sure of the implications of some of these changes on our deep linking.
-
----
 
 ## Open Issues That May Be Related
 
