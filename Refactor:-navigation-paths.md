@@ -147,8 +147,11 @@ I'm not sure of the implications of some of these changes on our deep linking.
 
 **Open issues that may be related**
 
-Links have invalid href property values in sub-directory documents.
+Broken base tags causes images and links to die in sub-directory documents.
 https://github.com/jquery/jquery-mobile/issues/1508
+
+Image link in dialog rewritten incorrectly
+https://github.com/jquery/jquery-mobile/issues/1557
 
 Ampersands in URLs cause issues
 https://github.com/jquery/jquery-mobile/issues/1251
