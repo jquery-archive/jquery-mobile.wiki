@@ -5,24 +5,8 @@ When I say file loading, I am specifcally talking about the code within jquery.m
 
 At a minimum, I would say that we need to support the following types of paths:
 
-* Document Relative Examples:
-    * foo.html
-    * dir1/dir2/
-    * dir1/dir2/foo.html
-    * ../../
-    * ../../foo.html
-    * ../../dir1/dir2/foo.html
-* Site Relative Examples:
-    * /
-    * /foo.html
-    * /dir1/dir2/
-    * /dir1/dir2/foo.html
-* Protocol Relative Examples:
-    * //company.com/
-    * //company.com/foo.html
-    * //company.com/dir1/dir2/
-    * //company.com/dir1/dir2/foo.html
-* Absolute Examples: http://company.com/
+* Absolute Examples:
+    * http://company.com/
     * http://company.com/dir1/dir2/
     * http://company.com/dir1/dir2/foo.html
     * http://company.com:8080/
@@ -32,6 +16,25 @@ At a minimum, I would say that we need to support the following types of paths:
     * file:///dir1/dir2/foo.html
     * file:///C:/foo.html
     * file:///C:/dir1/dir2/foo.html
+* Protocol Relative Examples:
+    * //company.com/
+    * //company.com/foo.html
+    * //company.com/dir1/dir2/
+    * //company.com/dir1/dir2/foo.html
+* Site Relative Examples:
+    * /
+    * /foo.html
+    * /dir1/dir2/
+    * /dir1/dir2/foo.html
+* Document Relative Examples:
+    * foo.html
+    * dir1/dir2/
+    * dir1/dir2/foo.html
+    * ../../
+    * ../../foo.html
+    * ../../dir1/dir2/foo.html
+* Query Relative Example:
+    * ?a=1&b=2&c=3
 
 ## jQuery Mobile Uses a Base Tag
 
