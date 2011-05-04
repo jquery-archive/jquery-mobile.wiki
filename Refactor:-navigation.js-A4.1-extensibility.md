@@ -18,6 +18,9 @@
 * These two triggers are co-located and occur essentially **at the same juncture**.
 
 ## List of clear junctures in jquery.mobile.navigation.js @ A4.1
-(work in progress)
+
+* At the top of `changePage()` to allow for situation specific overrides or pre-empting.  For example,
+  * overriding the current constraint on navigating to the same url, or 
+  * forcing a user gesture-consistent transition. 
 
 
