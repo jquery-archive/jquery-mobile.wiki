@@ -1,17 +1,17 @@
-## List of triggers fired by jquery.mobile.navigation.js A4.1
+## List of triggers fired by jquery.mobile.navigation.js @ A4.1
 
 ### In `function transitionPages()` definition:
-
 * `from.data( "page" )._trigger( "beforehide", null, { nextPage: to } );` on [[L447|https://github.com/jquery/jquery-mobile/blob/master/js/jquery.mobile.navigation.js#L447]]
+* `to.data( "page" )._trigger( "beforeshow", null, { prevPage: from || $( "" ) } );` on [[L449|https://github.com/jquery/jquery-mobile/blob/master/js/jquery.mobile.navigation.js#L449]].  
+**Notes** 
+* These two triggers are co-located and occur essentially **at the same juncture**.
+* It's widely agreed that this trigger, named `pageBeforeShow()` via the widget factory, **needs to be moved** until the page is, in fact, right before show.
 
-* `to.data( "page" )._trigger( "beforeshow", null, { prevPage: from || $( "" ) } );` on [[L449|https://github.com/jquery/jquery-mobile/blob/master/js/jquery.mobile.navigation.js#L449]]
-
-These two triggers are co-located and occur essentially **at the same juncture**.
+---
 
 ### In `function pageChangeComplete()` definition:
-
 * `from.data( "page" )._trigger( "hide", null, { nextPage: to } );` on [[L482|https://github.com/jquery/jquery-mobile/blob/master/js/jquery.mobile.navigation.js#L482]]
+* `to.data( "page" )._trigger( "show", null, { prevPage: from || $( "" ) } );` on [[L485|https://github.com/jquery/jquery-mobile/blob/master/js/jquery.mobile.navigation.js#L485]]. 
 
-* `to.data( "page" )._trigger( "show", null, { prevPage: from || $( "" ) } );` on [[L485|https://github.com/jquery/jquery-mobile/blob/master/js/jquery.mobile.navigation.js#L485]]
-
-Note: these two triggers are co-located and occur essentially **at the same juncture**.
+**Notes** 
+* These two triggers are co-located and occur essentially **at the same juncture**.
