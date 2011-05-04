@@ -18,6 +18,6 @@
 * These two triggers are co-located and occur essentially **at the same juncture**.
 
 ## List of clear junctures in jquery.mobile.navigation.js @ A4.1
-Because extensibility needs to happen an logical junctures to be effective, at predictable junctures to be developer-friendly.
+(work in progress)
 
 
