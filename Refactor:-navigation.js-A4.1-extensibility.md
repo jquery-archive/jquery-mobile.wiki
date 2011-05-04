@@ -22,5 +22,8 @@
 * At the top of `changePage()` to allow for situation specific overrides or pre-empting.  For example,
   * overriding the current constraint on navigating to the same url, or 
   * forcing a user gesture-consistent transition. 
+  * Setup and state-setting tasks we're already doing at the top of `changePage()`, like the call to `defaultTransition()`
+
+* At the bottom of `enhancePage()`, after the call to the page plugin, to allow for injection of further custom markup by plugins or by developers. 
 
 
