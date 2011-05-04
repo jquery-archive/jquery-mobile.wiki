@@ -5,7 +5,7 @@
 * `to.data( "page" )._trigger( "beforeshow", null, { prevPage: from || $( "" ) } );` on [[L449|https://github.com/jquery/jquery-mobile/blob/master/js/jquery.mobile.navigation.js#L449]].  
 **Notes** 
 * These two triggers are co-located and occur essentially **at the same juncture**.
-* It's widely agreed that this trigger, named `pageBeforeShow()` via the widget factory, **needs to be moved** until the page is, in fact, right before show.
+* It's widely agreed that the `beforeshow` trigger, implementation-named `pagebeforeshow` via the widget factory, **needs to be moved** until the page is, in fact, right before show.
 
 ---
 
@@ -14,4 +14,5 @@
 * `to.data( "page" )._trigger( "show", null, { prevPage: from || $( "" ) } );` on [[L485|https://github.com/jquery/jquery-mobile/blob/master/js/jquery.mobile.navigation.js#L485]]. 
 
 **Notes** 
+
 * These two triggers are co-located and occur essentially **at the same juncture**.
