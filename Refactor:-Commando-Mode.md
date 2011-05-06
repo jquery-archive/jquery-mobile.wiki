@@ -1,3 +1,5 @@
+_**Commando Mode**_ is a proposed mode of jQuery Mobile processing that minimizes DOM manipulation and JavaScript processing for clients that, in any event, don't support what we're adding. 
+
 **BACKGROUND**: [Issue 1276: Opera Mini Page ScrollTo issues - blank &amp; cut off pages](https://github.com/jquery/jquery-mobile/issues/1276#issuecomment-1113071 "Opera Mini Page ScrollTo issues - blank &amp; cut off pages") and, in particular, [The notes in this comment](https://github.com/jquery/jquery-mobile/issues/1276#issuecomment-1113071).
 
 **THIS IS JUST A HUNCH**: that Opera Mini servers cut-off JavaScript processing after 1 or 2 seconds _(citation needed)_ so blank pages on Opera Mini may be due to abrupt arbitrary termination of processing.
