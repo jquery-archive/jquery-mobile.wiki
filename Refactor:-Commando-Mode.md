@@ -5,7 +5,7 @@ _**Commando Mode**_ is a proposed mode of jQuery Mobile processing that minimize
 **THIS IS JUST A HUNCH**: that Opera Mini servers cut-off JavaScript processing after 1 or 2 seconds _(citation needed)_ so blank pages on Opera Mini may be due to abrupt arbitrary termination of processing.
 
 ----
-Assuming truth to this, here are areas where we could radically trim execution processing for Opera Mini by limiting what we do within the DOM in this context.
+Assuming truth to this, here are areas where we could radically trim execution processing for browsers like Opera Mini by limiting what we do within the DOM in this context.
 
 * Transitions -- not supported by Opera Mini anyway -- in `jquery.mobile.navigation.js` and `jquery.mobile.transition.js`.
 * Much list, page, and control markup -- not supported by Opera Mini anyway -- in 
