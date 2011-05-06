@@ -15,4 +15,4 @@ Assuming truth to this, here are areas where we could radically trim execution p
     * Others?
 
 
-One way to look at this is: it might be good to have access to **different markup strategies based on execution context**.  IOW, the Strategy, or a Strategy-like design; TL;DR: at runtime, pick from available interchangeable markup generating implementations.
+One way to look at this is: it might be good to have access to **different markup strategies based on execution context**.  IOW, the [http://www.vico.org/pages/PatronsDisseny/Pattern%20Strategy/index.html](Strategy), or a Strategy-like design; TL;DR: at runtime, pick from available interchangeable markup generating implementations.
