@@ -179,3 +179,7 @@ https://github.com/jquery/jquery-mobile/issues/1534
 duplicateCachedPage delete wrong page if using REST principles
 https://github.com/jquery/jquery-mobile/issues/1537
 
+Duplicate pages created in DOM
+https://github.com/jquery/jquery-mobile/issues/1024
+https://github.com/jquery/jquery-mobile/pull/1456
+
