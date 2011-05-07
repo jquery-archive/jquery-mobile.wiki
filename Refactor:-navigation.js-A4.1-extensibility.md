@@ -18,12 +18,13 @@
 * These two triggers are co-located and occur essentially **at the same juncture**.
 
 ## List of clear junctures in jquery.mobile.navigation.js @ A4.1
+These locations are good candidates for extensibility hooks because they are at **critical junctures** hence likely effective, as well as being at **predictable junctures** hence usable by developers who aren't jQuery Mobile ninjas.
 
-* At the top of `changePage()` to allow for situation specific overrides or pre-empting.  For example,
+* At the **very top of `changePage()`** to allow for situation specific overrides or pre-empting.  For example,
   * overriding the current constraint on navigating to the same url, or 
   * forcing a user gesture-consistent transition. 
   * Setup and state-setting tasks we're already doing at the top of `changePage()`, like the call to `defaultTransition()`
 
-* At the bottom of `enhancePage()`, after the call to the page plugin, to allow for injection of further custom markup by plugins or by developers. 
+* At the **very bottom of `enhancePage()`**, after the call to the page plugin, to allow for injection of further custom markup by plugins or by developers. 
 
 
