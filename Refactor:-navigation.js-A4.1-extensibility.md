@@ -31,6 +31,8 @@ See this [https://developers.jivesoftware.com/community/blogs/engineering/2011/0
 
 Read the whole thing.  **TL;DR** A URL processing hook would be nice.
 
+**Implementation**:  A pre-hook to allow the user to extract data from the url prior to jQuery Mobile's normal url processing.
+
 ## Hook to allow transitioning to the same page.  
 
 Currently this code **categorically disallows that**: https://github.com/jquery/jquery-mobile/blob/master/js/jquery.mobile.navigation.js#L358-362
