@@ -1,5 +1,7 @@
 ## List of triggers fired by jquery.mobile.navigation.js @ A4.1
 
+This document serves to list places where extensibility of jQuery Mobile could be improved.
+
 ### In `function transitionPages()` definition:
 * `from.data( "page" )._trigger( "beforehide", null, { nextPage: to } );` on [[L447|https://github.com/jquery/jquery-mobile/blob/master/js/jquery.mobile.navigation.js#L447]]
 * `to.data( "page" )._trigger( "beforeshow", null, { prevPage: from || $( "" ) } );` on [[L449|https://github.com/jquery/jquery-mobile/blob/master/js/jquery.mobile.navigation.js#L449]].  
