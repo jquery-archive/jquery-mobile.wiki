@@ -71,6 +71,7 @@ As the project moves toward a beta and the eventual 1.0 we'll be focusing on pul
 
 * [Page cache management](https://github.com/jquery/jquery-mobile/issues/1471) - metalculus84 
 
+* [Transition override by Web Server](https://github.com/jquery/jquery-mobile/issues/1590) - tenor
 
 ## select
 
