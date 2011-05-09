@@ -30,6 +30,10 @@ See this [https://developers.jivesoftware.com/community/blogs/engineering/2011/0
 >As mentioned above, the most significant challenge is passing data to each template page in order to have it load the correct content into the template.  The obvious mechanism for this level of data-passing is HTTP query string parameters, i.e., "?name=value".  However, if you naively try to add this style of parameter after a hash like "#document-template?documentId=1234", jQuery Mobile will interpret the query string as part of the page ID hash and get confused.  Placing the query string before the hash ("?documentId=1234#document-template") is handled correctly by jQuery Mobile -- i.e., "documentId" is ignored.  However, if links from one jQuery Mobile application page to another application page are constructed like this ("index.html?param=value#pageId"), the web browser will think it needs to make a new request to the page, and therefore reload all of index.html, which was not acceptable. So, we made a small change to the code in jQuery Mobile that identifies the target page, causing jQuery Mobile to ignore "?name=value"-style HTTP query string parameters when processing the hash fragment string. 
 
 Read the whole thing.  **TL;DR** A URL processing hook would be nice.
+
+## Hook to allow transitioning to the same page.  
+
+Currently this code **categorically disallows that**: https://github.com/jquery/jquery-mobile/blob/master/js/jquery.mobile.navigation.js#L358-362
  
 
 
