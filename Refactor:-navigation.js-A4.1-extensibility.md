@@ -38,6 +38,7 @@ Read the whole thing.  **TL;DR** A URL processing hook would be nice.
 A subset of what's required by [https://developers.jivesoftware.com/community/blogs/engineering/2011/04/15/jivin-with-jquery-mobile-inter-page-navigation](Jive Apps article on jQuery Mobile navigation)
 
 From IRC ... user wants to change the contents of the current page and re-display it.
+
 > I am trying to create a shopping cart, where u can swipe left or right, and u see items of different category on each page.
 
 Currently this code **categorically disallows that**: https://github.com/jquery/jquery-mobile/blob/master/js/jquery.mobile.navigation.js#L358-362
