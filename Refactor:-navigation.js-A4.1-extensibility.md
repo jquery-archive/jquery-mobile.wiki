@@ -10,8 +10,8 @@ This document serves to list places where extensibility of jQuery Mobile could b
 * It's widely agreed that the `beforeshow` trigger, implementation-named `pagebeforeshow` via the widget factory, **needs to be moved** until the page is, in fact, right before show.
 
 ### In `function pageChangeComplete()` definition:
-* `from.data( "page" )._trigger( "hide", null, { nextPage: to } );` on [[L482|https://github.com/jquery/jquery-mobile/blob/master/js/jquery.mobile.navigation.js#L482]]
-* `to.data( "page" )._trigger( "show", null, { prevPage: from || $( "" ) } );` on [[L485|https://github.com/jquery/jquery-mobile/blob/master/js/jquery.mobile.navigation.js#L485]]. 
+* `from.data( "page" )._trigger( "hide", null, { nextPage: to } );` on [[L477|https://github.com/jquery/jquery-mobile/blob/master/js/jquery.mobile.navigation.js#L77]]
+* `to.data( "page" )._trigger( "show", null, { prevPage: from || $( "" ) } );` on [[L480|https://github.com/jquery/jquery-mobile/blob/master/js/jquery.mobile.navigation.js#L480]]. 
 
 **Notes** 
 
