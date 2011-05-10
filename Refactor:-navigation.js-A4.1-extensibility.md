@@ -50,90 +50,90 @@ Currently this code **categorically disallows that**: https://github.com/jquery/
 ***
 Email with extensibility suggestions - Please read and integrate into the section above
 
-From: okoskimi <reply+m-6541631-1d395c6dee5977f05ae64ca420288b4ece502b60@reply.github.com>
-Date: May 8, 2011 10:24:39 PM GMT+02:00
-To: scott@scottjehl.com
-Subject: Re: Ajax navigation re-write and Issue 1024 / Pull req 1456
+> From: okoskimi <reply+m-6541631-1d395c6dee5977f05ae64ca420288b4ece502b60@reply.github.com>
+> Date: May 8, 2011 10:24:39 PM GMT+02:00
+> To: scott@scottjehl.com
+> Subject: Re: Ajax navigation re-write and Issue 1024 / Pull req 1456
 
-Hi Scott,
+> Hi Scott,
 
-You are welcome. By the way, since you are working on the navigation,
-here's one thing to think about:
+> You are welcome. By the way, since you are working on the navigation,
+> here's one thing to think about:
 
-In our project we are very much making use of HTML5 offline manifests.
-We also want pages to be able to send parameters to each other, that
-are interpreted by JavaScript code on the page itself, not by the
-server (since the server is not available in offline). For example, in
-a master-detail view type of situation, there would be master page
-which sends item data as a parameter to a detail page.
+> In our project we are very much making use of HTML5 offline manifests.
+> We also want pages to be able to send parameters to each other, that
+> are interpreted by JavaScript code on the page itself, not by the
+> server (since the server is not available in offline). For example, in
+> a master-detail view type of situation, there would be master page
+> which sends item data as a parameter to a detail page.
 
-Obviously, the general way to do this is to encode the parameters in
-the hash part of the URL (it also has to work between domains, so
-using JavaScript context is not an option) and have the recipient page
-decode it (e.g. in showpage event handler). The problem is that jQuery
-Mobile already uses the hash part for its own purposes. While url
-parameters are supported, those are (AFAIK) also used in the XHR
-request for the page, which breaks caching (since whole URL is used as
-cache key).
+> Obviously, the general way to do this is to encode the parameters in
+> the hash part of the URL (it also has to work between domains, so
+> using JavaScript context is not an option) and have the recipient page
+> decode it (e.g. in showpage event handler). The problem is that jQuery
+> Mobile already uses the hash part for its own purposes. While url
+> parameters are supported, those are (AFAIK) also used in the XHR
+> request for the page, which breaks caching (since whole URL is used as
+> cache key).
 
-So for example, I would like to be able to have a master page
-(http://example.com/my-app/#master.html) which loads a detail page
-like so:
+> So for example, I would like to be able to have a master page
+> (http://example.com/my-app/#master.html) which loads a detail page
+> like so:
 
-$.mobile.changePage({
-    url: "detail.html",
-    parameters: {
-       itemName: "Foo",
-       itemId: "123"
-    }
-});
+> $.mobile.changePage({
+>     url: "detail.html",
+>     parameters: {
+>        itemName: "Foo",
+>        itemId: "123"
+>     }
+> });
 
-And this would result in an XHR request for just
-http://example.com/my-app/detail.html, without any URL parameters (so
-that caching works correctly), but the resulting page would (after the
-transition) still have the parameters available in the hash part of
-the url (so that the page can retrieve the parameters from
-location.hash):
-http://example.com/my-app/#detail.html?itemName=Foo&itemId=123
+> And this would result in an XHR request for just
+> http://example.com/my-app/detail.html, without any URL parameters (so
+> that caching works correctly), but the resulting page would (after the
+> transition) still have the parameters available in the hash part of
+> the url (so that the page can retrieve the parameters from
+> location.hash):
+> http://example.com/my-app/#detail.html?itemName=Foo&itemId=123
 
-Note, this should of course also work when I switch to another site,
-so there has to be some way that the hash part of a full URL encodes
-whether the parameters should be used in the XHR or not. One
-possibility might be simply to say that a URL may carry two sets of
-parameters, one for the server and another for the result page, and
-each begins with a question mark. So:
+> Note, this should of course also work when I switch to another site,
+> so there has to be some way that the hash part of a full URL encodes
+> whether the parameters should be used in the XHR or not. One
+> possibility might be simply to say that a URL may carry two sets of
+> parameters, one for the server and another for the result page, and
+> each begins with a question mark. So:
 
-URL: http://anothersite.com/another-app/#some-page.html?user=johndoe
-XHR: http://anothersite.com/another-app/some-page.html?user=johndoe
+> URL: http://anothersite.com/another-app/#some-page.html?user=johndoe
+> XHR: http://anothersite.com/another-app/some-page.html?user=johndoe
 
-URL: http://anothersite.com/another-app/#some-page.html?user=johndoe?itemName=Foo&itemId=123
-XHR: http://anothersite.com/another-app/some-page.html?user=johndoe
+> URL: http://anothersite.com/another-app/#some-page.html?user=johndoe?itemName=Foo&itemId=123
+> XHR: http://anothersite.com/another-app/some-page.html?user=johndoe
 
-URL: http://anothersite.com/another-app/#some-page.html??itemName=Foo&itemId=123
-XHR: http://anothersite.com/another-app/some-page.html
+> URL: http://anothersite.com/another-app/#some-page.html??itemName=Foo&itemId=123
+> XHR: http://anothersite.com/another-app/some-page.html
 
-(note, I'm not saying two question marks is a good scheme, since I
-just came up with it for the sake of the example, but this illustrates
-that we have two types of parameters which may need to be supported
-simultaneously)
+> (note, I'm not saying two question marks is a good scheme, since I
+> just came up with it for the sake of the example, but this illustrates
+> that we have two types of parameters which may need to be supported
+> simultaneously)
 
-API-wise, the simplest approach would seem to be to support for this
-purpose only the variant of changePage that takes an object as first
-parameter. Then it is easy to differentiate between parameters meant
-for the next page (the case advocated here) and parameters meant for
-the server.
+> API-wise, the simplest approach would seem to be to support for this
+> purpose only the variant of changePage that takes an object as first
+> parameter. Then it is easy to differentiate between parameters meant
+> for the next page (the case advocated here) and parameters meant for
+> the server.
 
-While this is an issue specifically for our project, I don't think we
-are the only ones who would like to pass information in the URL hash
-part to the next page. I'm willing to work on this issue and submit
-patches, but it doesn't make sense to do so if you are right now
-redesigning the system. So I hope you take this issue into account
-when doing your redesign, so that even if you don't implement it right
-away, the design supports it.
+> While this is an issue specifically for our project, I don't think we
+> are the only ones who would like to pass information in the URL hash
+> part to the next page. I'm willing to work on this issue and submit
+> patches, but it doesn't make sense to do so if you are right now
+> redesigning the system. So I hope you take this issue into account
+> when doing your redesign, so that even if you don't implement it right
+> away, the design supports it.
 
-Thanks,
+> Thanks,
 
-    --Oskari
+>     --Oskari
 
 
 
