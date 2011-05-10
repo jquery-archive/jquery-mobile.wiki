@@ -3,8 +3,8 @@ This document serves to list places where extensibility of jQuery Mobile could b
 ## List of triggers fired by jquery.mobile.navigation.js @ A4.1
 
 ### In `function transitionPages()` definition:
-* `from.data( "page" )._trigger( "beforehide", null, { nextPage: to } );` on [[L447|https://github.com/jquery/jquery-mobile/blob/master/js/jquery.mobile.navigation.js#L447]]
-* `to.data( "page" )._trigger( "beforeshow", null, { prevPage: from || $( "" ) } );` on [[L449|https://github.com/jquery/jquery-mobile/blob/master/js/jquery.mobile.navigation.js#L449]].  
+* `from.data( "page" )._trigger( "beforehide", null, { nextPage: to } );` on [[L442|https://github.com/jquery/jquery-mobile/blob/master/js/jquery.mobile.navigation.js#L442]]
+* `to.data( "page" )._trigger( "beforeshow", null, { prevPage: from || $( "" ) } );` on [[L444|https://github.com/jquery/jquery-mobile/blob/master/js/jquery.mobile.navigation.js#L444]].  
 **Notes** 
 * These two triggers are co-located and occur essentially **at the same juncture**.
 * It's widely agreed that the `beforeshow` trigger, implementation-named `pagebeforeshow` via the widget factory, **needs to be moved** until the page is, in fact, right before show.
