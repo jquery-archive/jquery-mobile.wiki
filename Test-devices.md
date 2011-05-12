@@ -1,3 +1,5 @@
+Test devices for project team members
+
 # Filament Group 
 
 * **iOS** - iPhone 4 (4.2), iPhone 3GS (4.2), original iPhone (3.1), iPad (4.2 + 3.2) + emulators 
