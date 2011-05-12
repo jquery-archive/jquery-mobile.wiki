@@ -25,3 +25,5 @@ Test devices for project team members
 * **Symbian** C7 (+ emulators, probably, via QT SDK)
 * **Android** Nexus S (soon!) + emulators
 
+# Ghislain Seguin
+* **Android** Samsung Galaxy S (2.1)
