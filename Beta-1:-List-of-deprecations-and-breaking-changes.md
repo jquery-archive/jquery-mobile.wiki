@@ -1,0 +1,1 @@
+* **Still in branch**: `$.mobile.pageLoading( done )` renamed to `$.mobile.hidePageLoadingMsg()` and `$.mobile.hidePageLoadingMsg()`.  Status: **To be deprecated**.
