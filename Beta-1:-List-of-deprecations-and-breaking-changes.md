@@ -4,4 +4,4 @@
 
 * **Removed the dynamically-appended viewport Meta tag**. Thish was deprecated in Alpha 4, and scheduled for removal in beta. jQM users  must provide their own meta viewport tag in the head of jQM page markup.
 
-* **changePage has a new signature**: `$.mobile.changePage( to, [ { ... options ... } )`.  This is a breaking change.
+* **$.mobile.changePage() has a new signature**: `$.mobile.changePage( to, [ { ... options ... } )`.  This is a breaking change.
