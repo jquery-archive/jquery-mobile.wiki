@@ -1,1 +1,3 @@
 * **Still in branch**: `$.mobile.pageLoading( done )` renamed to `$.mobile.showPageLoadingMsg()` and `$.mobile.hidePageLoadingMsg()`.  Status: **Currently a breaking change, to be forwarded & deprecated over one release cycle**.  This is [[Issue #1666|https://github.com/jquery/jquery-mobile/issues/1666]].
+
+* **Auto back button additions to toolbar are now off by default**. To turn auto backbuttons on, you can set the page plugin's autoBackBtn option to true per page, or globally via its configuration prototype. You can also use the data-auto-back-btn attribute on a page div.
