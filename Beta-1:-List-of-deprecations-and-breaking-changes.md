@@ -7,7 +7,7 @@
 
 * List here.
 
-### Please Note:
+### Take Note!
 
 * **Auto back button additions to toolbar are now off by default**. To turn auto backbuttons on, you can set the page plugin's autoBackBtn option to true per page, or globally via its configuration prototype. You can also use the data-auto-back-btn attribute on a page div.
 
