@@ -11,5 +11,5 @@
 
 * **Removed the dynamically-appended viewport Meta tag**. Thish was deprecated in Alpha 4, and scheduled for removal in beta. jQM users  must provide their own meta viewport tag in the head of jQM page markup.
 
-* `$.mobile.defaultTransition` is now renamed to `$.mobile.defaultPageTransition` and `$.mobile.defaultDialogTransition`.  This is **likely not a breaking change** since this configuration property `$.mobile.defaultTransition` will just be ignored.  
+* `$.mobile.defaultTransition` is now renamed to `$.mobile.defaultPageTransition` and `$.mobile.defaultDialogTransition`.  This is **likely not a breaking change** since the old configuration property, `$.mobile.defaultTransition`, will just be ignored.  
 
