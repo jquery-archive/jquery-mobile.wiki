@@ -6,6 +6,10 @@
 * Git push to the master branch
 * This will trigger the jquerymobile.com/test and code.jquery.com/mobile/latest to update
 * Before or after this process, do a blog post detailing the changes
+* Change the version number and links on the homepage (intro link, linked devices, demo link)
+* Update Demos & Docs link in top nav
+* Update CDN links on Download page
+* Make sure you have a fresh, new badge for the demos with the release number
 
 
 
