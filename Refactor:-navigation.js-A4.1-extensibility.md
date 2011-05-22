@@ -26,7 +26,7 @@ These locations are good candidates for extensibility hooks because they are at 
   * Setup and state-setting tasks we're already doing at the top of `changePage()`, like the call to `defaultTransition()`
 * At the **very bottom of `enhancePage()`**, after the call to the page plugin, to allow for injection of further custom markup by plugins or by developers.
 * In the `error` callback of the new `$.mobile.loadPage` function (formerly part of `$.mobile.changePage`) in `jquery.mobile.navigation.js` we display a hard-coded dialog to the user.  We might like to expose that for customization and extension, for example maybe the developer wants to POST the error details to a server-side error log.
-* See Issue 1687 [[https://github.com/jquery/jquery-mobile/issues/1687]].
+* See **Issue 1687 Expose the options for widgets called in mainline code** [[https://github.com/jquery/jquery-mobile/issues/1687]].
  
 ## URL handling hook (for data passing)
 See this [https://developers.jivesoftware.com/community/blogs/engineering/2011/04/15/jivin-with-jquery-mobile-inter-page-navigation](Jive Apps article on jQuery Mobile navigation).  Here Sam Meder alludes to a small change in jQuery Mobile code to allow using url queryString sections that don't interfere with the hash, to pass data. 
