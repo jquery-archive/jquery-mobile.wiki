@@ -1,4 +1,5 @@
 These Javascript files include widgets derived from the jQuery-UI widget factory.
+
 * [[jquery.mobile.collapsible.js|https://github.com/jquery/jquery-mobile/blob/master/js/jquery.mobile.collapsible.js]]
 
 * [[jquery.mobile.dialog.js|https://github.com/jquery/jquery-mobile/blob/master/js/jquery.mobile.dialog.js]]
