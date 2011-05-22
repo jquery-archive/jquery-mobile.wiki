@@ -1,12 +1,20 @@
 These Javascript files include widgets derived from the jQuery-UI widget factory.
+* [[jquery.mobile.collapsible.js|https://github.com/jquery/jquery-mobile/blob/master/js/jquery.mobile.collapsible.js]]
 
-* $.mobile.collapsible.js
-* $.mobile.dialog.js
-* $.mobile.forms.button.js
-* $.mobile.forms.checkboxradio.js
-* $.mobile.forms.select.js
-* $.mobile.forms.slider.js
-* $.mobile.forms.textinput.js
-* $.mobile.listview.js
-* $.mobile.navbar.js
-* $.mobile.page.js
+* [[jquery.mobile.dialog.js|https://github.com/jquery/jquery-mobile/blob/master/js/jquery.mobile.dialog.js]]
+
+* [[jquery.mobile.forms.button.js|https://github.com/jquery/jquery-mobile/blob/master/js/jquery.mobile.forms.button.js]]
+
+* [[jquery.mobile.forms.checkboxradio.js|https://github.com/jquery/jquery-mobile/blob/master/js/jquery.mobile.forms.checkboxradio.js]]
+
+* [[jquery.mobile.forms.select.js|https://github.com/jquery/jquery-mobile/blob/master/js/jquery.mobile.forms.select.js]]
+
+* [[jquery.mobile.forms.slider.js|https://github.com/jquery/jquery-mobile/blob/master/js/jquery.mobile.forms.slider.js]]
+
+* [[jquery.mobile.forms.textinput.js|https://github.com/jquery/jquery-mobile/blob/master/js/jquery.mobile.forms.textinput.js]]
+
+* [[jquery.mobile.listview.js|https://github.com/jquery/jquery-mobile/blob/master/js/jquery.mobile.listview.js]]
+
+* [[jquery.mobile.navbar.js|https://github.com/jquery/jquery-mobile/blob/master/js/jquery.mobile.navbar.js]]
+
+* [[jquery.mobile.page.js|https://github.com/jquery/jquery-mobile/blob/master/js/jquery.mobile.page.js]]
