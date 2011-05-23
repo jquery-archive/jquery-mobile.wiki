@@ -183,3 +183,5 @@ Duplicate pages created in DOM
 https://github.com/jquery/jquery-mobile/issues/1024
 https://github.com/jquery/jquery-mobile/pull/1456
 
+Dialog Link inside Nested Listview causes error (a4.1)
+https://github.com/jquery/jquery-mobile/issues/1512
