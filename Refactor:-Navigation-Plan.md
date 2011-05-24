@@ -28,7 +28,7 @@ Partitioning the code in this way will make it easier for us to identify key poi
 
 #### Status
 
-DONE
+DONE (Beta 1)
 
 ## Fix Path Management
 
