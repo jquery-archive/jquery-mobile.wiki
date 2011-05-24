@@ -8,7 +8,7 @@ Over the last few alphas, we've gotten feedback from the community regarding jQu
 
 For jQuery Mobile Beta 1, we are going to take steps towards addressing some of these issues by refactoring the page loading and navigation code so that it can be extended or overridden. Below, we discuss some of the planned changes in detail. Not all of them are going to make it into the Beta 1 release, but we are interested in hearing any ideas or concerns you have around some of these plans.
 
-## Refactor Navigation Code
+## Refactor Navigation Code (Beta 1)
 
 We need to refactor the navigation code to allow for extensibility and hooks. As of version 1.0a4.1, the navigation code was largely implemented as a set of nested functions with the $.mobile.changePage() function in jquery.mobile.navigation.js. The problem with this current implementation is that these nested functions use and manipulate variables from their outer scope. This makes the code very hard to follow.
 
@@ -28,11 +28,21 @@ Partitioning the code in this way will make it easier for us to identify key poi
 
 #### Status
 
-DONE (Beta 1)
+DONE
 
 ## Fix Path Management
 
 ## Add Hooks for Page Loading
+
+Several developers have expressed the need for loading content via JSON instead of HTML. While loading content in this manner is not a primary focus of jQuery Mobile, we still want to enable developers to load content in any format they wish without having to hacking/creating their own custom version of jQuery Mobile.
+
+There are 3 possible approaches we can take to allow this:
+
+* Overriding loadPage()
+* Delegate Model
+* Content Type Model
+
+Note that this is dependent on the refactoring of the navigation code mentioned above.
 
 ### Overriding loadPage()
 
