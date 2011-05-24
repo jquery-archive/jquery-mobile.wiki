@@ -32,8 +32,23 @@ DONE (Beta 1)
 
 ## Fix Path Management
 
-### Decouple Hash Management
+## Add Hooks for Page Loading
 
-### Hooks
+### Overriding loadPage()
+
+### Delegate Model
+
+### Content Type Model
+
+## Make Hash Management Optional
+
+### Decouple Hash Management
+If hash management is optional, changePage() needs to be modified so that it can fire off the necessary notifications whenever the current page changes. The hash management code, when turned on, should listen for these notifications and update the hash accordingly.
+
+Note that this same mechanism can be used to allow 3rd party developers to hook in and manage the URLs manually.
+
+### Potential Issues
 
 ### Status
+
+Not started yet.
