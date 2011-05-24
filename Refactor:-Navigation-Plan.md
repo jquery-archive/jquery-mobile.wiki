@@ -6,7 +6,7 @@ Over the last few alphas, we've gotten feedback from the community regarding jQu
 * Allow developers to encode/decode what is stored in the hash.
 * Allow developers to turn off hash management entirely so it can be managed manually by developer code.
 
-For jQuery Mobile Beta 1, we are going to take steps towards addressing some of these issues by refactoring the page loading and navigation code so that it can be extended or overridden.
+For jQuery Mobile Beta 1, we are going to take steps towards addressing some of these issues by refactoring the page loading and navigation code so that it can be extended or overridden. Below, we discuss some of the planned changes in detail. Not all of them are going to make it into the Beta 1 release, but we are interested in hearing any ideas or concerns you have around some of these plans.
 
 ## Refactor Navigation Code
 
