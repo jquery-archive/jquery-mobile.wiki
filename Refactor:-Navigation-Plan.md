@@ -26,11 +26,23 @@ We need to refactor this code into the 3 operations that are being performed:
 
 Partitioning the code in this way will make it easier for us to identify key points for adding extensibility hooks. It will also make the code easier to follow.
 
+#### Potential Issues
+
+None
+
 #### Status
 
 DONE
 
-## Fix Path Management
+## Fix Path Management (Beta 1)
+
+#### Potential Issues
+
+* May need to update unit tests to account for changes.
+
+#### Status
+
+Not started yet.
 
 ## Add Hooks for Page Loading
 
@@ -46,9 +58,17 @@ Note that this is dependent on the refactoring of the navigation code mentioned 
 
 ### Overriding loadPage()
 
+This option requires completion of the navigation code mentioned above and requires the least amount of effort by us. With this approach,the developer would simply clone our loadPage() method and tweak it to their hearts delight. The only requirement is that they return a deferred promise object as the default implementation does, and make sure to resolve it when their are done generating and enhancing the content.
+
 ### Delegate Model
 
 ### Content Type Model
+
+#### Potential Issues
+
+#### Status
+
+Not started yet.
 
 ## Make Hash Management Optional
 
