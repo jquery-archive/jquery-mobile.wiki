@@ -54,14 +54,13 @@ There are 3 possible approaches we can take to allow this:
 * Delegate Model
 * Content Type Model
 
-Note that this is dependent on the refactoring of the navigation code mentioned above.
-
 ### Overriding loadPage()
 
 This option requires completion of the navigation code mentioned above and requires the least amount of effort by us. With this approach,the developer would simply clone our loadPage() method and tweak it to their hearts delight. The only requirement is that they return a deferred promise object as the default implementation does, and make sure to resolve it when their are done generating and enhancing the content.
 
 ### Delegate Model
 
+This option 
 ### Content Type Model
 
 #### Potential Issues
