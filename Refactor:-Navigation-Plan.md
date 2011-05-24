@@ -54,6 +54,8 @@ There are 3 possible approaches we can take to allow this:
 * Delegate Model
 * Content Type Model
 
+The approaches themselves aren't mutually exclusive either, for example, we can implement the Content Type Model approach within a loadPage() function.
+
 ### Overriding loadPage()
 
 This option requires completion of the navigation code mentioned above and requires the least amount of effort by us. With this approach,the developer would simply clone our loadPage() method and tweak it to their hearts delight. The only requirement is that they return a deferred promise object as the default implementation does, and make sure to resolve it when their are done generating and enhancing the content.
@@ -63,6 +65,18 @@ This option requires completion of the navigation code mentioned above and requi
 This option involves the loadPage() code being partitioned into "interesting" sections that are wrapped with pre and post notifications. The idea here is that developers can add listeners, for these notifications from outside jQuery Mobile to do additional processing and in the case of "pre" notifications even short-circuit the default code/behavior for that "interesting" section.
 
 ### Content Type Model
+
+This option involves providing a mechanism that allows developers to register content handlers by type. In this scenario, the current implementation that loads an external HTML document and inserts the first element with data-role="page" into the current document, would be moved into a handler function that is registered with the "html" type.
+
+We could then expose a configuration option:
+
+    $.mobile.defaultContentType = "html";
+
+that could be overridden by 3rd party developers that wish to provide their own content loaders. In addition to specifying a defaultContentType, changePage() and loadPage() would be modified so that a contentType could be passed to them as an option to specify which handler to use.
+
+The only requirement we would impose on these handlers is that they return a deferred promise so that we are able to support both synchronous and asynchronous loading handlers. The enhancement of the actual markup that was loaded and inserted into the document would be handled automatically, outside of the handler.
+
+Note that even with this approach, we may want to fire off notifications at "interesting" points within the loading flow.
 
 #### Potential Issues
 
