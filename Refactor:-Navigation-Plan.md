@@ -60,7 +60,8 @@ This option requires completion of the navigation code mentioned above and requi
 
 ### Delegate Model
 
-This option 
+This option involves the loadPage() code being partitioned into "interesting" sections that are wrapped with pre and post notifications. The idea here is that developers can add listeners, for these notifications from outside jQuery Mobile to do additional processing and in the case of "pre" notifications even short-circuit the default code/behavior for that "interesting" section.
+
 ### Content Type Model
 
 #### Potential Issues
