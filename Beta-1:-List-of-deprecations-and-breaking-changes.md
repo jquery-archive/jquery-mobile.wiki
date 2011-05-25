@@ -1,9 +1,9 @@
 ### Breaking Changes
-* **Still in branch**: `$.mobile.pageLoading( done )` renamed to `$.mobile.showPageLoadingMsg()` and `$.mobile.hidePageLoadingMsg()`.  Status: **Currently a breaking change, to be forwarded & deprecated over one release cycle**.  This is [[Issue #1666|https://github.com/jquery/jquery-mobile/issues/1666]].
+* `$.mobile.pageLoading( done )` renamed to `$.mobile.showPageLoadingMsg()` and `$.mobile.hidePageLoadingMsg()`.  Status: **Currently a breaking change, to be forwarded & deprecated over one release cycle**.  This is [[Issue #1666|https://github.com/jquery/jquery-mobile/issues/1666]].
 
 * ajaxFormsEnabled and ajaxLinksEnabled are now gone (they were deprecated for a release or two). Use ajaxEnabled to globally set auto-ajax handling.
 
-* **Still in branch**: **$.mobile.changePage() has a new signature**: `$.mobile.changePage( to, [ { ... options ... } )`.  This is currently a **breaking change**. Some options are presented in [[issue #1667|https://github.com/jquery/jquery-mobile/issues/1667]].
+* `$.mobile.changePage()` has a new signature: `$.mobile.changePage( to, [ { ... options ... } )`.  This is currently a **breaking change**. Some options are presented in [[issue #1667|https://github.com/jquery/jquery-mobile/issues/1667]].
 
 ### Deprecations
 * List here.
