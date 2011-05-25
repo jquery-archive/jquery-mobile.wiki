@@ -107,6 +107,14 @@ Note that even with this approach, we may want to fire off notifications at "int
 
 Not started yet.
 
+## Encode/Decode URL Hooks
+
+#### Potential Issues
+
+#### Status
+
+Not started yet.
+
 ## Make Hash Management Optional
 
 ### Decouple Hash Management
