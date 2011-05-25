@@ -36,6 +36,28 @@ DONE
 
 ## Fix Path Management (Beta 1)
 
+The original navigation code for jQuery Mobile used to create deep link urls that contained a relative url in the hash.
+
+    http://foo.com/jblas/#mailboxes/inbox
+
+The big problem with this was that it was very hard to tell the difference between an id and a document reference:
+
+    http://foo.com/jblas/#mailboxes
+
+when no file extension is specified. This is especially common in apps that rely on re-write rules.
+
+After 1.0a4.1 was released we attempted to switch to using site relative urls within hashes. During this process a few things broke including our base tag management, which resulted in munged image and link urls.
+
+We need to fix this issue as well as address some other issues:
+
+* Use link.href instead of link.getAttribute("href").
+    * No more guessing about how to make relative urls absolute. The href property of a link is the absolute URL as resolved by the browser.
+* Urls from the same domain as the document should be converted to site relative before writing into the hash.
+* Urls that are cross-domain (PhoneGap ONLY) should have the absolute URL written to the hash.
+* Need to store the absolute url used to load a page within data-url.
+* We should build and maintain a url to page element dictionary to avoid having to search the entire document for a given page element with a particular data-url value.
+
+
 #### Potential Issues
 
 * May need to update unit tests to account for changes.
