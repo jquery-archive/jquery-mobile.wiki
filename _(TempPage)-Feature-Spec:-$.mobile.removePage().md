@@ -1,5 +1,7 @@
-This temporary wiki page serves for scratch notes related to two issues: 
+This **temporary wiki page** serves for scratch notes related to two issues: 
+
 * **Issue 1554**: [[Implement data-cache=false attribute on pages|https://github.com/jquery/jquery-mobile/issues/1554]].
+
 * **Issue 1555**: [[Implement a global system to control DOM size|https://github.com/jquery/jquery-mobile/issues/1555]].
 
 Both of these involve **removing jQuery Mobile pages from the DOM**.  Here's the plan.
