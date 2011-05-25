@@ -56,6 +56,7 @@ We need to fix this issue as well as address some other issues:
 * Urls that are cross-domain (PhoneGap ONLY) should have the absolute URL written to the hash.
 * Need to store the absolute url used to load a page within data-url.
 * We should build and maintain a url to page element dictionary to avoid having to search the entire document for a given page element with a particular data-url value.
+* If changePage() is called with a relative URL, the data-url on the page should be used to resolve it so that it is absolute. We should never assume that it is should be resolved to the document URL. (Breaks PhoneGap)
 
 
 #### Potential Issues
