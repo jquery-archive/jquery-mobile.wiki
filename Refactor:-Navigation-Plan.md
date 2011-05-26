@@ -1,4 +1,4 @@
-# Overview
+# Refactor: Navigation Plan
 
 Over the last few alphas, we've gotten feedback from the community regarding jQuery Mobile's current navigation implementation. Most of the feedback centers around a few key things:
 
