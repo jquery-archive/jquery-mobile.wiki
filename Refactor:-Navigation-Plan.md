@@ -68,7 +68,7 @@ Partitioning the code in this way will make it easier for us to identify key poi
 
 #### Potential Issues
 
-None
+* The changePage() signature change will break apps that call changePage() manually. We've discussed providing a temporary plugin that monkey patches the new changePage() so it can translate a call with the old signatures and map them into the new one.
 
 #### Status
 
