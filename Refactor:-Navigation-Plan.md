@@ -53,6 +53,7 @@ Partitioning the code in this way will make it easier for us to identify key poi
         * String
         * Specifies the method ("get" or "post") to use when making a page request.
         * Default is "get".
+        * NOTE: This should probably be renamed to "method". The current name comes from the old signature.
     * data
         * Object or String
         * The data to send with an Ajax page request.
