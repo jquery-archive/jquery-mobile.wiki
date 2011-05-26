@@ -26,6 +26,46 @@ We need to refactor this code into the 3 operations that are being performed:
 
 Partitioning the code in this way will make it easier for us to identify key points for adding extensibility hooks. It will also make the code easier to follow.
 
+#### Notes
+
+* The signature for changePage() has been changed during this refactoring. changePage now takes 2 arguments, the first is required, but the latter argument is optional. changePage() takes a URL or a jQuery collection containing a page element as its first argument. The 2nd argument is an options object that allows the caller to modify changePage behavior. The options that can be specified are as follows:
+    * transition
+        * String
+        * The transition to use when showing the page.
+        * Defaults to transition specified by $.mobile.defaultPageTransition.
+    * reverse
+        * Boolean
+        * Decides what direction the transition will run when showing the page.
+        * Defaults to false.
+    * changeHash
+        * Boolean
+        * Decides if the hash in the location bar should be updated.
+        * Defaults to true.
+    * role
+        * String
+        * The data-role value to be used when displaying the page.
+        * Defaults to "page".
+    * pageContainer
+        * jQuery collection
+        * Specifies the element that should contain the page after it is loaded.
+        * Defaults to $.mobile.pageContainer.
+    * type
+        * String
+        * Specifies the method ("get" or "post") to use when making a page request.
+        * Default is "get".
+    * data
+        * Object or String
+        * The data to send with an Ajax page request.
+        * Default is undefined.
+    * reloadPage
+        * Boolean
+        * Forces a reload of a page, even if it is already in the DOM of the page container.
+        * Default is false.
+    * showLoadMsg
+        * Boolean
+        * Display the loading message when a page request is fired.
+        * Default is true.
+
 #### Potential Issues
 
 None
