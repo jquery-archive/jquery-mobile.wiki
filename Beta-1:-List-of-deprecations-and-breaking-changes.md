@@ -1,12 +1,12 @@
 ### Breaking Changes
-* `$.mobile.pageLoading( done )` renamed to `$.mobile.showPageLoadingMsg()` and `$.mobile.hidePageLoadingMsg()`.  Status: **Currently a breaking change, to be forwarded & deprecated over one release cycle**.  This is [[Issue #1666|https://github.com/jquery/jquery-mobile/issues/1666]].
 
 * ajaxFormsEnabled and ajaxLinksEnabled are now gone (they were deprecated for a release or two). Use ajaxEnabled to globally set auto-ajax handling.
 
 * `$.mobile.changePage()` has a new signature: `$.mobile.changePage( to, [ { ... options ... } )`.  This is currently a **breaking change**. Some options are presented in [[issue #1667|https://github.com/jquery/jquery-mobile/issues/1667]].
 
 ### Deprecations
-* List here.
+
+* `$.mobile.pageLoading( done )` renamed to `$.mobile.showPageLoadingMsg()` and `$.mobile.hidePageLoadingMsg()`.  Status: `$.mobile.pageLoading( done )` is still in the codebase but will be removed soon.  Do not use anymore.
 
 ### Take Note!
 * **Auto back button additions to toolbar are now off by default**. To turn auto backbuttons on, you can set the page plugin's autoBackBtn option to true per page, or globally via its configuration prototype. You can also use the data-auto-back-btn attribute on a page div.
