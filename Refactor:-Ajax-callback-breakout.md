@@ -8,9 +8,23 @@
 
 ### Current blockers in the `success` callback
 
-* Reference to memvar `fileUrl` which is defined in the `$.mobile.loadPage` closure.  `fileurl` is moreover dependent on memvar `absUrl` which depends on `$.mobile.loadPage` parameter `url.
+In order to split-out the `success` callback we'd need to address the following issues:
+
+* Reference to memvar `fileUrl` which is defined in the `$.mobile.loadPage` closure.  `fileurl` is moreover dependent on memvar `absUrl` which depends on `$.mobile.loadPage` parameter `url`.
 
 * Reference to memvar `base` which is defined in the `$.mobile.loadPage` closure.
 
-* more coming...
+* Reference to memvar `page` which is defined in the `$.mobile.loadPage` closure.  Memvar `page` is derived from memvar `settings` which is the result of the options passed-in to `$.mobile.loadPage` via `$.extend( {}, $.mobile.loadPage.defaults, options )`
+
+* Reference to memvar `deferred` defined in the `$.mobile.loadPage` closure.
+
+* more (?)
+
+### Current blockers in the `error` callback
+
+In order to split-out the `error` callback we'd need to address the following issues:
+
+* Reference to memvar `base` which is defined in the `$.mobile.loadPage` closure.
+
+* Reference to memvar `deferred` defined in the `$.mobile.loadPage` closure.
 
