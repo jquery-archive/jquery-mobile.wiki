@@ -12,6 +12,9 @@ As the project moves toward a beta and the eventual 1.0 we'll be focusing on pul
 
 * [telephone icon for css sprites](https://github.com/jquery/jquery-mobile/issues/1377) - phillpafford
 
+## header/footer
+
+* [Added a jQuery mobile configuration setting to allow you](https://github.com/jquery/jquery-mobile/pull/1783) - @csaunders
 
 ## buttons
 
