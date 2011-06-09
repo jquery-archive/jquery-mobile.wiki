@@ -30,6 +30,8 @@ As the project moves toward a beta and the eventual 1.0 we'll be focusing on pul
 
 * [Add version check and exception for jQuery version ](https://github.com/jquery/jquery-mobile/issues/issue/565) - umbrae 
 
+* Ability to enhance a subset of HTML automatically [sdhull](https://github.com/jquery/jquery-mobile/issues/1799) and [arsduo ](https://github.com/jquery/jquery-mobile/pull/1732)
+
 ## form elements (general)
 
 * Consider creating a more compact form style like the iOS preferences panel. Many people have tried to add form elements to listviews to accomplish this effect but that causes a lot of issue because lists are only intended for link list navigation and can really cause formatting and click/tap issues with form elements.
