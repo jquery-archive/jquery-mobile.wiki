@@ -1,7 +1,7 @@
 Initial ideas for the mobile ThemeRoller requirements. Consider making this a simple JS tool that can read and edit the theme CSS and be extensible by developers so it can slot into their tools.
 
 Simple mockup.
-
+<img src="http://jquerymobile.com/wp-content/uploads/2011/06/ThemeRoller-13june2011_tr-mobile.png"/>
 
 ## GLOBAL SETTINGS /////////////////////////
 
