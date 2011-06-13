@@ -185,3 +185,12 @@ https://github.com/jquery/jquery-mobile/pull/1456
 
 Dialog Link inside Nested Listview causes error (a4.1)
 https://github.com/jquery/jquery-mobile/issues/1512
+
+ChangePage() and Navigation paths refactor
+https://github.com/jquery/jquery-mobile/issues/1778
+
+Using latest - AJAX requests broken due to incorrect host name
+https://github.com/jquery/jquery-mobile/issues/1640
+
+Latest JQM breaks ajax requests in Chrome and android
+https://github.com/jquery/jquery-mobile/issues/1605
