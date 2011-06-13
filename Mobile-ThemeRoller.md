@@ -1,4 +1,4 @@
-Initial ideas for the mobiel ThemeRoller requirements. Consider making this a simple JS tool that can read and edit the theme CSS and be extensible by developers so it can slot into their tools.
+Initial ideas for the mobile ThemeRoller requirements. Consider making this a simple JS tool that can read and edit the theme CSS and be extensible by developers so it can slot into their tools.
 
 Simple mockup.
 
