@@ -68,7 +68,7 @@ If you need to specify a different easing or duration, simply add the appropriat
 
 ## JavaScript-Based Transitions
 
-When a user clicks on a link within a page, jQuery Mobile checks if the link specifies a `@data-transition` attribute. The value of this attribute is the name of the transition to use when displaying the page referred to by the link. If there is no `@data-transition` attribute, the transition name specified by the configuration option `$.mobile.defaultPageTransition` is used for pages, and $.mobile.defaultDialogTransition is used for dialogs.
+When a user clicks on a link within a page, jQuery Mobile checks if the link specifies a `@data-transition` attribute. The value of this attribute is the name of the transition to use when displaying the page referred to by the link. If there is no `@data-transition` attribute, the transition name specified by the configuration option `$.mobile.defaultPageTransition` is used for pages, and `$.mobile.defaultDialogTransition` is used for dialogs.
 
 After the new page is loaded, the `$.mobile.transitionHandlers` dictionary is used to see if any transition handler function is registered for the given transition name. If a handler is found, that handler is invoked to start and manage the transition. If no handler is found the handler specified by the configuration option `$.mobile.defaultTransitionHandler` is invoked.
 
