@@ -180,6 +180,9 @@ https://github.com/jquery/jquery-mobile/issues/1605
 Absolute URLs in page navigation
 https://github.com/jquery/jquery-mobile/issues/1484
 
+Firefox 3 fails to navigate to pages containing data-ajax='false' form attribute
+https://github.com/jquery/jquery-mobile/issues/1501
+
 ### Open
 
 Ampersands in URLs cause issues
@@ -188,9 +191,6 @@ https://github.com/jquery/jquery-mobile/issues/1251
 Parameter passing between pages does not work
 https://github.com/jquery/jquery-mobile/issues/450
 
-
-Firefox 3 fails to navigate to pages containing data-ajax='false' form attribute
-https://github.com/jquery/jquery-mobile/issues/1501
 
 Parenthesis in URL leads to javascript errors in Firefox
 https://github.com/jquery/jquery-mobile/issues/1408
