@@ -155,6 +155,26 @@ https://github.com/jquery/jquery-mobile/issues/1557
 
 Href handling - make sure internal vs. external is as robust as needed
 https://github.com/jquery/jquery-mobile/issues/384
+
+Absolute url cause page reload in 1.0a4.1 even when the host is the same
+https://github.com/jquery/jquery-mobile/issues/1534
+
+Duplicate pages created in DOM
+https://github.com/jquery/jquery-mobile/issues/1024
+https://github.com/jquery/jquery-mobile/pull/1456
+
+Dialog Link inside Nested Listview causes error (a4.1)
+https://github.com/jquery/jquery-mobile/issues/1512
+
+ChangePage() and Navigation paths refactor
+https://github.com/jquery/jquery-mobile/issues/1778
+
+Using latest - AJAX requests broken due to incorrect host name
+https://github.com/jquery/jquery-mobile/issues/1640
+
+Latest JQM breaks ajax requests in Chrome and android
+https://github.com/jquery/jquery-mobile/issues/1605
+
 ### Believed Fixed Need Confirmation from User
 
 Absolute URLs in page navigation
@@ -172,29 +192,9 @@ https://github.com/jquery/jquery-mobile/issues/450
 Firefox 3 fails to navigate to pages containing data-ajax='false' form attribute
 https://github.com/jquery/jquery-mobile/issues/1501
 
-
-
 Parenthesis in URL leads to javascript errors in Firefox
 https://github.com/jquery/jquery-mobile/issues/1408
-
-Absolute url cause page reload in 1.0a4.1 even when the host is the same
-https://github.com/jquery/jquery-mobile/issues/1534
 
 duplicateCachedPage delete wrong page if using REST principles
 https://github.com/jquery/jquery-mobile/issues/1537
 
-Duplicate pages created in DOM
-https://github.com/jquery/jquery-mobile/issues/1024
-https://github.com/jquery/jquery-mobile/pull/1456
-
-Dialog Link inside Nested Listview causes error (a4.1)
-https://github.com/jquery/jquery-mobile/issues/1512
-
-ChangePage() and Navigation paths refactor
-https://github.com/jquery/jquery-mobile/issues/1778
-
-Using latest - AJAX requests broken due to incorrect host name
-https://github.com/jquery/jquery-mobile/issues/1640
-
-Latest JQM breaks ajax requests in Chrome and android
-https://github.com/jquery/jquery-mobile/issues/1605
