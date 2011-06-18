@@ -146,12 +146,21 @@ After walking through each path case above, I've come to the following conclusio
 I'm not sure of the implications of some of these changes on our deep linking.
 
 ## Open Issues That May Be Related
-
+### Fixed
 Broken base tags causes images and links to die in sub-directory documents.
 https://github.com/jquery/jquery-mobile/issues/1508
 
 Image link in dialog rewritten incorrectly
 https://github.com/jquery/jquery-mobile/issues/1557
+
+Href handling - make sure internal vs. external is as robust as needed
+https://github.com/jquery/jquery-mobile/issues/384
+### Believed Fixed Need Confirmation from User
+
+Absolute URLs in page navigation
+https://github.com/jquery/jquery-mobile/issues/1484
+
+### Open
 
 Ampersands in URLs cause issues
 https://github.com/jquery/jquery-mobile/issues/1251
@@ -159,16 +168,11 @@ https://github.com/jquery/jquery-mobile/issues/1251
 Parameter passing between pages does not work
 https://github.com/jquery/jquery-mobile/issues/450
 
-Href handling - make sure internal vs. external is as robust as needed
-https://github.com/jquery/jquery-mobile/issues/384
-
 
 Firefox 3 fails to navigate to pages containing data-ajax='false' form attribute
 https://github.com/jquery/jquery-mobile/issues/1501
 
 
-Absolute URLs in page navigation
-https://github.com/jquery/jquery-mobile/issues/1484
 
 Parenthesis in URL leads to javascript errors in Firefox
 https://github.com/jquery/jquery-mobile/issues/1408
