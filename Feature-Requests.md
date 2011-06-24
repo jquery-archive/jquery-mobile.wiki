@@ -85,6 +85,7 @@ As the project moves toward a beta and the eventual 1.0 we'll be focusing on pul
 
 * [Transition override by Web Server](https://github.com/jquery/jquery-mobile/issues/1590) - tenor
 
+* [Better Redirect Support](https://github.com/jquery/jquery-mobile/issues/591) - metalculus84
 ## select
 
 * [add filter to long selects](https://github.com/jquery/jquery-mobile/issues/issue/758) - naton - This may be a performance issue, but is a good idea
