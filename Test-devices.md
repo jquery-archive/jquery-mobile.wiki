@@ -27,7 +27,5 @@ Test devices for project team members
 
 # Ghislain Seguin
 * **Android** Samsung Galaxy S (2.1)
-
-# Steven Black
-* **iOS** - iPad v.1 + emulators
-* **Palm WebOS operaMini** - emulators 
+* **iOS** - iPodTouch, iPad (4.2.1) 
+* **Palm WebOS** - Pre 2 (2.0)
