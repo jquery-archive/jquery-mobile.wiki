@@ -64,6 +64,8 @@ As the project moves toward a beta and the eventual 1.0 we'll be focusing on pul
 
 * [bubble counts and other formatting in nested lists](https://github.com/jquery/jquery-mobile/issues/938) - mymajors-com - seemed like one of the best uses for the bubble counts to show how many items would appear next in each section of a nested list.
 
+* Allow for listview filtering options like the ability to skip or group/wildcard match on special characters. Wouldn't hurt to provide programmatic ways to override the current filtering algorithm completely.
+
 ## navigation
 
 * [$.mobile.pushStateNavigate](https://github.com/jquery/jquery-mobile/pull/974) - yappo - allow the user to toggle pushstate navigation support
