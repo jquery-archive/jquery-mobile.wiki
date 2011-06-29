@@ -27,5 +27,5 @@ Test devices for project team members
 
 # Ghislain Seguin
 * **Android** Samsung Galaxy S (2.1)
-* **iOS** - iPodTouch, iPad (4.2.1) 
+* **iOS** - iPodTouch, iPad (4.3.2) 
 * **Palm WebOS** - Pre 2 (2.0)
