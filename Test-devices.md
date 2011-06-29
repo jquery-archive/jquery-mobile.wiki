@@ -27,5 +27,9 @@ Test devices for project team members
 
 # Ghislain Seguin
 * **Android** Samsung Galaxy S (2.1)
-* **iOS** - iPodTouch, iPad (4.3.2) 
+
+# Jive Software
+* **iOS** - iPodTouch (4.2.1), iPad (4.3.2) 
+* **Android** -  Motorola Droid (2.0), Motorola Blur (2.1), Motorola Droid Pro (2.2), Nexus One (2.3), Motorola Xoom (3.1)
+* **Blackberry** - BB 9550 (5), Torch (6)
 * **Palm WebOS** - Pre 2 (2.0)
