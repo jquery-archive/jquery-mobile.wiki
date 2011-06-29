@@ -33,3 +33,9 @@ Test devices for project team members
 * **Android** -  Motorola Droid (2.0), Motorola Blur (2.1), Motorola Droid Pro (2.2), Nexus One (2.3), Motorola Xoom (3.1)
 * **Blackberry** - BB 9550 (5), Torch (6)
 * **Palm WebOS** - Pre 2 (2.0)
+
+# Eddie Monge
+* **Android** HTC EVO 3D (2.3.3), HTC Hero (2.1)
+* **Palm WebOS** - Pre 2 (2.1), Pre 1 (1.45), Pixi (1.45)
+* **iOS** - iPodTouch 4G (5.0), iPodTouch 2G (4.3.2), iPad (5.0) 
+* **Blackberry** Playbook
