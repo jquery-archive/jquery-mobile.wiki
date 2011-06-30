@@ -64,6 +64,6 @@ If the time between the 2 events is less than this “show location bar” thres
 -- Causes the body and page elements to adjust their overflow.
 -- Displays the dialog and starts the CSS3 animations.
  
-                - Kick-off an ajax load.
+- Kick-off an ajax load.
  
 I think this amount of work that we are doing and generating for the browser is enough to exceed this theoretical threshold that keeps the location bar from dropping. In a nutshell, I think we’re just getting lucky.
