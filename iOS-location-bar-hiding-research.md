@@ -38,31 +38,31 @@ I spent most of today so far trying to figure out why moving click handling to v
  
 - Commenting out the $.mobile.showPageLoadingMsg() call in loadPage() is enough to make the location bar start dropping down anytime you click on a link to an external file.
  
-                                - Armed with this knowledge, I went down the path of thinking it had to do with the fact that we were using CSS3 animations for the load image. Turns out it contributes but that isn’t the whole story.
+- Armed with this knowledge, I went down the path of thinking it had to do with the fact that we were using CSS3 animations for the load image. Turns out it contributes but that isn’t the whole story.
  
 - It seems as if there are a couple of things at play here:
  
-                                - The amount of work that is done in a touchend callback.
-                                - The speed at which the user taps the link.
+-- The amount of work that is done in a touchend callback.
+-- The speed at which the user taps the link.
  
 Moving the click handling to the “vclick” event places all that page loading logic, including the display of the loading dialog, on to the touchend notification. It seems like there is logic in Safari that tracks the amount of time between the touchstart and touchend events. If the time between these 2 events exceeds some “show location bar” threshold, but is less than the threshold that shows the “Open, Open in New Page, Copy, Cancel” dialog, the location bar is guaranteed to drop down when the click event is dispatched.
  
 If the time between the 2 events is less than this “show location bar” threshold, the display of the location bar when the click event is fired seems to depend on how long, or the amount of work was generated off of the touchend event. In the case we have today where we are processing stuff on “vclick”, which is really touchend, we are doing quite a bit of work:
  
-                - Search the current page for the active button. (vclick handler)
-                - Search the entire document for an  active button. (showPageLoadingMsg())
+- Search the current page for the active button. (vclick handler)
+- Search the entire document for an  active button. (showPageLoadingMsg())
  
-                - Re-inserting the load dialog markup at the end of the DOM. (triggers a reflow request)
+- Re-inserting the load dialog markup at the end of the DOM. (triggers a reflow request)
  
-                - Retrieval of scroll position for positioning of the dialog.
-                                - This triggers a synchronous layout.
+- Retrieval of scroll position for positioning of the dialog.
+-- This triggers a synchronous layout.
  
-                - Setting of inline CSS on the loading dialog for positioning.
-                                - Triggers an async layout and paint request.
+- Setting of inline CSS on the loading dialog for positioning.
+-- Triggers an async layout and paint request.
  
-                - Setting of the ui-loading class on the HTML element.
-                                - Causes the body and page elements to adjust their overflow.
-                                - Displays the dialog and starts the CSS3 animations.
+- Setting of the ui-loading class on the HTML element.
+-- Causes the body and page elements to adjust their overflow.
+-- Displays the dialog and starts the CSS3 animations.
  
                 - Kick-off an ajax load.
  
