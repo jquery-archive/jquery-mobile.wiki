@@ -26,7 +26,7 @@ Test devices for project team members
 * **Android** Nexus S (soon!) + emulators
 
 # Ghislain Seguin
-* **Android** Samsung Galaxy S (2.3.4)
+* **Android** Samsung Galaxy S Vibrant (2.2)
 
 # Jive Software
 * **iOS** - iPodTouch (4.2.1), iPad (4.3.2) 
