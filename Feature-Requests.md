@@ -66,6 +66,8 @@ As the project moves toward a beta and the eventual 1.0 we'll be focusing on pul
 
 * [Customize the filtering algorithm](https://github.com/jquery/jquery-mobile/issues/1921) - project707 - Allow for listview filtering options like the ability to skip or group/wildcard match on special characters. Wouldn't hurt to provide programmatic ways to override the current filtering algorithm completely.
 
+* [make listview refresh method update existing LIs too](https://github.com/jquery/jquery-mobile/pull/1394) Note that this pull does not fix this issue entirely, but it introduced the request.
+
 ## navigation
 
 * [$.mobile.pushStateNavigate](https://github.com/jquery/jquery-mobile/pull/974) - yappo - allow the user to toggle pushstate navigation support
