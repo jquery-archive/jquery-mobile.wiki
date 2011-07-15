@@ -72,6 +72,8 @@ As the project moves toward a beta and the eventual 1.0 we'll be focusing on pul
 
 * [make listview refresh method update existing LIs too](https://github.com/jquery/jquery-mobile/pull/1394) Note that this pull does not fix this issue entirely, but it introduced the request.
 
+* [Filter by term] - project707 - rather than filtering once on a single string per `<li>` there should be an option to filter based on terms within the string (eliminating the need for full matches or exact order). This is easy enough to accomplish, but it might be best as an optional functionality due to increased overhead.
+
 ## navigation
 
 * [$.mobile.pushStateNavigate](https://github.com/jquery/jquery-mobile/pull/974) - yappo - allow the user to toggle pushstate navigation support
