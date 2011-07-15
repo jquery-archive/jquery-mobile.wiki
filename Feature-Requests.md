@@ -4,6 +4,10 @@ As the project moves toward a beta and the eventual 1.0 we'll be focusing on pul
 
 * Feature identification - github user handle - description
 
+## Collapsible sets
+
+* On a collapsible set with content long enough to require scrolling, when you click another collapsible header, it expands in-place, where it should scroll to the top of the new content. Example: in iOS, I have a collapsible set with several headers and each one is a little lengthy. When I scroll to the bottom of one and expand the next section, instead of the browser scrolling up to start at the beginning of the expanded content, the scroll position stays put and I see the middle of the new content. - zephster
+
 ## Swipeup and Swipedown events
 
 * [Swipeup and Swipedown](https://github.com/jquery/jquery-mobile/issues/1669) - VTWoods
@@ -141,4 +145,3 @@ As the project moves toward a beta and the eventual 1.0 we'll be focusing on pul
 * [Create a nightly JS file for easy testing](https://github.com/jquery/jquery-mobile/issues/602) - Done - kurteknikk 
 * [Add a compilation feature in Makefile to check for jQuery version](https://github.com/jquery/jquery-mobile/issues/issue/431) - bgrande 
 * [Make should build into a directory](https://github.com/jquery/jquery-mobile/issues#issue/1177) - Done - eddiemonge 
-
