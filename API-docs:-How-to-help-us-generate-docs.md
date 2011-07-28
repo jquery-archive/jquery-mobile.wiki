@@ -20,4 +20,8 @@ Double check all links work to and from this new folder, run a global search for
 
 ## Recent development
 
-The UI project is working on an XML-based docs format that can then be pulled into the site docs. Ideally, we'd use that format too, but the timing of when this will be solified is a bit unclear right now so we might need to push forward with HTML and flip this back into XML later. Sample format here for accordion docs: [[https://github.com/jquery/jquery-docs/blob/master/jquery-ui/accordion/accordion.xml]]
+The UI project is working on an XML-based docs format that can then be pulled into the site docs. Ideally, we'd use that format too, but the timing of when this will be solified is a bit unclear right now so we might need to push forward with HTML and flip this back into XML later. 
+
+Planning info here:
+[[http://wiki.jqueryui.com/w/page/40995891/Docs2xml ]]
+Sample format here for accordion docs: [[https://github.com/jquery/jquery-docs/blob/master/jquery-ui/accordion/accordion.xml]]
