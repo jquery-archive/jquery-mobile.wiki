@@ -2,6 +2,8 @@ We're in the process of adding more traditional API-style docs to enhance our ex
 
 The select menu is the first plugin to be documented this way and we're hoping it serves as a solid template for others to help contribute docs for the other plugins. Please provide feedback or edits to this template via pull requests to make this as clean and useful as possible before we go too far.
 
+[[http://jquerymobile.com/test/docs/forms/selects/index.html]]
+
 Each plugin docs page will be moved into a folder named after it for better organization. Here is a quick checklist of all the things you need to do to port an existing plugin page to the new format:
 
 1. Create a folder for the new plugin, name it logically but it doesn't need to exactly match the plugin JS name. For example, the plugin script is called jquery.mobile.select.js, but the new folder is called "selects". Use lowercase names and, only if critical, use a dash (-) delimiter
