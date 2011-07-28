@@ -10,7 +10,7 @@ Each plugin docs page will be moved into a folder named after it for better orga
 
 2. Move the current plugin docs page into this folder and re-name it "index.html"
 
-3. Update all the JS and script references in the head to hop up another level (../). Same goes for the home link in the header. Copy the tab strip markup from the select index page to link to the new API pages.
+3. Update all the JS and script references in the head to hop up another level (../). Same goes for the home link in the header. Copy the tab strip markup from the select index page to link to the new API pages. Add in a new section explaining how to call the plugin directly on this basics page.
 
 4. Copy the options.html, methods.html and events.html pages from the selects folder into your plugin page, update the page title and all content to match the plugin you're working on
 
