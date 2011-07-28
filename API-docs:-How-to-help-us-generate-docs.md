@@ -17,3 +17,7 @@ Each plugin docs page will be moved into a folder named after it for better orga
 5. Lastly, you need to open all the other pages it the /forms/ folder and edit the link list at the bottom of each to point to the new path for the plugin docs folder.
 
 Double check all links work to and from this new folder, run a global search for links elsewhere that may point to the docs page you moved. We're going to add in re-directs to point to the new path but this is just a precaution.
+
+## Recent development
+
+The UI project is working on an XML-based docs format that can then be pulled into the site docs. Ideally, we'd use that format too, but the timing of when this will be solified is a bit unclear right now so we might need to push forward with HTML and flip this back into XML later. Sample format here for accordion docs: [[https://github.com/jquery/jquery-docs/blob/master/jquery-ui/accordion/accordion.xml]]
