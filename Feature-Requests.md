@@ -104,7 +104,7 @@ As the project moves toward a beta and the eventual 1.0 we'll be focusing on pul
 * [Event before the page is loaded](https://github.com/jquery/jquery-mobile/issues/2186) - v3n3
 
 * [Event after the page is loaded](https://github.com/jquery/jquery-mobile/issues/2187) - v3n3
-
+* [Event when the page fails loading](https://github.com/jquery/jquery-mobile/issues/2189) - v3n3
 ## select
 
 * [add filter to long selects](https://github.com/jquery/jquery-mobile/issues/issue/758) - naton - This may be a performance issue, but is a good idea
