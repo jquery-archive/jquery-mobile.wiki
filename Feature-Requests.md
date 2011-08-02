@@ -98,7 +98,11 @@ As the project moves toward a beta and the eventual 1.0 we'll be focusing on pul
 * [Better Redirect Support](https://github.com/jquery/jquery-mobile/issues/591) - metalculus84
 
 * [Option to custom focus](https://github.com/jquery/jquery-mobile/issues/1909) - metalculus84
-* [event after the loading popup is visible](https://github.com/jquery/jquery-mobile/issues/2185) - v3n3
+
+* [Event after the loading popup is visible](https://github.com/jquery/jquery-mobile/issues/2185) - v3n3
+
+* [Event before the page is loaded](https://github.com/jquery/jquery-mobile/issues/2186) - v3n3
+
 ## select
 
 * [add filter to long selects](https://github.com/jquery/jquery-mobile/issues/issue/758) - naton - This may be a performance issue, but is a good idea
