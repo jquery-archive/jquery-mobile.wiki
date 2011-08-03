@@ -26,13 +26,13 @@ Test devices for project team members
 * **Android** Nexus S (soon!) + emulators
 
 # Ghislain Seguin
-* **Android** Samsung Galaxy S Vibrant (2.2)
+* **Android** Samsung Galaxy S Vibrant (2.3.5)
 
 # Jive Software
-* **iOS** - iPodTouch (4.2.1), iPad (4.3.2) 
-* **Android** -  Motorola Droid (2.0), Motorola Blur (2.1), Motorola Droid Pro (2.2), Nexus One (2.3), Motorola Xoom (3.1)
-* **Blackberry** - BB 9550 (5), Torch (6)
-* **Palm WebOS** - Pre 2 (2.0)
+* **iOS** - iPodTouch (4.2.1), iPad2 (4.3.2), iPad2 (5.0b4) 
+* **Android** -  Motorola Droid (2.0), Motorola Blur (2.1), Motorola Droid Pro (2.2), Nexus One (2.3), Motorola Xoom (3.1), Samsung Galaxy Tab 10.1 (3.1)
+* **Blackberry** - BB 9550 (5), Torch (6), Playbook
+* **Palm WebOS** - Pre 2 (2.0), TouchPad
 
 # Eddie Monge
 * **Android** HTC EVO 3D (2.3.3), HTC Hero (2.1)
