@@ -12,7 +12,7 @@ Test devices for project team members
 * **Kindle 3**
 * **Firefox Mobile (Fennic)** - Android 2.2
 * **Opera Mobile (10.1)** - Android 2.2
-* **Opera Mini (Fennic)** - Android 2.2, iOS 4.2
+* **Opera Mini (Fennec)** - Android 2.2, iOS 4.2
 
 # Kin Blas
 * **iOS** - iPodTouch (4.2.1), iPad (4.2.1) 
@@ -33,6 +33,7 @@ Test devices for project team members
 * **Android** -  Motorola Droid (2.0), Motorola Blur (2.1), Motorola Droid Pro (2.2), Nexus One (2.3), Motorola Xoom (3.1), Samsung Galaxy Tab 10.1 (3.1)
 * **Blackberry** - BB 9550 (5), Torch (6), Playbook
 * **Palm WebOS** - Pre 2 (2.0), TouchPad
+* **Win Phone 7** - HTC Surround 
 
 # Eddie Monge
 * **Android** HTC EVO 3D (2.3.3), HTC Hero (2.1)
