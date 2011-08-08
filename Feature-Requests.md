@@ -107,6 +107,7 @@ As the project moves toward a beta and the eventual 1.0 we'll be focusing on pul
 
 * [Event after the page is loaded](https://github.com/jquery/jquery-mobile/issues/2187) - v3n3
 * [Event when the page fails loading](https://github.com/jquery/jquery-mobile/issues/2189) - v3n3
+* [Provide attribute to specify no hash change for links](https://github.com/jquery/jquery-mobile/issues/1577) - begmandev
 ## select
 
 * [add filter to long selects](https://github.com/jquery/jquery-mobile/issues/issue/758) - naton - This may be a performance issue, but is a good idea
