@@ -117,6 +117,8 @@ As the project moves toward a beta and the eventual 1.0 we'll be focusing on pul
 
 * [change transition for selectmenu](https://github.com/jquery/jquery-mobile/issues/2018) - eugenb1
 
+* [SelectMenu: data-item-theme](https://github.com/jquery/jquery-mobile/pull/2321) - eugenb1
+
 ## slider
 
 * [input range step support](https://github.com/jquery/jquery-mobile/pull/620) - a2ikm - slider step-wise movement
