@@ -149,7 +149,6 @@ As the project moves toward a beta and the eventual 1.0 we'll be focusing on pul
 * [custom momentum scrolling](https://github.com/jquery/jquery-mobile/issues#issue/411) - dasch 
 * [photo viewer](https://github.com/jquery/jquery-mobile/issues/1167) - greenido
 * [scrolling segmented controls] (https://github.com/jquery/jquery-mobile/issues/1218) - phillpafford
-* [photo viewer] (https://github.com/jquery/jquery-mobile/issues/1167) - greenido
 * [themed modal overlay] (https://github.com/jquery/jquery-mobile/issues/1012) - jamesNK
 * [signature ability with touch] (https://github.com/jquery/jquery-mobile/issues/1255) - phillpafford
 * [Add to Homescreen mobile Popup/Notification/Bubble] (http://code.google.com/p/mobile-bookmark-bubble/) - phillpafford
