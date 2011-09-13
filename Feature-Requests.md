@@ -49,6 +49,11 @@ As the project moves toward a beta and the eventual 1.0 we'll be focusing on pul
 
 * [ Need for html text as value in form ](https://github.com/jquery/jquery-mobile/issues/945) - kurteknikk 
 
+## form elements (specific)
+
+* [Need to style file upload in form](https://github.com/jquery/jquery-mobile/issues/2426) - kurteknikk 
+
+
 ## navbar
 
 * [ Add submenu for data-role="navbar"] (https://github.com/jquery/jquery-mobile/issues/1582) -Sumeruter
