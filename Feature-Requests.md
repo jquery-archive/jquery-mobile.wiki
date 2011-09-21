@@ -47,6 +47,8 @@ As the project moves toward a beta and the eventual 1.0 we'll be focusing on pul
 
 * [ Added an autodivide option to Listview ](https://github.com/jquery/jquery-mobile/pull/2466)
 
+* [Added key/value pair display to listview.](https://github.com/jquery/jquery-mobile/pull/2230)
+
 * [Add a listview itemApply hook](https://github.com/jquery/jquery-mobile/pull/2442)
 
 * [Added multilevel list-dividers ](https://github.com/jquery/jquery-mobile/pull/2483)
