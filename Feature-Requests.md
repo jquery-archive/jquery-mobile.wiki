@@ -47,6 +47,8 @@ As the project moves toward a beta and the eventual 1.0 we'll be focusing on pul
 
 * [ Added an autodivide option to Listview ](https://github.com/jquery/jquery-mobile/pull/2466)
 
+* [Added multilevel list-dividers ](https://github.com/jquery/jquery-mobile/pull/2483)
+
 * [ Input onchange ajax submission ](https://github.com/jquery/jquery-mobile/issues/988) - kurteknikk 
 
 * [ Need for html text as value in form ](https://github.com/jquery/jquery-mobile/issues/945) - kurteknikk 
