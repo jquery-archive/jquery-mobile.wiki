@@ -45,6 +45,8 @@ As the project moves toward a beta and the eventual 1.0 we'll be focusing on pul
 
 * Consider creating a more compact form style like the iOS preferences panel. Many people have tried to add form elements to listviews to accomplish this effect but that causes a lot of issue because lists are only intended for link list navigation and can really cause formatting and click/tap issues with form elements.
 
+* [ Added an autodivide option to Listview ](https://github.com/jquery/jquery-mobile/pull/2466)
+
 * [ Input onchange ajax submission ](https://github.com/jquery/jquery-mobile/issues/988) - kurteknikk 
 
 * [ Need for html text as value in form ](https://github.com/jquery/jquery-mobile/issues/945) - kurteknikk 
