@@ -77,6 +77,8 @@ As the project moves toward a beta and the eventual 1.0 we'll be focusing on pul
 
 * [Customize the filtering algorithm](https://github.com/jquery/jquery-mobile/issues/1921) - project707 - Allow for listview filtering options like the ability to skip or group/wildcard match on special characters. Wouldn't hurt to provide programmatic ways to override the current filtering algorithm completely.
 
+* [Allow for updates to the list markup after filtering](https://github.com/jquery/jquery-mobile/issues/2486) - such as updating the count on a listview header.
+
 * [make listview refresh method update existing LIs too](https://github.com/jquery/jquery-mobile/pull/1394) Note that this pull does not fix this issue entirely, but it introduced the request.
 
 * [Filter by term](https://github.com/jquery/jquery-mobile/issues/2092) - project707 - rather than filtering once on a single string per `<li>` there should be an option to filter based on terms within the string (eliminating the need for full matches or exact order). This is easy enough to accomplish, but it might be best as an optional functionality due to increased overhead.
