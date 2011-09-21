@@ -49,6 +49,8 @@ As the project moves toward a beta and the eventual 1.0 we'll be focusing on pul
 
 * [Added multilevel list-dividers ](https://github.com/jquery/jquery-mobile/pull/2483)
 
+* [Feature Request: Allow radios in horizontal controlgroup to have icons.](https://github.com/jquery/jquery-mobile/pull/2434)
+
 * [ Input onchange ajax submission ](https://github.com/jquery/jquery-mobile/issues/988) - kurteknikk 
 
 * [ Need for html text as value in form ](https://github.com/jquery/jquery-mobile/issues/945) - kurteknikk 
