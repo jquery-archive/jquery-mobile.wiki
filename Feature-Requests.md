@@ -61,6 +61,9 @@ As the project moves toward a beta and the eventual 1.0 we'll be focusing on pul
 
 * [Need to style file upload in form](https://github.com/jquery/jquery-mobile/issues/2426) - kurteknikk 
 
+## dialog
+
+* [Support transparent dialog backgrounds](https://github.com/jquery/jquery-mobile/pull/2380)
 
 ## navbar
 
