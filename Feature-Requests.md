@@ -22,6 +22,8 @@ As the project moves toward a beta and the eventual 1.0 we'll be focusing on pul
 
 * [fixed toolbars inside .content-primary and .content-secondary](https://github.com/jquery/jquery-mobile/issues/2501) - @frequent
 
+* [Add option to enable/disable URL bar hiding](https://github.com/jquery/jquery-mobile/issues/1903) - @benoitletondor 
+
 ## buttons
 
 * [button-free style for toolbars](https://github.com/jquery/jquery-mobile/issues/issue/174) - toddparker 
