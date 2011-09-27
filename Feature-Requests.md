@@ -34,6 +34,7 @@ As the project moves toward a beta and the eventual 1.0 we'll be focusing on pul
 ## controlGroup
 * [refresh control groups](https://github.com/jquery/jquery-mobile/pull/1043) - stomlinson - refresh allows for alteration with js while maintaining the styling
 * [header and footer support](https://github.com/jquery/jquery-mobile/pull/762) - dcousineau - support for control groups in the headers and footers.
+* [controlgroup horizontal/vertical switcher](https://github.com/jquery/jquery-mobile/issues/1574) - frequent
 
 ## core
 
@@ -113,6 +114,8 @@ As the project moves toward a beta and the eventual 1.0 we'll be focusing on pul
 * [Suggestion #2: jquery.mobile.listview.js#L229](https://github.com/jquery/jquery-mobile/issues/1502) - stevenblack
 
 ## navigation
+
+* [Default Back button with no text](https://github.com/jquery/jquery-mobile/issues/1744) - StingerID4 
 
 * [$.mobile.changePage with safeguards](https://github.com/jquery/jquery-mobile/issues/2407) - mdhari 
 
