@@ -165,6 +165,7 @@ As the project moves toward a beta and the eventual 1.0 we'll be focusing on pul
 
 * [Consider re-naming pageLoading() parameters](https://github.com/jquery/jquery-mobile/issues/1389) - jscheel 
 
+* [Event when the page is removed from the dom](https://github.com/jquery/jquery-mobile/issues/2537#issuecomment-2204254) - kurteknikk
 
 ## select
 
