@@ -4,9 +4,12 @@ As the project moves toward a beta and the eventual 1.0 we'll be focusing on pul
 
 * Feature identification - github user handle - description
 
-## Collapsible sets
+## Collapsible
 
 * On a collapsible set with content long enough to require scrolling, when you click another collapsible header, it expands in-place, where it should scroll to the top of the new content. Example: in iOS, I have a collapsible set with several headers and each one is a little lengthy. When I scroll to the bottom of one and expand the next section, instead of the browser scrolling up to start at the beginning of the expanded content, the scroll position stays put and I see the middle of the new content. - zephster
+
+* [Collapsible with data-iconpos support](https://github.com/jquery/jquery-mobile/issues/2022) - eugenb1
+
 
 ## Swipeup and Swipedown events
 
@@ -38,6 +41,8 @@ As the project moves toward a beta and the eventual 1.0 we'll be focusing on pul
 
 ## core
 
+* [Add DNS Pre-fetch to Template](https://github.com/jquery/jquery-mobile/issues/1679) - codeviking
+* [Provide $.Deferred in $.mobile.changePage as well](https://github.com/jquery/jquery-mobile/issues/2098) - h-andreas
 * [Version constant](https://github.com/jquery/jquery-mobile/issues/1611) - ilogik 
 * [$.mobile.autoInitialize](https://github.com/jquery/jquery-mobile/pull/956) - toreym - defer page initialization until invoked
 * [$.mobile.loadingMessage](https://github.com/jquery/jquery-mobile/issues/1397#issue/1397) - phillpafford - Ability to change Loading Message programmably 
