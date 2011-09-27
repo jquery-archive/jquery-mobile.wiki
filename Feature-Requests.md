@@ -37,6 +37,7 @@ As the project moves toward a beta and the eventual 1.0 we'll be focusing on pul
 
 ## core
 
+* [Version constant](https://github.com/jquery/jquery-mobile/issues/1611) - ilogik 
 * [$.mobile.autoInitialize](https://github.com/jquery/jquery-mobile/pull/956) - toreym - defer page initialization until invoked
 * [$.mobile.loadingMessage](https://github.com/jquery/jquery-mobile/issues/1397#issue/1397) - phillpafford - Ability to change Loading Message programmably 
 
@@ -107,8 +108,9 @@ As the project moves toward a beta and the eventual 1.0 we'll be focusing on pul
 
 * [Filter by term](https://github.com/jquery/jquery-mobile/issues/2092) - project707 - rather than filtering once on a single string per `<li>` there should be an option to filter based on terms within the string (eliminating the need for full matches or exact order). This is easy enough to accomplish, but it might be best as an optional functionality due to increased overhead.
 
-* [jquery.mobile.listview.js Line 308 is an extensibility killer
-](https://github.com/jquery/jquery-mobile/issues/1143) - stevenblack
+* [jquery.mobile.listview.js Line 308 is an extensibility killer](https://github.com/jquery/jquery-mobile/issues/1143) - stevenblack
+
+* [Suggestion #2: jquery.mobile.listview.js#L229](https://github.com/jquery/jquery-mobile/issues/1502) - stevenblack
 
 ## navigation
 
