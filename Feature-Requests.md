@@ -107,6 +107,8 @@ As the project moves toward a beta and the eventual 1.0 we'll be focusing on pul
 
 * [better management of $.mobile.loadPage.defaults and how they appear on requests and subsequently in the hash display url and data-url attributes](https://github.com/jquery/jquery-mobile/issues/1918) - metalculus84
 
+* [Opera transitions](https://github.com/jquery/jquery-mobile/issues/1883) - paulirish  
+
 * [Parameters for pages](https://github.com/jquery/jquery-mobile/issues/issue/471) - tiegs 
 
 * [Add multiple pages at once](https://github.com/jquery/jquery-mobile/issues/issue/549) - morinel 
@@ -162,6 +164,7 @@ As the project moves toward a beta and the eventual 1.0 we'll be focusing on pul
 ## theme system
 
 * [Icons based on CSS](https://github.com/jquery/jquery-mobile/issues/issue/43) - toddparker 
+* [Add selected jQuery-UI layout helper-classes](https://github.com/jquery/jquery-mobile/issues/1638) - stevenblack 
 
 
 ## new widgets
