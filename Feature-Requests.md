@@ -16,9 +16,11 @@ As the project moves toward a beta and the eventual 1.0 we'll be focusing on pul
 
 * [telephone icon for css sprites](https://github.com/jquery/jquery-mobile/issues/1377) - phillpafford
 
-## header/footer
+## header/footer toolbars
 
 * [setting to allow you to specify that you always want the header and footer](https://github.com/jquery/jquery-mobile/pull/1783) - @csaunders
+
+* [fixed toolbars inside .content-primary and .content-secondary](https://github.com/jquery/jquery-mobile/issues/2501) - @frequent
 
 ## buttons
 
