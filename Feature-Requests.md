@@ -64,6 +64,9 @@ As the project moves toward a beta and the eventual 1.0 we'll be focusing on pul
 
 * [ Need for html text as value in form ](https://github.com/jquery/jquery-mobile/issues/945) - kurteknikk 
 
+* [Clear button option for text inputs](https://github.com/jquery/jquery-mobile/issues/1834) - adickson
+
+
 ## form elements (specific)
 
 * [Need to style file upload in form](https://github.com/jquery/jquery-mobile/issues/2426) - kurteknikk 
