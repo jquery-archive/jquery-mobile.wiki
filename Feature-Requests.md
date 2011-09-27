@@ -46,6 +46,9 @@ As the project moves toward a beta and the eventual 1.0 we'll be focusing on pul
 
 * [Modal loading message, prevent interaction with page](https://github.com/jquery/jquery-mobile/issues/2036) - SamuelKC 
 
+* [Provide a user friendly method to set global options
+](https://github.com/jquery/jquery-mobile/issues/1880) - gseguin 
+
 ## form elements (general)
 
 * Consider creating a more compact form style like the iOS preferences panel. Many people have tried to add form elements to listviews to accomplish this effect but that causes a lot of issue because lists are only intended for link list navigation and can really cause formatting and click/tap issues with form elements.
