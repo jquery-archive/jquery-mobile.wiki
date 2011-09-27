@@ -107,7 +107,12 @@ As the project moves toward a beta and the eventual 1.0 we'll be focusing on pul
 
 * [Filter by term](https://github.com/jquery/jquery-mobile/issues/2092) - project707 - rather than filtering once on a single string per `<li>` there should be an option to filter based on terms within the string (eliminating the need for full matches or exact order). This is easy enough to accomplish, but it might be best as an optional functionality due to increased overhead.
 
+* [jquery.mobile.listview.js Line 308 is an extensibility killer
+](https://github.com/jquery/jquery-mobile/issues/1143) - stevenblack
+
 ## navigation
+
+* [$.mobile.changePage with safeguards](https://github.com/jquery/jquery-mobile/issues/2407) - mdhari 
 
 * [$.mobile.pushStateNavigate](https://github.com/jquery/jquery-mobile/pull/974) - yappo - allow the user to toggle pushstate navigation support
 
@@ -139,8 +144,15 @@ As the project moves toward a beta and the eventual 1.0 we'll be focusing on pul
 * [Event before the page is loaded](https://github.com/jquery/jquery-mobile/issues/2186) - v3n3
 
 * [Event after the page is loaded](https://github.com/jquery/jquery-mobile/issues/2187) - v3n3
+
 * [Event when the page fails loading](https://github.com/jquery/jquery-mobile/issues/2189) - v3n3
+
 * [Provide attribute to specify no hash change for links](https://github.com/jquery/jquery-mobile/issues/1577) - begmandev
+
+* [Event when the page fails loading](https://github.com/jquery/jquery-mobile/issues/2189) - v3n3
+
+* [Consider re-naming pageLoading() parameters](https://github.com/jquery/jquery-mobile/issues/1389) - jscheel 
+
 
 ## select
 
@@ -151,6 +163,9 @@ As the project moves toward a beta and the eventual 1.0 we'll be focusing on pul
 * [change transition for selectmenu](https://github.com/jquery/jquery-mobile/issues/2018) - eugenb1
 
 * [SelectMenu: data-item-theme](https://github.com/jquery/jquery-mobile/pull/2321) - eugenb1
+
+* [suggestion: standard width for <select> field](https://github.com/jquery/jquery-mobile/issues/1518) - frequent
+
 
 ## slider
 
@@ -166,6 +181,11 @@ As the project moves toward a beta and the eventual 1.0 we'll be focusing on pul
 ## labels
 
 * data-label="label for element" (the ability to generate labels on the fly instead of hard coding them) Use case: I use placeholders instead of labels on smaller devices and labels on larger devices
+
+## scrollview
+
+* [scrollview - new option - innerHeight](https://github.com/jquery/jquery-mobile/issues/1345) - mattsahr 
+
 
 ## theme system
 
