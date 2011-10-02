@@ -32,7 +32,12 @@ I'm looking for some feedback, which way you think is better to continue. What's
 
 Please send feedback to my Github account: <a href="https://github.com/frequent">frequent</a>
 
-Thanks!
+Thanks! 
+
+2011-10-02: updated Detail2 example to JQM RC1  
+- further edited fixedtoolbar function inside JQM to add fixed behavior to menu and popover panels  
+- now looking for a way to stop resize event from firing continuously inside fixedToolbars  
+- (current) worked out scrolling when popover panel (menu/popover) is open in fullscreen mode above actual page = set page height to panel height, disable scrollview?, remove ui-fixed-header/footer on main-page to keep toolbars hidden  
 
 
 
