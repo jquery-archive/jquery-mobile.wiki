@@ -9,7 +9,7 @@ As the project moves toward a beta and the eventual 1.0 we'll be focusing on pul
 * On a collapsible set with content long enough to require scrolling, when you click another collapsible header, it expands in-place, where it should scroll to the top of the new content. Example: in iOS, I have a collapsible set with several headers and each one is a little lengthy. When I scroll to the bottom of one and expand the next section, instead of the browser scrolling up to start at the beginning of the expanded content, the scroll position stays put and I see the middle of the new content. - zephster
 
 * [Collapsible with data-iconpos support](https://github.com/jquery/jquery-mobile/issues/2022) - eugenb1
-
+* [Animation and data-iconpos](https://github.com/jquery/jquery-mobile/pull/2611) - ducas
 
 ## Swipeup and Swipedown events
 
