@@ -125,6 +125,8 @@ As the project moves toward a beta and the eventual 1.0 we'll be focusing on pul
 
 ## navigation
 
+* [Load root page as dialog](jhttps://github.com/jquery/jquery-mobile/issues/2648)
+
 * [Default Back button with no text](https://github.com/jquery/jquery-mobile/issues/1744) - StingerID4 
 
 * [$.mobile.changePage with safeguards](https://github.com/jquery/jquery-mobile/issues/2407) - mdhari 
