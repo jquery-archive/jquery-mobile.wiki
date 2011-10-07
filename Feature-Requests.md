@@ -137,7 +137,7 @@ As the project moves toward a beta and the eventual 1.0 we'll be focusing on pul
 
 * [Parameters for pages](https://github.com/jquery/jquery-mobile/issues/issue/471) - tiegs 
 
-* [Add multiple pages at once](https://github.com/jquery/jquery-mobile/issues/issue/549) - morinel 
+* [Add multiple pages at once](https://github.com/jquery/jquery-mobile/issues/issue/549) - [+1](https://github.com/jquery/jquery-mobile/issues/1995) - morinel 
 
 * [Customized ajax calls](https://github.com/jquery/jquery-mobile/issues/1183) - filip26 
 
