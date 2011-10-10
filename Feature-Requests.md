@@ -92,6 +92,7 @@ As the project moves toward a beta and the eventual 1.0 we'll be focusing on pul
 
 * [ Add submenu for data-role="navbar"] (https://github.com/jquery/jquery-mobile/issues/1582) -Sumeruter
 * [ Add support for "pageable" navbar buttons/links ] (https://github.com/jquery/jquery-mobile/issues/1677) - begmandev
+* [Add support for native select menus in navbars] (https://github.com/jquery/jquery-mobile/issues/2657#issuecomment-2348573) - topa
 
 ## listview
 
