@@ -34,11 +34,14 @@ Please send feedback to my Github account: <a href="https://github.com/frequent"
 
 Thanks! 
 
-2011-10-02: updated Detail2 example to JQM RC1  
+**Update 2011-10-02**: updated Detail2 example to JQM RC1  
 - further edited fixedtoolbar function inside JQM to add fixed behavior to menu and popover panels  
 - now looking for a way to stop resize event from firing continuously inside fixedToolbars  
-- (current) worked out scrolling when popover panel (menu/popover) is open in fullscreen mode above actual page = set page height to panel height, disable scrollview?, remove ui-fixed-header/footer on main-page to keep toolbars hidden  
+- (current) worked out scrolling when popover panel (menu/popover) is open in fullscreen mode above actual page = set page height to panel height, remove ui-fixed-header/footer on main-page to keep toolbars hidden  
 
-
-
-
+**Update 2011-10-10**: updated Detail2 version  
+- rewrote plugin - now based on widget-factory-syntax recommended by JQM  
+- moved overwriting of JQM internalEvents from plugin into JQM-core, cause it's not possible to put a widget-plugin behind JQM.js and overwrite JQM internalEvents on mobileinit. Overwriting needs to be done by separate.js file sitting before JQM or (as is the case now) by overwriting inside JQM.js. Sections marked with "xxx fre"  
+- rewrote hiding/showing of popover/menu based on attribute status=hidden/visible: now independent of active-button class, which did not always work as it should  
+- modified page-height in fullscreen mode (smartphone). Popovers are opened in fullscreen mode (sitting as a layer on top of the actual page). In order to avoid needing scrollview, I take POPOVER active-page ui-content.height and set ui-content.height of MAIN active page to be the same until the popover is closed again. This way it looks as if you are scrolling the POPOVER, when in fact you are scrolling the MAIN page behind :-)  
+- Fixed footer is already behaving correct. Next up is adjusting the fixed header in fullscreen mode = remove fixed-elements from MAIN-page header when POPOVERS are running.  
