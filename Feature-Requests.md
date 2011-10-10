@@ -172,6 +172,8 @@ As the project moves toward a beta and the eventual 1.0 we'll be focusing on pul
 
 * [Event when the page is removed from the dom](https://github.com/jquery/jquery-mobile/issues/2537#issuecomment-2204254) - kurteknikk
 
+* [Vertical and horizontal slide transitions are too different to have the same name](https://github.com/jquery/jquery-mobile/issues/2497)
+
 ## select
 
 * [add filter to long selects](https://github.com/jquery/jquery-mobile/issues/issue/758) - naton - This may be a performance issue, but is a good idea.  [An implementation trial for same feature request](https://github.com/jquery/jquery-mobile/issues/2304) - aliok
