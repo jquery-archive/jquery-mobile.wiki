@@ -34,7 +34,7 @@ Please send feedback to my Github account: <a href="https://github.com/frequent"
 
 Thanks! 
 
-**Update 2011-10-02**: updated Detail2 version
+**Update 2011-10-02**: updated Detail2 version  
 - upgraded to JQM RC1  
 - further edited fixedtoolbar function inside JQM to add fixed behavior to menu and popover panels  
 - now looking for a way to stop resize event from firing continuously inside fixedToolbars  
