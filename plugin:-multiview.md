@@ -46,3 +46,7 @@ Thanks!
 - rewrote hiding/showing of popover/menu based on attribute status=hidden/visible: now independent of active-button class, which did not always work as it should  
 - modified page-height in fullscreen mode (smartphone). Popovers are opened in fullscreen mode (sitting as a layer on top of the actual page). In order to avoid needing scrollview, I take POPOVER active-page ui-content.height and set ui-content.height of MAIN active page to be the same until the popover is closed again. This way it looks as if you are scrolling the POPOVER, when in fact you are scrolling the MAIN page behind :-)  
 - Fixed footer is already behaving correct. Next up is adjusting the fixed header in fullscreen mode = remove fixed-elements from MAIN-page header when POPOVERS are running.  
+
+**Update 2011-10-11**: update Detail2 version   
+- fullscreen mode: removed all fix elements on main-header and set css:invisible until menu/popover closes
+- scrollview now working on non-fullscreen touch-enabled devices = menu&popovers scrollview, main=device-scrolling
