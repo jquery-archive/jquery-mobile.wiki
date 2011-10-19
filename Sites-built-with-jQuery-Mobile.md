@@ -1,4 +1,5 @@
 ## Higher Ed
+Thanks [dmoulsen](https://twitter.com/dmolsen)!
 
 * Amherst College - https://www.amherst.edu/mobile/
 * Austin Peay State University - http://m.apsu.edu/
