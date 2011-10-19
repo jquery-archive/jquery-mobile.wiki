@@ -6,6 +6,7 @@ Thanks [dmoulsen](https://twitter.com/dmolsen)!
 * Baylor University - http://m.baylor.edu/
 * Bellarmine University - http://m.bellarmine.edu/
 * Butler University - http://www.butler.edu/mobile/
+* Cal State Monterey Bay - http://m.csumb.edu/
 * Columbia University - http://m.columbia.edu/
 * Dallas Theological Seminary - http://mobile.dts.edu/
 * Delaware Valley College - http://www.delval.edu/mobile
