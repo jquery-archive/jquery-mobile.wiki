@@ -9,7 +9,7 @@ Thanks [dmoulsen](https://twitter.com/dmolsen)!
 * Columbia University - http://m.columbia.edu/
 * Dallas Theological Seminary - http://mobile.dts.edu/
 * Delaware Valley College - http://www.delval.edu/mobile
-* Eastern Washington University - http://m.ewu.edu/ (HORRIBLE EXAMPLE)
+* Eastern Washington University - http://m.ewu.edu/ 
 * EckerdCollege - http://m.eckerd.edu/
 * Edison State College - https://www.edison.edu/m/
 * Fort Lewis College - http://explore.fortlewis.edu/mobile/
