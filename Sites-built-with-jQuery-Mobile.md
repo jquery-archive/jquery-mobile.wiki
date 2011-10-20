@@ -20,6 +20,8 @@ Thanks [dmoulsen](https://twitter.com/dmolsen)!
 * Harding University - http://mobile.harding.edu/
 * Houghton College - http://m.houghton.edu/
 * Indiana University - https://m.iu.edu/kme-prd/home
+* Istanbul Bilgi University SIS / Turkey - https://register.bilgi.edu.tr/m ( Student Information System) 
+* Istanbul Bilgi University BilgiOnline / Turkey - https://register.bilgi.edu.tr/mdl ( Mobile Moodle Site )
 * Kankakee Community College - http://m.kcc.edu/
 * Kennesaw State University - http://m.kcc.edu/
 * Keuka College - http://m.keuka.edu/
@@ -45,7 +47,7 @@ Thanks [dmoulsen](https://twitter.com/dmolsen)!
 * Wayne State University - http://mobile.wayne.edu/
 * Weber State University - http://m.weber.edu/
 * West Chester University - http://m.wcupa.edu/
-* Istanbul Bilgi University / Turkey - https://register.bilgi.edu.tr/m ( Student Information System) and https://register.bilgi.edu.tr/mdl ( moodle site )
+
 
 
 ## Healthcare
