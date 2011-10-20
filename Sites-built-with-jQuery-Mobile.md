@@ -45,6 +45,7 @@ Thanks [dmoulsen](https://twitter.com/dmolsen)!
 * Wayne State University - http://mobile.wayne.edu/
 * Weber State University - http://m.weber.edu/
 * West Chester University - http://m.wcupa.edu/
+* Istanbul Bilgi University / Turkey - https://register.bilgi.edu.tr/m ( Student Information System)
 
 ## Healthcare
 * D Sharp Diabetes - http://dsharpdiabetes.com / http://app.dsharpdiabetes.com
