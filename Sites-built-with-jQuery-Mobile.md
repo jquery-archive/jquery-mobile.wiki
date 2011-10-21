@@ -48,7 +48,9 @@ Thanks [dmoulsen](https://twitter.com/dmolsen)!
 * Weber State University - http://m.weber.edu/
 * West Chester University - http://m.wcupa.edu/
 
-
-
 ## Healthcare
 * D Sharp Diabetes - http://dsharpdiabetes.com / http://app.dsharpdiabetes.com
+
+## Open Source Projects
+
+* Verese - "micropayments made easy" - http://dev.verese.net
