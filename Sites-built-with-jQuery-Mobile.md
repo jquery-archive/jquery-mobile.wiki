@@ -1,3 +1,4 @@
+
 ## Higher Ed
 Thanks [dmoulsen](https://twitter.com/dmolsen)!
 
@@ -51,6 +52,6 @@ Thanks [dmoulsen](https://twitter.com/dmolsen)!
 ## Healthcare
 * D Sharp Diabetes - http://dsharpdiabetes.com / http://app.dsharpdiabetes.com
 
-## Open Source Projects
 
-* Verese - "micropayments made easy" - http://dev.verese.net
+## Open Source Projects
+* Verese - "micropayments made easy" - http://www.veres.net / http://beta.verese.net
