@@ -100,6 +100,8 @@ As the project moves toward a beta and the eventual 1.0 we'll be focusing on pul
 
 ## listview
 
+* [Allow filtering based on headings](https://github.com/jquery/jquery-mobile/pull/1139#issuecomment-2526150) - mahesh2000
+
 * [Unstyled lists in existing listview](https://github.com/jquery/jquery-mobile/issues/2608) - dcherman - Allow native list html within existing listviews
 
 * [data-role=subpage](https://github.com/jquery/jquery-mobile/pull/512) - medovob - allow arbitrary nested content in list views
