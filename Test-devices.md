@@ -37,6 +37,7 @@ Test devices for project team members
 
 # Eddie Monge
 * **Android** HTC EVO 3D (2.3.3), HTC Hero (2.1)
+* **Android Tablet** Asus Transformer
 * **Palm WebOS** - Pre 2 (2.1), Pre 1 (1.45), Pixi (1.45)
 * **iOS** - iPodTouch 4G (5.0), iPodTouch 2G (4.3.2), iPad (5.0) 
 * **Blackberry** Playbook
