@@ -183,6 +183,8 @@ As the project moves toward a beta and the eventual 1.0 we'll be focusing on pul
 
 * [Vertical and horizontal slide transitions are too different to have the same name](https://github.com/jquery/jquery-mobile/issues/2497)
 
+* add a global option to either label JQM-links with _data-rel="internal"_ or non-JQM links with _data-rel="external"_ so reworking a site with 100.000 external links and 5 JQM links is easier - frequent
+
 ## select
 
 * [add filter to long selects](https://github.com/jquery/jquery-mobile/issues/issue/758) - naton - This may be a performance issue, but is a good idea.  [An implementation trial for same feature request](https://github.com/jquery/jquery-mobile/issues/2304) - aliok
