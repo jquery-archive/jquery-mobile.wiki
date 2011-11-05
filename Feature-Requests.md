@@ -238,6 +238,7 @@ As the project moves toward a beta and the eventual 1.0 we'll be focusing on pul
 * [themed modal overlay] (https://github.com/jquery/jquery-mobile/issues/1012) - jamesNK
 * [signature ability with touch] (https://github.com/jquery/jquery-mobile/issues/1255) - phillpafford
 * [Add to Homescreen mobile Popup/Notification/Bubble] (http://code.google.com/p/mobile-bookmark-bubble/) - phillpafford
+* [Table / grid, basic jqm look & feel, or possibly with sorting/paging] (http://jsfiddle.net/Be6UM/) - digbyk
 
 ## build scripts
 
