@@ -44,6 +44,9 @@ http://shop.oreilly.com/product/0636920020585.do
 "jQuery Mobile First Look" by Giulio Bai - Packt Publishing
 http://www.packtpub.com/jquery-mobile-first-look/book
 
+"Adobe Dreamweaver CS5.5: Designing and Developing for Mobile with jQuery, HTML5, and CSS3" by David Powers - Adobe Press
+http://www.peachpit.com/store/product.aspx?isbn=032177325X
+
 http://blogs.adobe.com/edtechatadobe/2011/11/coming-soon-new-ebook-on-fireworks-css-and-jquery-mobile-features.html
 
 ## Resources
