@@ -32,11 +32,17 @@ https://github.com/dgeb/jquery-mobile-test/tree/jqm1.0_latest_with_selective_cac
 
 ## Books
 
-"Master Mobile Web Apps with jQuery Mobile", Matt Doyle
+"Master Mobile Web Apps with jQuery Mobile" by Matt Doyle
 http://store.elated.com/
 
-"jQuery Mobile: Up and Running", Maximiliano Firtman - O'Reilly Media
+"jQuery Mobile: Up and Running" by Maximiliano Firtman - O'Reilly Media
 http://shop.oreilly.com/product/0636920014607.do
+
+"jQuery Mobile" By Jon Reid - O'Reilly Media
+http://shop.oreilly.com/product/0636920020585.do
+
+"jQuery Mobile First Look" by Giulio Bai - Packt Publishing
+http://www.packtpub.com/jquery-mobile-first-look/book
 
 http://blogs.adobe.com/edtechatadobe/2011/11/coming-soon-new-ebook-on-fireworks-css-and-jquery-mobile-features.html
 
@@ -117,3 +123,28 @@ http://tv.adobe.com/watch/cs-55-web-premium-feature-tour-/dreamweaver-cs-55-feat
 
 How to add admob to your jQueryMobile app, the right way
 http://tuts.pinehead.tv/2011/07/26/ad-admob-to-your-jquery-mobile-app-the-right-way/
+
+jQuery Mobile in Visualforce pages
+http://blogs.developerforce.com/developer-relations/2011/07/jquery-mobile-in-visualforce-pages.html?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+SforceBlog+%28Force.com+Blog%29
+
+How to style buttons with jQuery Mobile
+http://answers.oreilly.com/topic/2770-how-to-style-buttons-with-jquery-mobile/
+
+jQuery Mobile - adding Local Storage
+http://www.coldfusionjedi.com/index.cfm/2011/7/13/jQuery-Mobile--adding-Local-Storage
+
+Using and customizing jQuery Mobile themes
+http://www.adobe.com/devnet/dreamweaver/articles/theme-control-jquery-mobile.html
+
+Using Linked Data and jQuery Mobile to produce a podcast explorer web app
+http://links.eqentia.com/520b2ad1536d771f/?dst=http://www.downes.ca/post/55841/rd&utm_campaign=visibli&utm_source=semanticweb&utm_medium=twitter
+
+Building a jQuery Mobile HTML5 App with PhoneGap for Drupal 7, Part 2 - Camera
+http://www.jefflinwood.com/2011/07/building-a-jquery-mobile-html5-app-with-phonegap-for-drupal-7-part-2/
+
+http://www.jefflinwood.com/2011/07/building-a-jquery-mobile-html5-app-with-phonegap-for-drupal-7/
+Building a jQuery Mobile HTML5 App with PhoneGap for Drupal 7, Part 1
+
+jQuery Mobile Quick Start Guide
+http://www.coldfusionjedi.com/downloads/qs/qs.htm
+
