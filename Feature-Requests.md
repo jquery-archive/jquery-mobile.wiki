@@ -11,6 +11,7 @@ As the project moves toward a beta and the eventual 1.0 we'll be focusing on pul
 * [Collapsible with data-iconpos support](https://github.com/jquery/jquery-mobile/issues/2022) - eugenb1
 * [Animation and data-iconpos](https://github.com/jquery/jquery-mobile/pull/2611) - ducas
 * [Collapsible transitions](https://github.com/jquery/jquery-mobile/issues/2753) - jimdoescode
+* [Options to change the collapsible-icons](https://github.com/jquery/jquery-mobile/pull/2267) - eugenb1
 
 ## Swipeup and Swipedown events
 
