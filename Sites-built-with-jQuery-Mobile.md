@@ -1,4 +1,3 @@
-
 ## Higher Ed
 Thanks [dmoulsen](https://twitter.com/dmolsen)!
 
@@ -55,3 +54,7 @@ Thanks [dmoulsen](https://twitter.com/dmolsen)!
 
 ## Open Source Projects
 * Verese - "micropayments made easy" - http://www.veres.net / http://beta.verese.net
+
+## News Aggregators
+
+* StoryFindr - http://storyfindr.com
