@@ -56,6 +56,7 @@ As the project moves toward a beta and the eventual 1.0 we'll be focusing on pul
 ](https://github.com/jquery/jquery-mobile/issues/1880) - gseguin 
 * [Allow execution of script in header on pageLoad](https://github.com/jquery/jquery-mobile/issues/2693)
 * [Refresh an arbitrary collection of existing nodes that need updating](https://github.com/jquery/jquery-mobile/issues/3035)
+* [Custom element-structure/styled loader](https://github.com/jquery/jquery-mobile/issues/3103)
 
 ## form elements (general)
 
