@@ -12,8 +12,11 @@ Overflow is not ready for primetime but does work well on iOS5, Honeycomb and Pl
 
 ### Kindle Fire
 Fixed, Zoom - Falls back to inline headers
+
 Fixed, no zoon - Works well
+
 Overflow, Zoom - Content clipped
+
 Overflow, no zoon - Content clipped
 
 ### Blackberry 5
