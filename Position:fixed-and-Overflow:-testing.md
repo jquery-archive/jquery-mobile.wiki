@@ -1,4 +1,5 @@
 Details: http://bradfrostweb.com/blog/mobile/fixed-position/
+
 Test page: http://bradfrostweb.com/demo/fixed/index.html
 
 Short answer: position:fixed is pretty well supported, falls back to inline and is only a tad buggy on some browsers. Even the buggy platforms are roughly equivalent to our dynamically positioned script.
