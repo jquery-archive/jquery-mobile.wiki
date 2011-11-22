@@ -21,22 +21,22 @@ Overflow, Zoom - Content clipped
 Overflow, no Zoom - Content clipped
 
 ### Blackberry 5
-Fixed, Zoom - Falls back to inline headers
+Fixed, Zoom - Not truly fixed. Re-positions itself frequently, leading to a jitter as you scroll. Not broken, but sort of ugly.
 
-Fixed, no Zoom - Falls back to inline headers
+Fixed, no Zoom - Not truly fixed. Re-positions itself frequently, leading to a jitter as you scroll. Not broken, but sort of ugly.
 
-Overflow, Zoom - Scrolls w/o momentum
+Overflow, Zoom - Scrollbars appear around region that doen't appear operable with touch. Broken.
 
-Overflow, no Zoom - Scrolls w/o momentum
+Overflow, no Zoom - Scrollbars appear around region that doen't appear operable with touch. Broken.
 
 ### Blackberry 6
 Fixed, Zoom - Fixed headers sort of work. They scroll out of view, then re-appear when scrolling stops. When scrolling up, they look like they get stuck in the middle of the page during scroll, then re-position. This is probably the worst case scenario.
 
 Fixed, no Zoom - Fixed headers sort of work. They scroll out of view, then re-appear when scrolling stops. When scrolling up, they look like they get stuck in the middle of the page during scroll, then re-position. This is probably the worst case scenario.
 
-Overflow, Zoom - Scrolls w/o momentum
+Overflow, Zoom - Scrolls w/o momentum so feels odd
 
-Overflow, no Zoom - Scrolls w/o momentum
+Overflow, no Zoom - Scrolls w/o momentum so feels odd
 
 ### Blackberry 7
 Fixed, Zoom - Fixed headers work well, header shifts by ~5px at bottom of page
