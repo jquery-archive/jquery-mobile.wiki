@@ -94,8 +94,11 @@ Overflow, no zoon - Content clipped, can't scroll
 
 ### Android 2.2
 Fixed, Zoom - Falls back to inline headers
+
 Fixed, no zoon - Fixed headers work well
+
 Overflow, Zoom - Content clipped, can't scroll
+
 Overflow, no zoon - Content clipped, can't scroll
 
 ### Android 2.3
