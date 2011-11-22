@@ -30,9 +30,9 @@ Overflow, Zoom - Scrolls w/o momentum
 Overflow, no Zoom - Scrolls w/o momentum
 
 ### Blackberry 6
-Fixed, Zoom - Falls back to inline headers
+Fixed, Zoom - Fixed headers sort of work. They scroll out of view, then re-appear when scrolling stops. When scrolling up, they look like they get stuck in the middle of the page during scroll, then re-position. This is probably the worst case scenario.
 
-Fixed, no Zoom - Falls back to inline headers
+Fixed, no Zoom - Fixed headers sort of work. They scroll out of view, then re-appear when scrolling stops. When scrolling up, they look like they get stuck in the middle of the page during scroll, then re-position. This is probably the worst case scenario.
 
 Overflow, Zoom - Scrolls w/o momentum
 
