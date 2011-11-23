@@ -30,7 +30,7 @@ As the project moves toward a beta and the eventual 1.0 we'll be focusing on pul
 
 * [Add option to enable/disable URL bar hiding](https://github.com/jquery/jquery-mobile/issues/1903) - @benoitletondor 
 
-* [Static Navigation while page content changes] - Example: http://jsfiddle.net/UPZrs/6/ @phillpafford
+* [Static Navigation while page content changes](http://jsfiddle.net/UPZrs/6/) - @phillpafford
 
 ## buttons
 
