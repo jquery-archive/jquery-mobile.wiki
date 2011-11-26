@@ -207,6 +207,7 @@ As the project moves toward a beta and the eventual 1.0 we'll be focusing on pul
 * [step values < 1](https://github.com/jquery/jquery-mobile/pull/963) - mcculloughsean
 * [add min/max fill](https://github.com/jquery/jquery-mobile/issues/issue/154) - toddparker
 * [Slider: Allow two handles on a slider-bar](https://github.com/jquery/jquery-mobile/pull/2401)
+* [Slider: add "onRelease" event](https://github.com/jquery/jquery-mobile/issues/1589)
 
 ## text input
 
