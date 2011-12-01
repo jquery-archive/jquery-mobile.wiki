@@ -1,0 +1,1 @@
+In certain projects, such as php/HTML where programers know what they are doing white space changes have usually no effect on the code. But they are a distraction when viewing commits. There should be a setting in a repository, or per user to turn off whitespace all the time, not just each time a page loads with ?w=1
