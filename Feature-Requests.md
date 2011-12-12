@@ -82,6 +82,8 @@ As the project moves toward a beta and the eventual 1.0 we'll be focusing on pul
 
 * [Clear button option for text inputs](https://github.com/jquery/jquery-mobile/issues/1834) - adickson
 
+* [Checkbox with data-iconpos="notext"](https://github.com/jquery/jquery-mobile/issues/3246) - frequent
+
 * [Theme-related data attributes on all form elements](https://github.com/jquery/jquery-mobile/issues/2713) - matthewleon
 
 
