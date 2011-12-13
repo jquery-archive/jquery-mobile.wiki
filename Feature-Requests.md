@@ -224,7 +224,8 @@ As the project moves toward a beta and the eventual 1.0 we'll be focusing on pul
 
 ## scrollview
 
-* [scrollview - new option - innerHeight](https://github.com/jquery/jquery-mobile/issues/1345) - mattsahr 
+* [scrollview - new option - innerHeight](https://github.com/jquery/jquery-mobile/issues/1345) - mattsahr
+* [linked scrollviews](https://github.com/jquery/jquery-mobile/pull/3070) - AlexVangelov
 
 
 ## theme system
