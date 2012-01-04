@@ -87,6 +87,8 @@ As the project moves toward a beta and the eventual 1.0 we'll be focusing on pul
 
 * [Theme-related data attributes on all form elements](https://github.com/jquery/jquery-mobile/issues/2713) - matthewleon
 
+* [Allow form-based refreshes](https://github.com/jquery/jquery-mobile/issues/3378) - jmacdonald
+
 
 ## form elements (specific)
 
