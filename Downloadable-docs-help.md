@@ -10,9 +10,9 @@ Another alternative is XAMPP (Mac, Windows). You need to actually modify Apache'
 
 You need the following Apache modules loaded:
 
-Rewrite (mod_rewrite.so)
-Expire (mod_expires.so)
-Header (mod_headers.so)
+* Rewrite (mod_rewrite.so)
+* Expire (mod_expires.so)
+* Header (mod_headers.so)
 Alternatively, with the addition of async loading, you can use the python simple http server from the project root:
 
 $ python -m SimpleHTTPServer 8000
