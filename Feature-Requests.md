@@ -141,6 +141,8 @@ As the project moves toward a beta and the eventual 1.0 we'll be focusing on pul
 * [trigger events when listview filter starts/stops](https://github.com/jquery/jquery-mobile/issues/3163)
 ## navigation
 
+* [Change page return value](https://github.com/jquery/jquery-mobile/issues/3409)
+
 * [Allow first page to be deleted when Dom caching is disabled](https://github.com/jquery/jquery-mobile/issues/3249) - @itechnology
 
 * [Handle JSON responses](https://github.com/jquery/jquery-mobile/issues/3212) - @ehrlicp
