@@ -212,6 +212,8 @@ As the project moves toward a beta and the eventual 1.0 we'll be focusing on pul
 
 * [suggestion: standard width for <select> field](https://github.com/jquery/jquery-mobile/issues/1518) - frequent
 
+* [Non-Native Select-menu, select all/none button](https://github.com/jquery/jquery-mobile/issues/3570) - eugenb1
+
 
 ## slider
 
