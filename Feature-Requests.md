@@ -247,6 +247,10 @@ As the project moves toward a beta and the eventual 1.0 we'll be focusing on pul
 * [Icons based on CSS](https://github.com/jquery/jquery-mobile/issues/issue/43) - toddparker 
 * [Add selected jQuery-UI layout helper-classes](https://github.com/jquery/jquery-mobile/issues/1638) - stevenblack 
 
+## layout grids
+
+* [Grid reflow](https://github.com/jquery/jquery-mobile/issues/3952) - Trott 
+
 
 ## new widgets
 
