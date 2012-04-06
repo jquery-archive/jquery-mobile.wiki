@@ -144,6 +144,8 @@ As the project moves toward a beta and the eventual 1.0 we'll be focusing on pul
 * [trigger events when listview filter starts/stops](https://github.com/jquery/jquery-mobile/issues/3163)
 ## navigation
 
+* [boolean data attributes false](https://github.com/jquery/jquery-mobile/pull/3286) - @pehrlich
+
 * [rewrite base setting](https://github.com/jquery/jquery-mobile/pull/2539) - @ArakTaiRoth
 
 * [Change page return value](https://github.com/jquery/jquery-mobile/issues/3409)
