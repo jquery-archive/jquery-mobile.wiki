@@ -94,6 +94,8 @@ As the project moves toward a beta and the eventual 1.0 we'll be focusing on pul
 
 * [Allow form-based refreshes](https://github.com/jquery/jquery-mobile/issues/3378) - jmacdonald
 
+* [Ability to use data-mini by default or on an entire container](https://github.com/jquery/jquery-mobile/issues/4166#issuecomment-5273131) - cpatik
+
 
 ## form elements (specific)
 
