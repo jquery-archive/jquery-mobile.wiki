@@ -22,6 +22,12 @@ As the project moves toward a beta and the eventual 1.0 we'll be focusing on pul
 * [telephone icon for css sprites](https://github.com/jquery/jquery-mobile/issues/1377) - phillpafford
 * [pencil icon for css sprites](https://github.com/jquery/jquery-mobile/issues/2549) - bernesto
 
+## icon download builder 
+
+* a custom icon-css-sprite and corresponding JQM.css - maybe as part of the download builder - frequent
+* user selects icons and downloads custom sprite along with modified JQM.css
+* JQM could offer, say 500 icons (maybe also let users submit some :-), and users can pick what they need
+
 ## header/footer toolbars
 
 * [setting to allow you to specify that you want the navbar buttons to toggle](https://github.com/jquery/jquery-mobile/issues/4059#issuecomment-5213698) - @godspeedelbow
