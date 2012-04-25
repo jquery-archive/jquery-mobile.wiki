@@ -24,9 +24,9 @@ As the project moves toward a beta and the eventual 1.0 we'll be focusing on pul
 
 ## icon download builder 
 
-* a custom icon-css-sprite and corresponding JQM.css - maybe as part of the download builder - frequent
-* user selects icons and downloads custom sprite along with modified JQM.css
-* JQM could offer, say 500 icons (maybe also let users submit some :-), and users can pick what they need
+* a custom icon-css-sprite and corresponding JQM.css - maybe as part of the download builder - @frequent
+* user selects icons and downloads custom sprite along with modified JQM.css - @frequent
+* JQM could offer, say 500 icons (maybe also let users submit some :-), and users can pick what they need - @frequent
 
 ## header/footer toolbars
 
