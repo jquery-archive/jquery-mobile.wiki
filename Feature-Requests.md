@@ -152,7 +152,10 @@ As the project moves toward a beta and the eventual 1.0 we'll be focusing on pul
 * [Suggestion #2: jquery.mobile.listview.js#L229](https://github.com/jquery/jquery-mobile/issues/1502) - stevenblack
 
 * [trigger events when listview filter starts/stops](https://github.com/jquery/jquery-mobile/issues/3163)
+
 ## navigation
+
+* [prevent the hiding of the load message after page transition](https://github.com/jquery/jquery-mobile/pull/4156) - @kovrov
 
 * [boolean data attributes false](https://github.com/jquery/jquery-mobile/pull/3286) - @pehrlich
 
