@@ -153,6 +153,8 @@ As the project moves toward a beta and the eventual 1.0 we'll be focusing on pul
 
 * [trigger events when listview filter starts/stops](https://github.com/jquery/jquery-mobile/issues/3163)
 
+* [Make it possible to set iconpos="left" on list items](https://github.com/jquery/jquery-mobile/pull/3157#issuecomment-5702204) - useful for rtl languages
+
 ## navigation
 
 * [prevent the hiding of the load message after page transition](https://github.com/jquery/jquery-mobile/pull/4156) - @kovrov
