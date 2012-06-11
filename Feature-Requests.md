@@ -222,7 +222,7 @@ As the project moves toward a beta and the eventual 1.0 we'll be focusing on pul
 
 * [Add attribute: data-direction="forward"](https://github.com/jquery/jquery-mobile/issues/3077#issuecomment-2769668)
 
-* [Avoid javascript sources being loaded if already previously fetched](https://github.com/jquery/jquery-mobile/issues/3649)
+* [Avoid javascript sources being loaded if already previously fetched](https://github.com/jquery/jquery-mobile/issues/3649) - @tilt2k
 
 ## select
 
