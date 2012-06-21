@@ -242,10 +242,11 @@ As the project moves toward a beta and the eventual 1.0 we'll be focusing on pul
 
 * [SelectMenu: data-item-theme](https://github.com/jquery/jquery-mobile/pull/2321) - eugenb1
 
-* [suggestion: standard width for <select> field](https://github.com/jquery/jquery-mobile/issues/1518) - frequent
+* [suggestion: standard width for < select > field](https://github.com/jquery/jquery-mobile/issues/1518) - frequent
 
 * [Non-Native Select-menu, select all/none button](https://github.com/jquery/jquery-mobile/issues/3570) - eugenb1
 
+* [Support native multiple selectmenu](https://github.com/jquery/jquery-mobile/issues/3946) - corradolab
 
 ## slider
 
@@ -280,7 +281,7 @@ As the project moves toward a beta and the eventual 1.0 we'll be focusing on pul
 ## layout grids
 
 * [Grid reflow](https://github.com/jquery/jquery-mobile/issues/3952) - Trott 
-
+* [multi column layout with tablet devices](https://github.com/jquery/jquery-mobile/issues/3855) - abhisec
 
 ## new widgets
 
