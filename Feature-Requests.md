@@ -111,6 +111,10 @@ As the project moves toward a beta and the eventual 1.0 we'll be focusing on pul
 * [Clicking outside of dialog dismisses it](https://github.com/jquery/jquery-mobile/issues/3107)
 * [Support transparent dialog backgrounds](https://github.com/jquery/jquery-mobile/pull/2380)
 
+
+## popup
+* [Popups can not be defined outside the page they're used in](https://github.com/jquery/jquery-mobile/issues/4565)
+
 ## navbar
 
 * [ Add submenu for data-role="navbar"] (https://github.com/jquery/jquery-mobile/issues/1582) -Sumeruter
