@@ -159,6 +159,8 @@ As the project moves toward a beta and the eventual 1.0 we'll be focusing on pul
 
 * [Make it possible to set iconpos="left" on list items](https://github.com/jquery/jquery-mobile/pull/3157)
 
+* [Option to configure default icon for listview](https://github.com/jquery/jquery-mobile/issues/4570)
+
 ## navigation
 
 * [prevent the hiding of the load message after page transition](https://github.com/jquery/jquery-mobile/pull/4156) - @kovrov
