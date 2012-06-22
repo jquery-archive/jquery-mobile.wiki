@@ -58,3 +58,6 @@ Thanks [dmoulsen](https://twitter.com/dmolsen)!
 ## News Aggregators
 
 * StoryFindr - http://storyfindr.com
+
+## Travel
+* Go Select - https://www.smartdestinations.com/mobile/
