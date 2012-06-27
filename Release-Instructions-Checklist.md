@@ -17,7 +17,12 @@
 * Update CDN links on Download page
 * Make sure the ribbon for the demos with the release number displays correctly (value and format)
 
-
+## New Year 
+When a new year comes, the following files need to be updated:
+* LICENSE-INFO.txt
+* MIT-LICENSE.txt
+* All the pages in the docs folder (footer)
+* Index.html (footer) 
 
 ## General notes for jquerymobile.com
 * /test is the latest unbuilt test files and demos. It is a git clone with one modified file in it: gitpushlatest.php. This file is altered so it just pulls the latest updates from Github
