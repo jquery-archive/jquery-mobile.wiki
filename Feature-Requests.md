@@ -256,6 +256,7 @@ As the project moves toward a beta and the eventual 1.0 we'll be focusing on pul
 * [Slider: Allow two handles on a slider-bar](https://github.com/jquery/jquery-mobile/pull/2401)
 * [Slider: add "onRelease" event](https://github.com/jquery/jquery-mobile/issues/1589)
 * [Slider: options/enhancements to avoid accidental touch in compact UIs](https://github.com/jquery/jquery-mobile/issues/4067)
+* [prevent accidental slider clicks on page scroll](https://github.com/jquery/jquery-mobile/issues/4615)
 
 ## text input
 
