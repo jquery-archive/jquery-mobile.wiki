@@ -1,5 +1,11 @@
 # Steps for a jQuery Mobile Release
 * Do final merges and checks
+* Update URL of demo code in:
+      **  docs/about/getting-started.html
+      **  docs/pages/page-anatomy.html there are two paragraphs in that document that need to be updated
+      **  docs/pages/page-template.html
+      **  docs/pages/multipage-template.html
+* Update supported platforms in docs/about/platforms.html
 * Update version.txt to stable version information for this release. This is important as jquerymobile.com uses this to build the /demos/release-version and redirect both /demo and /demos to the correct area.
 * On a system with access to both CDN and jquerymobile.com, use the script "make deploy". This will build the necessary JS and CSS files (minified and full). It will copy them to the CDN. Then it will create the demos and copy that to jQueryMobile.com/demos/release-version
 * Git add version.txt and commit it
@@ -9,7 +15,7 @@
 * Change the version number and links on the homepage (intro link, linked devices, demo link)
 * Update Demos & Docs link in top nav
 * Update CDN links on Download page
-* Make sure you have a fresh, new badge for the demos with the release number
+* Make sure the ribbon for the demos with the release number displays correctly (value and format)
 
 
 
