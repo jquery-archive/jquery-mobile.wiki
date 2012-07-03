@@ -266,6 +266,8 @@ As the project moves toward a beta and the eventual 1.0 we'll be focusing on pul
 
 ## labels
 
+* [Make links work in labels](https://github.com/jquery/jquery-mobile/issues/3595)
+
 * data-label="label for element" (the ability to generate labels on the fly instead of hard coding them) Use case: I use placeholders instead of labels on smaller devices and labels on larger devices
 
 ## scrollview
