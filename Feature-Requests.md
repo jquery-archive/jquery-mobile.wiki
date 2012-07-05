@@ -285,6 +285,7 @@ As the project moves toward a beta and the eventual 1.0 we'll be focusing on pul
 
 * [Grid reflow](https://github.com/jquery/jquery-mobile/issues/3952) - Trott 
 * [multi column layout with tablet devices](https://github.com/jquery/jquery-mobile/issues/3855) - abhisec
+* [Search filter for layout grids](https://github.com/jquery/jquery-mobile/issues/4646) - etlolap
 
 ## new widgets
 
