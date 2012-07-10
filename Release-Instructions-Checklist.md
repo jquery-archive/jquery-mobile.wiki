@@ -21,6 +21,8 @@
 When a new year comes, the following files need to be updated:
 * LICENSE-INFO.txt
 * MIT-LICENSE.txt
+* tools/log-page-events.js
+* tools/page-change-time.js
 * All the pages in the docs folder (footer)
 * Index.html (footer) 
 
