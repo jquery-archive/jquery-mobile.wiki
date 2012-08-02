@@ -263,6 +263,8 @@ As the project moves toward a beta and the eventual 1.0 we'll be focusing on pul
 
 * [textarea autogrow isn't variable](https://github.com/jquery/jquery-mobile/issues/3298) - I want to be able to alter the size of the font in a text area and it have the same effect.
 
+* [data-corners="false" specifyable on input elements](https://github.com/jquery/jquery-mobile/issues/4764) - frequent
+
 ## labels
 
 * data-label="label for element" (the ability to generate labels on the fly instead of hard coding them) Use case: I use placeholders instead of labels on smaller devices and labels on larger devices
