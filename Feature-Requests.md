@@ -59,10 +59,8 @@ As the project moves toward a beta and the eventual 1.0 we'll be focusing on pul
 * [Provide $.Deferred in $.mobile.changePage as well](https://github.com/jquery/jquery-mobile/issues/2098) - h-andreas
 * [Version constant](https://github.com/jquery/jquery-mobile/issues/1611) - ilogik 
 * [$.mobile.autoInitialize](https://github.com/jquery/jquery-mobile/pull/956) - toreym - defer page initialization until invoked
-* [$.mobile.loadingMessage](https://github.com/jquery/jquery-mobile/issues/1397#issue/1397) - phillpafford - Ability to change Loading Message programmably 
 * [Add version check and exception for jQuery version ](https://github.com/jquery/jquery-mobile/issues/issue/565) - umbrae 
 * Ability to enhance a subset of HTML automatically [sdhull](https://github.com/jquery/jquery-mobile/issues/1799) and [arsduo ](https://github.com/jquery/jquery-mobile/pull/1732)
-* [Modal loading message, prevent interaction with page](https://github.com/jquery/jquery-mobile/issues/2036) - SamuelKC 
 * [Provide a user friendly method to set global options
 ](https://github.com/jquery/jquery-mobile/issues/1880) - gseguin 
 * [Allow execution of script in header on pageLoad](https://github.com/jquery/jquery-mobile/issues/2693)
@@ -70,6 +68,11 @@ As the project moves toward a beta and the eventual 1.0 we'll be focusing on pul
 * [Custom element-structure/styled loader](https://github.com/jquery/jquery-mobile/issues/3103)
 * [Handle data-prefetch=false, etc](https://github.com/jquery/jquery-mobile/issues/3263) - @ehrlicp
 * [Allow dynamic "reloadPage" settings for external url](https://github.com/jquery/jquery-mobile/issues/3559) - drazzib
+
+## loader
+
+* [Modal loading message, prevent interaction with page](https://github.com/jquery/jquery-mobile/issues/2036) - SamuelKC 
+* [Loading Overlay](https://github.com/jquery/jquery-mobile/issues/4789) - blowsie 
 
 ## form elements (general)
 
