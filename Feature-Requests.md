@@ -68,6 +68,7 @@ As the project moves toward a beta and the eventual 1.0 we'll be focusing on pul
 * [Custom element-structure/styled loader](https://github.com/jquery/jquery-mobile/issues/3103)
 * [Handle data-prefetch=false, etc](https://github.com/jquery/jquery-mobile/issues/3263) - @ehrlicp
 * [Allow dynamic "reloadPage" settings for external url](https://github.com/jquery/jquery-mobile/issues/3559) - drazzib
+* [Allow empty activeBtnClass setting](https://github.com/jquery/jquery-mobile/issues/4811) - TomVanEnckevort
 
 ## loader
 
