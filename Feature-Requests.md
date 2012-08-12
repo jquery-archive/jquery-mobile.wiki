@@ -291,7 +291,7 @@ As the project moves toward a beta and the eventual 1.0 we'll be focusing on pul
 * [Search filter for layout grids](https://github.com/jquery/jquery-mobile/issues/4646) - etlolap
 
 ## new widgets
-
+* [Header and Footer menu left and right scroll like UberTwitter App](https://github.com/jquery/jquery-mobile/issues/4837) - bertho212
 * Datepicker
 * [growl-style notification messages](https://github.com/jquery/jquery-mobile/issues/issue/499) - sunkencity (also here: https://github.com/jquery/jquery-mobile/pull/1122 )
 * [window shade type pattern](https://github.com/jquery/jquery-mobile/issues/issue/76) - jblas 
