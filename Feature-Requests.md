@@ -43,6 +43,8 @@ As the project moves toward a beta and the eventual 1.0 we'll be focusing on pul
 
 * [Multipage footer](https://github.com/jquery/jquery-mobile/issues/3569) - @eccenux
 
+* Allow multiple buttons on same side of header title with a data- attribute switch, like action buttons in Android 4.x ICS
+
 ## buttons
 
 * [button-free style for toolbars](https://github.com/jquery/jquery-mobile/issues/issue/174) - toddparker 
