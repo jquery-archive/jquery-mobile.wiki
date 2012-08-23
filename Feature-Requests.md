@@ -98,8 +98,6 @@ As the project moves toward a beta and the eventual 1.0 we'll be focusing on pul
 
 * [ Need for html text as value in form ](https://github.com/jquery/jquery-mobile/issues/945) - kurteknikk 
 
-* [Clear button option for text inputs](https://github.com/jquery/jquery-mobile/issues/1834) - adickson
-
 * [Checkbox with data-iconpos="notext"](https://github.com/jquery/jquery-mobile/issues/3246) - frequent
 
 * [Theme-related data attributes on all form elements](https://github.com/jquery/jquery-mobile/issues/2713) - matthewleon
@@ -271,6 +269,8 @@ As the project moves toward a beta and the eventual 1.0 we'll be focusing on pul
 * [textarea autogrow isn't variable](https://github.com/jquery/jquery-mobile/issues/3298) - I want to be able to alter the size of the font in a text area and it have the same effect.
 
 * [data-corners="false" specifyable on input elements](https://github.com/jquery/jquery-mobile/issues/4764) - frequent
+
+* [Clear button option for text inputs](https://github.com/jquery/jquery-mobile/issues/1834) - adickson
 
 ## labels
 
