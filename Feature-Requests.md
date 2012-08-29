@@ -106,6 +106,8 @@ As the project moves toward a beta and the eventual 1.0 we'll be focusing on pul
 
 * [Ability to use data-mini by default or on an entire container](https://github.com/jquery/jquery-mobile/issues/4166#issuecomment-5273131) - cpatik
 
+* [Make it possible to have a link inside checkbox label](https://github.com/jquery/jquery-mobile/issues/3595) - pclinger
+
 
 ## form elements (specific)
 
