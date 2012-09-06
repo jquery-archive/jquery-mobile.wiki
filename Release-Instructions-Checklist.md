@@ -17,6 +17,7 @@
 * Change the version number and links on the homepage (intro link, linked devices, demo link)
 * Update Demos & Docs link in top nav
 * Update CDN links on Download page
+* Update version and supported browsers on Platform page
 * Make sure the ribbon for the demos with the release number displays correctly (value and format)
 
 ## New Year 
