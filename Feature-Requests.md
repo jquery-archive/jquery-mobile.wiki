@@ -131,6 +131,7 @@ As the project moves toward a beta and the eventual 1.0 we'll be focusing on pul
 * [Add support for native select menus in navbars] (https://github.com/jquery/jquery-mobile/issues/2657#issuecomment-2348573) - topa
 
 ## listview
+* [Tile layout for list items] - https://github.com/jquery/jquery-mobile/issues/4956 - vpxavier
 
 * [Automatically create alphabetical list item group headings](https://github.com/jquery/jquery-mobile/pull/2851) - townxelliot
 
