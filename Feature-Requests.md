@@ -13,7 +13,7 @@ As the project moves toward a beta and the eventual 1.0 we'll be focusing on pul
 * [Collapsible content transitions](https://github.com/jquery/jquery-mobile/issues/4702) - jasajona
 * [Adding Multiple Header Title for Collapsible Widget](https://github.com/jquery/jquery-mobile/issues/4751) - Sathis
 
-## Swipeup and Swipedown events
+## Events
 
 * [Swipeup and Swipedown](https://github.com/jquery/jquery-mobile/issues/1669) - VTWoods
 
@@ -242,6 +242,8 @@ As the project moves toward a beta and the eventual 1.0 we'll be focusing on pul
 * [Avoid javascript sources being loaded if already previously fetched](https://github.com/jquery/jquery-mobile/issues/3649) - @tilt2k
 
 * [New page should reset the zoom level](https://github.com/jquery/jquery-mobile/issues/4074) - hainesca
+
+* [Re-split ajaxEnabled into ajaxLinksEnabled and ajaxFormsEnabled](https://github.com/jquery/jquery-mobile/issues/2250) - Kin
 
 ## select
 
