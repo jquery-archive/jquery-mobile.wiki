@@ -8,6 +8,7 @@
 * Update docs/pages/page-anatomy.html JQM and jQuery versions in the text paragraph
 * Update docs/about/getting-started.html JQM and jQuery versions in the text paragraph
 * Update supported platforms in docs/about/platforms.html
+* Update version in README.md
 * Update version.txt to stable version information for this release. This is important as jquerymobile.com uses this to build the /demos/release-version and redirect both /demo and /demos to the correct area.
 * On a system with access to both CDN and jquerymobile.com, use the script "make deploy". This will build the necessary JS and CSS files (minified and full). It will copy them to the CDN. Then it will create the demos and copy that to jQueryMobile.com/demos/release-version
 * Git add version.txt and commit it
