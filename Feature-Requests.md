@@ -4,7 +4,7 @@ As the project moves toward a beta and the eventual 1.0 we'll be focusing on pul
 
 * Feature identification / description - github user handle
 
-## Collapsible
+## collapsible
 
 * On a collapsible set with content long enough to require scrolling, when you click another collapsible header, it expands in-place, where it should scroll to the top of the new content. Example: in iOS, I have a collapsible set with several headers and each one is a little lengthy. When I scroll to the bottom of one and expand the next section, instead of the browser scrolling up to start at the beginning of the expanded content, the scroll position stays put and I see the middle of the new content. - zephster
 * [content formatting like listviews in collapsible headers] (https://github.com/jquery/jquery-mobile/issues/4626) - vpxavier
@@ -14,7 +14,7 @@ As the project moves toward a beta and the eventual 1.0 we'll be focusing on pul
 * [Adding Multiple Header Title for Collapsible Widget](https://github.com/jquery/jquery-mobile/issues/4751) - Sathis
 * [add active-state on clicked collapsibles or fade out ui-focus in collapsible-sets](https://github.com/jquery/jquery-mobile/issues/4864) - frequent
 
-## Events
+## events
 
 * [Swipeup and Swipedown](https://github.com/jquery/jquery-mobile/issues/1669) - VTWoods
 
