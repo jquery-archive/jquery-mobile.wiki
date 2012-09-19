@@ -246,6 +246,8 @@ As the project moves toward a beta and the eventual 1.0 we'll be focusing on pul
 
 * [Re-split ajaxEnabled into ajaxLinksEnabled and ajaxFormsEnabled](https://github.com/jquery/jquery-mobile/issues/2250) - Kin
 
+* [Back Button Behavior When No History Available](https://github.com/jquery/jquery-mobile/issues/4732) - triwav
+
 ## select
 
 * [add filter to long selects](https://github.com/jquery/jquery-mobile/issues/issue/758) - naton - This may be a performance issue, but is a good idea.  [An implementation trial for same feature request](https://github.com/jquery/jquery-mobile/issues/2304) - aliok ([also here](https://github.com/jquery/jquery-mobile/issues/3571))
