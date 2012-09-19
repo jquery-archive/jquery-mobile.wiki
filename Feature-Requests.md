@@ -12,6 +12,7 @@ As the project moves toward a beta and the eventual 1.0 we'll be focusing on pul
 * [Collapsible transitions](https://github.com/jquery/jquery-mobile/issues/2753) - jimdoescode
 * [Collapsible content transitions](https://github.com/jquery/jquery-mobile/issues/4702) - jasajona
 * [Adding Multiple Header Title for Collapsible Widget](https://github.com/jquery/jquery-mobile/issues/4751) - Sathis
+* [add active-state on clicked collapsibles or fade out ui-focus in collapsible-sets](https://github.com/jquery/jquery-mobile/issues/4864) - frequent
 
 ## Events
 
