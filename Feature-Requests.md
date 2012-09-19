@@ -74,6 +74,7 @@ As the project moves toward a beta and the eventual 1.0 we'll be focusing on pul
 * [Handle data-prefetch=false, etc](https://github.com/jquery/jquery-mobile/issues/3263) - @ehrlicp
 * [Allow dynamic "reloadPage" settings for external url](https://github.com/jquery/jquery-mobile/issues/3559) - drazzib
 * [Allow empty activeBtnClass setting](https://github.com/jquery/jquery-mobile/issues/4811) - TomVanEnckevort
+* [allow to set page to domCache: true after pagecreate event](https://github.com/jquery/jquery-mobile/issues/4052) - pandavault
 
 ## loader
 
