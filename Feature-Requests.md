@@ -140,7 +140,7 @@ As the project moves toward a beta and the eventual 1.0 we'll be focusing on pul
 * [Add multiple pages at once](https://github.com/jquery/jquery-mobile/issues/issue/549) - [+1](https://github.com/jquery/jquery-mobile/issues/1995) - morinel 
 * [Customized ajax calls](https://github.com/jquery/jquery-mobile/issues/1183) - filip26 
 * [Loading and error functions](https://github.com/jquery/jquery-mobile/issues/950) - kurteknikk 
-** [also](https://github.com/jquery/jquery-mobile/pull/1158) - martinkou 
+[+1](https://github.com/jquery/jquery-mobile/pull/1158) - martinkou 
 * [navigating within iframes workaround](https://github.com/jquery/jquery-mobile/issues/560) - scottbw
 * [Page cache management](https://github.com/jquery/jquery-mobile/issues/1471) - metalculus84 
 * [Transition override by Web Server](https://github.com/jquery/jquery-mobile/issues/1590) - tenor
