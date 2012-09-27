@@ -8,10 +8,13 @@ Re-vamp of IA, design and content of current demos and docs to be more of a kitc
 
 # 1.3.0 - Responsive foundation (Q4 2012)
 
-## New widget: Responsive table - Mat/Scott/Todd
+## New widget: Responsive table 
 
-Make tabular data tables responsive by hiding and showing columns based on screen width and adding a chooser to let users control what columns they are viewing. See Filament Group’s table script 
+Make tabular data tables responsive by hiding and showing columns based on screen width and adding a chooser to let users control what columns they are viewing. 
 https://github.com/jquery/jquery-mobile/issues/5093
+
+Similar to  Filament Group’s table script: http://filamentgroup.com/lab/responsive_design_approach_for_complex_multicolumn_data_tables/
+
 
 ## Features and enhancements
 
