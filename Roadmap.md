@@ -6,6 +6,9 @@ New API docs as part of the jQuery Mobile site
 
 Re-vamp of IA, design and content of current demos and docs to be more of a kitchen sink demo and real-world gallery
 
+
+***
+
 # 1.3.0 - Responsive foundation (Q4 2012)
 
 ## New widget: Responsive table 
@@ -100,6 +103,8 @@ https://github.com/jquery/jquery-mobile/issues/4070
 
 
 
+***
+
 
 # 1.4.0 - Scrolling regions & Tabs (Q1 2013)
 
@@ -149,6 +154,8 @@ Benchmark various aspects of performance so we can instrument across devices
 Deprecate nested lists? alternative?
 
 
+
+***
 
 
 
@@ -216,6 +223,8 @@ Popup doesn't take into account positionTo on resize - look at whether it’s fe
 https://github.com/jquery/jquery-mobile/issues/4905
 
 
+
+***
 
 
 # 1.7 - Front-end refactor (Q4 2013)
