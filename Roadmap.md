@@ -1,15 +1,15 @@
 # Project Infrastructure
 
-New jQuery Mobile project site
+* New jQuery Mobile project site
 
-New API docs as part of the jQuery Mobile site
+* New API docs as part of the jQuery Mobile site
 
-Re-vamp of IA, design and content of current demos and docs to be more of a kitchen sink demo and real-world gallery
+* Re-vamp of IA, design and content of current demos and docs to be more of a kitchen sink demo and real-world gallery
 
 ***
 ***
 
-#
+
 # 1.3.0 - Responsive foundation (Q4 2012)
 
 ## New widget: Responsive table 
