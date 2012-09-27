@@ -108,10 +108,13 @@ https://github.com/jquery/jquery-mobile/issues/4070
 
 Develop a reliable way to opt browser that support overflow:auto|scroll into scrolling regions, otherwise fall back to scrolling the whole page. Potentially add a hook for a polyfill like iScroll. see Filament Group’s Overthrow: http://filamentgroup.github.com/Overthrow/ 
 
-## Features and enhancements
-### New: Tab widget
+## New: Tab widget
 
 Possibly achieved by adding support for horizontal collapsible groups or as a new plugin https://github.com/jquery/jquery-mobile/pull/4865 (Jasper)
+
+
+## Features and enhancements
+
 
 ### AJAX Nav
 
