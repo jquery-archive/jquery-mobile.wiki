@@ -9,6 +9,7 @@ Re-vamp of IA, design and content of current demos and docs to be more of a kitc
 ***
 ***
 
+#
 # 1.3.0 - Responsive foundation (Q4 2012)
 
 ## New widget: Responsive table 
@@ -102,7 +103,7 @@ Mini-Option in checkboxradio & textinput
 https://github.com/jquery/jquery-mobile/issues/4070
 
 
-
+***
 ***
 
 
@@ -156,6 +157,7 @@ Deprecate nested lists? alternative?
 
 
 ***
+***
 
 
 
@@ -191,6 +193,10 @@ https://github.com/jquery/jquery-mobile/issues/4806
 Popup reverse transitions
 https://github.com/jquery/jquery-mobile/issues/4743
 PR: https://github.com/jquery/jquery-mobile/pull/4903
+
+***
+***
+
 
 # 1.6 - Multi-pane loading & history (Q3 2013)
 
