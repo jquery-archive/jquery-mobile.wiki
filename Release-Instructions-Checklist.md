@@ -7,6 +7,7 @@
    *  docs/pages/multipage-template.html
 * Update docs/pages/page-anatomy.html JQM and jQuery versions in the text paragraph
 * Update docs/about/getting-started.html JQM and jQuery versions in the text paragraph
+* Update docs footer (JQM version)
 * Update supported platforms in docs/about/platforms.html
 * Update version in README.md
 * Update version.txt to stable version information for this release. This is important as jquerymobile.com uses this to build the /demos/release-version and redirect both /demo and /demos to the correct area.
