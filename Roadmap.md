@@ -51,7 +51,6 @@ https://github.com/jquery/jquery-mobile/issues/4875
 
 * Hide X/close button option on dialogs (data-closebtn=”left/right/none”) - Ghislain
 https://github.com/jquery/jquery-mobile/issues/3886
-https://github.com/jquery/jquery-mobile/issues/2257
 
 ### Forms
 
