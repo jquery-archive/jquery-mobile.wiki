@@ -121,7 +121,9 @@ Possibly achieved by adding support for horizontal collapsible groups or as a ne
 
 ## Features and enhancements
 
-### Resolve conflicts with UI to allow UI widgets to be included. Possibly add a mode to namespace mobile classes so they don't overlap with UIs and see if there are any JS issues.
+### Resolve conflicts with UI to allow UI widgets to be mixed in. 
+
+* CSS conflicts are the most pressing - Possibly add a mode to namespace mobile classes so they don't overlap with UIs and see if there are any JS issues.
 
 ### AJAX Nav
 
