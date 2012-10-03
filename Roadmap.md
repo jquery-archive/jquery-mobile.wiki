@@ -88,7 +88,7 @@ https://github.com/jquery/jquery-mobile/issues/4727
 
 ### Nice to have: 1.3 Stretch features
 
-
+* Add a slide panel widget that opens a panel to the left/right/top/bottom of the screen and either slides over the page (like a menu) or pushes the page over/down/up (like Facebook's menu)
 
 * Add a few more grid types that have non-equal widths - 25/75, 75/25, 25/50/25, 33/66/33
 https://github.com/jquery/jquery-mobile/issues/3855
@@ -116,11 +116,12 @@ Develop a reliable way to opt browser that support overflow:auto|scroll into scr
 
 ## New: Tab widget
 
-Possibly achieved by adding support for horizontal collapsible groups or as a new plugin https://github.com/jquery/jquery-mobile/pull/4865 (Jasper)
+Possibly achieved by adding support for horizontal collapsible groups or as a new plugin or by pulling in the UI tab widget - https://github.com/jquery/jquery-mobile/pull/4865 (Jasper)
 
 
 ## Features and enhancements
 
+### Resolve conflicts with UI to allow UI widgets to be included. Possibly add a mode to namespace mobile classes so they don't overlap with UIs and see if there are any JS issues.
 
 ### AJAX Nav
 
