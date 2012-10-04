@@ -22,7 +22,7 @@ Similar to  Filament Group’s table script: http://filamentgroup.com/lab/respon
 
 ## Features and enhancements
 
-## jQuery UI convergence planning and initial work
+### jQuery UI convergence planning and initial work
 
 * Resolve conflicts with UI to allow UI widgets to be mixed in. CSS conflicts are the most pressing 
 
