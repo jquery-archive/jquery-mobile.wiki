@@ -22,6 +22,10 @@ Similar to  Filament Group’s table script: http://filamentgroup.com/lab/respon
 
 ## Features and enhancements
 
+## jQuery UI convergence planning and initial work
+
+* Resolve conflicts with UI to allow UI widgets to be mixed in. CSS conflicts are the most pressing 
+
 ### Core
 
 
@@ -114,16 +118,12 @@ https://github.com/jquery/jquery-mobile/issues/4070
 
 Develop a reliable way to opt browser that support overflow:auto|scroll into scrolling regions, otherwise fall back to scrolling the whole page. Potentially add a hook for a polyfill like iScroll. see Filament Group’s Overthrow: http://filamentgroup.github.com/Overthrow/ 
 
-## New: Tab widget
+## New: Tab widget (based on UI)
 
-Possibly achieved by adding support for horizontal collapsible groups or as a new plugin or by pulling in the UI tab widget - https://github.com/jquery/jquery-mobile/pull/4865 (Jasper)
+Plan to pulling in the UI tab widget and modifying it to use the new theme framework and be shared across both libraries. This will serve as a POC for how to move forward on all widget integration.
 
 
 ## Features and enhancements
-
-### Resolve conflicts with UI to allow UI widgets to be mixed in. 
-
-* CSS conflicts are the most pressing - Possibly add a mode to namespace mobile classes so they don't overlap with UIs and see if there are any JS issues.
 
 ### AJAX Nav
 
