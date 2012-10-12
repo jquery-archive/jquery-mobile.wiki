@@ -93,6 +93,7 @@ https://github.com/jquery/jquery-mobile/issues/4727
 ### Nice to have: 1.3 Stretch features
 
 * Add a slide panel widget that opens a panel to the left/right/top/bottom of the screen and either slides over the page (like a menu) or pushes the page over/down/up (like Facebook's menu)
+https://github.com/jquery/jquery-mobile/issues/5161
 
 * Add a few more grid types that have non-equal widths - 25/75, 75/25, 25/50/25, 33/66/33
 https://github.com/jquery/jquery-mobile/issues/3855
