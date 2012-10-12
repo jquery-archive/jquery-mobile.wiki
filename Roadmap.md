@@ -96,7 +96,7 @@ https://github.com/jquery/jquery-mobile/issues/4727
 https://github.com/jquery/jquery-mobile/issues/5163
 
 * Add a few more grid types that have non-equal widths - 25/75, 75/25, 25/50/25, 33/66
-https://github.com/jquery/jquery-mobile/issues/3855
+https://github.com/jquery/jquery-mobile/issues/5164
 
 * Key/value pair list type
 https://github.com/jquery/jquery-mobile/pull/2230
