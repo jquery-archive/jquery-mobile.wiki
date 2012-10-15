@@ -46,6 +46,7 @@ As the project moves toward a beta and the eventual 1.0 we'll be focusing on pul
 * [controlgroup horizontal/vertical switcher](https://github.com/jquery/jquery-mobile/issues/1574) - frequent
 
 ## core
+* [Right-to-Left reading order](https://github.com/jquery/jquery-mobile/issues/5167) - uqpik
 * [Add DNS Pre-fetch to Template](https://github.com/jquery/jquery-mobile/issues/1679) - codeviking
 * [Provide $.Deferred in $.mobile.changePage as well](https://github.com/jquery/jquery-mobile/issues/2098) - h-andreas
 * [Version constant](https://github.com/jquery/jquery-mobile/issues/1611) - ilogik 
