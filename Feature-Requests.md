@@ -205,6 +205,7 @@ As the project moves toward a beta and the eventual 1.0 we'll be focusing on pul
 * [Grid reflow](https://github.com/jquery/jquery-mobile/issues/3952) - Trott 
 * [multi column layout with tablet devices](https://github.com/jquery/jquery-mobile/issues/3855) - abhisec
 * [Search filter for layout grids](https://github.com/jquery/jquery-mobile/issues/4646) - etlolap
+* [GridView: grouping some cols] (https://github.com/jquery/jquery-mobile/issues/5168) - jroche
 
 ## new widgets
 * [Header and Footer menu left and right scroll like UberTwitter App](https://github.com/jquery/jquery-mobile/issues/4837) - bertho212
