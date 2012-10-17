@@ -85,7 +85,7 @@ https://github.com/jquery/jquery-mobile/issues/5090
 ### Popup 
 
 
-* Option to prevent popup from closing when you click out - Gabriel
+* [✓] Option to prevent popup from closing when you click out - Gabriel
 https://github.com/jquery/jquery-mobile/issues/4727
 
 
