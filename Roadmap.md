@@ -67,7 +67,7 @@ https://github.com/jquery/jquery-mobile/issues/1834
 * File input - basic theming support - Todd
 https://github.com/jquery/jquery-mobile/issues/5050
 
-* Select: make optgroup themable with custom menus - Maurice
+* [✓] Select: make optgroup themable with custom menus - Maurice
 https://github.com/jquery/jquery-mobile/issues/4809
 
 
