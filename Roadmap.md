@@ -1,3 +1,4 @@
+ 
 # Project Infrastructure
 
 * New jQuery Mobile project site
@@ -9,7 +10,6 @@
 ***
 ***
 
-
 # 1.3.0 - Responsive foundation (Q4 2012)
 
 ## New widget: Responsive table 
@@ -19,15 +19,13 @@ https://github.com/jquery/jquery-mobile/issues/5093
 
 Similar to  Filament Group’s table script: http://filamentgroup.com/lab/responsive_design_approach_for_complex_multicolumn_data_tables/
 
-
 ## Features and enhancements
 
 ### jQuery UI convergence planning and initial work
 
-* Resolve conflicts with UI to allow UI widgets to be mixed in. CSS conflicts are the most pressing 
+* Resolve conflicts with UI to allow UI widgets to be mixed in. CSS conflicts are the most pressing.
 
 ### Core
-
 
 * Make controlgroup function a widget - Gabriel
 https://github.com/jquery/jquery-mobile/issues/3918
@@ -41,7 +39,6 @@ https://github.com/jquery/jquery-mobile/issues/2215
 
 * All buttons regardless of markup should get active state - Jasper
 https://github.com/jquery/jquery-mobile/issues/5009
-
 
 ### AJAX navigation
 
@@ -70,7 +67,6 @@ https://github.com/jquery/jquery-mobile/issues/5050
 * [✓] Select: make optgroup themable with custom menus - Maurice
 https://github.com/jquery/jquery-mobile/issues/4809
 
-
 ### Grid
 
 * Responsive option for grid modules - Add an option class like ui-responsive to a parent div to make the child grids stack below a certain breakpoint - Jasper/Todd
@@ -78,17 +74,13 @@ https://github.com/jquery/jquery-mobile/issues/4955
 
 ### Listview 
 
-* Option to start a filtered listview with all items hidden by default = local autocomplete - Jasper
+* Option to start a filtered listview with all items hidden by default = local autocomplete - Jasper/Ghislain
 https://github.com/jquery/jquery-mobile/issues/5090
-
 
 ### Popup 
 
-
 * [✓] Option to prevent popup from closing when you click out - Gabriel
 https://github.com/jquery/jquery-mobile/issues/4727
-
-
 
 ### Nice to have: 1.3 Stretch features
 
@@ -97,6 +89,7 @@ https://github.com/jquery/jquery-mobile/issues/5163
 
 * Add a few more grid types that have non-equal widths - 25/75, 75/25, 25/50/25, 33/66
 https://github.com/jquery/jquery-mobile/issues/5164
+https://github.com/jquery/jquery-mobile/issues/5168
 
 * Key/value pair list type
 https://github.com/jquery/jquery-mobile/pull/2230
@@ -107,10 +100,8 @@ https://github.com/jquery/jquery-mobile/issues/4956
 * Mini-Option in checkboxradio & textinput
 https://github.com/jquery/jquery-mobile/issues/4070
 
-
 ***
 ***
-
 
 # 1.4.0 - Scrolling regions & Tabs (Q1 2013)
 
