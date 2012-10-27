@@ -1,5 +1,4 @@
- 
-# Project Infrastructure
+## Project Infrastructure
 
 * New jQuery Mobile project site
 
@@ -7,7 +6,6 @@
 
 * Re-vamp of IA, design and content of current demos and docs to be more of a kitchen sink demo and real-world gallery
 
-***
 ***
 
 # 1.3.0 - Responsive foundation (Q4 2012)
@@ -101,10 +99,8 @@ https://github.com/jquery/jquery-mobile/issues/4956
 https://github.com/jquery/jquery-mobile/issues/4070
 
 ***
-***
 
 # 1.4.0 - Scrolling regions & Tabs (Q1 2013)
-
 
 ## New Plugin: Scrolling region utility
 
@@ -113,7 +109,6 @@ Develop a reliable way to opt browser that support overflow:auto|scroll into scr
 ## New: Tab widget (based on UI)
 
 Plan to pulling in the UI tab widget and modifying it to use the new theme framework and be shared across both libraries. This will serve as a POC for how to move forward on all widget integration.
-
 
 ## Features and enhancements
 
@@ -149,12 +144,7 @@ https://github.com/jquery/jquery-mobile/issues/3750
 
 Deprecate nested lists? alternative?
 
-
-
 ***
-***
-
-
 
 # 1.5 - Carousel (Q2 2013)
 
@@ -179,7 +169,6 @@ https://github.com/jquery/jquery-mobile/issues/3616
 * Support query params
 https://github.com/jquery/jquery-mobile/issues/2859
 
-
 ### Popup
 
 * Chaining popups 
@@ -190,8 +179,6 @@ https://github.com/jquery/jquery-mobile/issues/4743
 PR: https://github.com/jquery/jquery-mobile/pull/4903
 
 ***
-***
-
 
 # 1.6 - Multi-pane loading & history (Q3 2013)
 
@@ -217,16 +204,12 @@ https://github.com/jquery/jquery-mobile/issues/4317
 * Pre-render enhanced markup, ability to just add events - Trigger('eventcreate') to set event bindings to a widget without enhancing the markup - useful if markup is generated pre-enhanced with client-side templating
 https://github.com/jquery/jquery-mobile/issues/4935
 
-
 ### Popup
 
 * Popup doesn't take into account positionTo on resize - look at whether it’s feasbile
 https://github.com/jquery/jquery-mobile/issues/4905
 
-
-
 ***
-
 
 # 1.7 - Front-end refactor (Q4 2013)
 
