@@ -29,7 +29,7 @@ Similar to  Filament Group’s table script: http://filamentgroup.com/lab/respon
 https://github.com/jquery/jquery-mobile/issues/3918
 https://github.com/jquery/jquery-mobile/issues/4851
 
-* Make grid function a widget - Gabriel
+* Make grid function a widget - decision was made to not enhance this since it was created primarily as a utility for nabvar. Look into combining into that?
 https://github.com/jquery/jquery-mobile/issues/2126
 
 * Make page.section widget: can’t enhance header/content/footer with trigger(“create”) - Gabriel
