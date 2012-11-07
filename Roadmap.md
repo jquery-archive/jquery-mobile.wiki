@@ -59,7 +59,7 @@ https://github.com/jquery/jquery-mobile/issues/5045
 * Clear input button option for text inputs - Ghislain
 https://github.com/jquery/jquery-mobile/issues/1834
 
-* File input - basic theming support - Todd
+* [✓] File input - basic theming support - Todd
 https://github.com/jquery/jquery-mobile/issues/5050
 
 * [✓] Select: make optgroup themable with custom menus - Maurice
