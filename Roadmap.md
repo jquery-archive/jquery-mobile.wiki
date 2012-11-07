@@ -25,7 +25,7 @@ Similar to  Filament Group’s table script: http://filamentgroup.com/lab/respon
 
 ### Core
 
-* Make controlgroup function a widget - Gabriel
+* [✓] Make controlgroup function a widget - Gabriel
 https://github.com/jquery/jquery-mobile/issues/3918
 https://github.com/jquery/jquery-mobile/issues/4851
 
@@ -72,7 +72,7 @@ https://github.com/jquery/jquery-mobile/issues/4955
 
 ### Listview 
 
-* Option to start a filtered listview with all items hidden by default = local autocomplete - Jasper/Ghislain
+* [✓] Option to start a filtered listview with all items hidden by default = local autocomplete - Ghislain
 https://github.com/jquery/jquery-mobile/issues/5090
 
 ### Popup 
