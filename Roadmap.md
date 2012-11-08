@@ -95,7 +95,7 @@ https://github.com/jquery/jquery-mobile/pull/2230
 * Tile layout - multiple list items arranged in a floated grid arrangement for photos, products, etc. - fixed width vs. fluid width - media queries to adjust the number per line
 https://github.com/jquery/jquery-mobile/issues/4956
 
-* Mini-Option in checkboxradio & textinput
+* [✓] Mini-Option in checkboxradio & textinput (since this is not about new options we can probably land this in 1.2.)
 https://github.com/jquery/jquery-mobile/issues/4070
 
 ***
