@@ -62,6 +62,7 @@ As the project moves toward a beta and the eventual 1.0 we'll be focusing on pul
 * [Allow dynamic "reloadPage" settings for external url](https://github.com/jquery/jquery-mobile/issues/3559) - drazzib
 * [Allow empty activeBtnClass setting](https://github.com/jquery/jquery-mobile/issues/4811) - TomVanEnckevort
 * [allow to set page to domCache: true after pagecreate event](https://github.com/jquery/jquery-mobile/issues/4052) - pandavault
+* [Check for links with a #href_segment at the end and change transition based on it.](https://github.com/jquery/jquery-mobile/issues/5282) - Marnix_IxD
 
 ## loader
 * [Modal loading message, prevent interaction with page](https://github.com/jquery/jquery-mobile/issues/2036) - SamuelKC 
