@@ -48,7 +48,7 @@ https://github.com/jquery/jquery-mobile/issues/4875
 
 ### Dialog
 
-* Hide X/close button option on dialogs (data-closebtn=”left/right/none”) - Ghislain
+* [✓] Hide X/close button option on dialogs (data-closebtn=”left/right/none”) - Gabriel
 https://github.com/jquery/jquery-mobile/issues/3886
 
 ### Forms
@@ -56,7 +56,7 @@ https://github.com/jquery/jquery-mobile/issues/3886
 * Full width slider demo/option - Jasper
 https://github.com/jquery/jquery-mobile/issues/5045
 
-* Clear input button option for text inputs - Ghislain
+* Clear input button option for text inputs - Jasper
 https://github.com/jquery/jquery-mobile/issues/1834
 
 * [✓] File input - basic theming support - Todd
