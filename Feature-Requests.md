@@ -130,7 +130,7 @@ As the project moves toward a beta and the eventual 1.0 we'll be focusing on pul
 * [Option to configure default icon for listview](https://github.com/jquery/jquery-mobile/issues/4570) - stevegrove
 
 ## navigation
-* [changePage does not honor a 303 redirection](https://github.com/jquery/jquery-mobile/pull/2427) - @alangrafu
+* [changePage does not honor a 303 redirection](https://github.com/jquery/jquery-mobile/pull/2427) - @alangrafu - demo may be sufficient - see comment by @gabrielschulhof right before the issue was first closed
 * [prevent the hiding of the load message after page transition](https://github.com/jquery/jquery-mobile/pull/4156) - @kovrov
 * [boolean data attributes false](https://github.com/jquery/jquery-mobile/pull/3286) - @pehrlich
 * [rewrite base setting](https://github.com/jquery/jquery-mobile/pull/2539) - @ArakTaiRoth
