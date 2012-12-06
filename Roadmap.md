@@ -43,7 +43,7 @@ https://github.com/jquery/jquery-mobile/issues/5009
 * Nav re-factor, work on exposing hooks for tracking in history - Bender
 https://github.com/jquery/jquery-mobile/issues/5091
 
-* Add non-prefixed keyframe properties to make transitions work in IE10 - Jasper
+* [✓] Add non-prefixed keyframe properties to make transitions work in IE10/WP8 - Jasper
 https://github.com/jquery/jquery-mobile/issues/4875
 
 ### Dialog
@@ -56,7 +56,7 @@ https://github.com/jquery/jquery-mobile/issues/3886
 * Full width slider demo/option - Jasper
 https://github.com/jquery/jquery-mobile/issues/5045
 
-* Clear input button option for text inputs - Jasper
+* [✓] Clear input button option for text inputs - Jasper
 https://github.com/jquery/jquery-mobile/issues/1834
 
 * [✓] File input - basic theming support - Todd
