@@ -100,6 +100,7 @@ As the project moves toward a beta and the eventual 1.0 we'll be focusing on pul
 * [Popup doesn't take into account positionTo on resize](https://github.com/jquery/jquery-mobile/issues/4905) - DzenisevichK
 * [Prevent popup from closing when you click outside popup](https://github.com/jquery/jquery-mobile/issues/4727) - arschmitz
 * [fallback alert/confirm on popups](https://github.com/jquery/jquery-mobile/issues/4649) - frequent
+* [limit scroll while popup is open](https://github.com/jquery/jquery-mobile/issues/5070) - damiantaylor
 
 ## navbar
 * [ Add submenu for data-role="navbar"] (https://github.com/jquery/jquery-mobile/issues/1582) -Sumeruter
