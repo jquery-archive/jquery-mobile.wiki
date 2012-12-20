@@ -80,6 +80,11 @@ https://github.com/jquery/jquery-mobile/issues/5090
 * [✓] Option to prevent popup from closing when you click out - Gabriel
 https://github.com/jquery/jquery-mobile/issues/4727
 
+### Slider
+
+* Range - dual handle like UI
+https://github.com/jquery/jquery-mobile/pull/2401
+
 ### Nice to have: 1.3 Stretch features
 
 * Add a slide panel widget that opens a panel to the left/right/top/bottom of the screen and either slides over the page (like a menu) or pushes the page over/down/up (like Facebook's menu)
@@ -124,11 +129,6 @@ https://github.com/jquery/jquery-mobile/issues/4565
 
 * Remote auto-complete demo using listview filter hooks added for 1.2 (Ghislain) 
 https://github.com/jquery/jquery-mobile/issues/5096
-
-### Slider
-
-* Range - dual handle like UI
-https://github.com/jquery/jquery-mobile/pull/2401
 
 ### Theming
 
