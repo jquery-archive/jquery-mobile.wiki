@@ -35,7 +35,7 @@ https://github.com/jquery/jquery-mobile/issues/2126
 * Make page.section widget: can’t enhance header/content/footer with trigger(“create”) - Gabriel
 https://github.com/jquery/jquery-mobile/issues/2215
 
-* All buttons regardless of markup should get active state - Jasper
+* [✓] All buttons regardless of markup should get active state - Gabriel
 https://github.com/jquery/jquery-mobile/issues/5009
 
 ### AJAX navigation
@@ -53,7 +53,7 @@ https://github.com/jquery/jquery-mobile/issues/3886
 
 ### Forms
 
-* Full width slider demo/option - Jasper
+* [✓] Full width slider - Jasper
 https://github.com/jquery/jquery-mobile/issues/5045
 
 * [✓] Clear input button option for text inputs - Jasper
@@ -82,7 +82,7 @@ https://github.com/jquery/jquery-mobile/issues/4727
 
 ### Slider
 
-* Range - dual handle like UI
+* [✓] Range - dual handle like UI - Alex
 https://github.com/jquery/jquery-mobile/pull/2401
 
 ### Nice to have: 1.3 Stretch features
