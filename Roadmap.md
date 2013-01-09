@@ -124,6 +124,7 @@ https://github.com/jquery/jquery-mobile/issues/4022
 
 * Allow all widgets to work outside a page container
 https://github.com/jquery/jquery-mobile/issues/4565
+https://github.com/jquery/jquery-mobile/issues/5429
 
 ### Listview
 
