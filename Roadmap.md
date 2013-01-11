@@ -17,6 +17,17 @@ https://github.com/jquery/jquery-mobile/issues/5093
 
 Similar to  Filament Group’s table script: http://filamentgroup.com/lab/responsive_design_approach_for_complex_multicolumn_data_tables/
 
+## New widget: Slide panel
+
+* [✓] Add a slide panel widget that opens a panel to the left/right of the screen and either slides over the page (like a menu) or pushes the page over/down/up (like Facebook's menu)
+https://github.com/jquery/jquery-mobile/issues/5163
+
+## New widget: Range slider
+
+* [✓] Build on top of slider to add a dual handle slider widget for ranges
+
+
+
 ## Features and enhancements
 
 
@@ -83,10 +94,7 @@ https://github.com/jquery/jquery-mobile/issues/4727
 * [✓] Range - dual handle like UI - Alex
 https://github.com/jquery/jquery-mobile/pull/2401
 
-### New widget: Slide panel
 
-* [✓] Add a slide panel widget that opens a panel to the left/right of the screen and either slides over the page (like a menu) or pushes the page over/down/up (like Facebook's menu)
-https://github.com/jquery/jquery-mobile/issues/5163
 
 
 
