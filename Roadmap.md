@@ -8,7 +8,7 @@
 
 ***
 
-# 1.3.0 - Responsive foundation (Q4 2012)
+# 1.3.0 - Responsive foundation (early 2012)
 
 ## New widget: Responsive table 
 
@@ -19,9 +19,6 @@ Similar to  Filament Group’s table script: http://filamentgroup.com/lab/respon
 
 ## Features and enhancements
 
-### jQuery UI convergence planning and initial work
-
-* Resolve conflicts with UI to allow UI widgets to be mixed in. CSS conflicts are the most pressing.
 
 ### Core
 
@@ -29,8 +26,6 @@ Similar to  Filament Group’s table script: http://filamentgroup.com/lab/respon
 https://github.com/jquery/jquery-mobile/issues/3918
 https://github.com/jquery/jquery-mobile/issues/4851
 
-* Make grid function a widget - decision was made to not enhance this since it was created primarily as a utility for nabvar. Look into combining into that?
-https://github.com/jquery/jquery-mobile/issues/2126
 
 * Make page.section widget: can’t enhance header/content/footer with trigger(“create”) - Gabriel
 https://github.com/jquery/jquery-mobile/issues/2215
@@ -40,7 +35,7 @@ https://github.com/jquery/jquery-mobile/issues/5009
 
 ### AJAX navigation
 
-* Nav re-factor, work on exposing hooks for tracking in history - Bender
+* [✓] Nav re-factor - Bender
 https://github.com/jquery/jquery-mobile/issues/5091
 
 * [✓] Add non-prefixed keyframe properties to make transitions work in IE10/WP8 - Jasper
@@ -67,13 +62,16 @@ https://github.com/jquery/jquery-mobile/issues/4809
 
 ### Grid
 
-* Responsive option for grid modules - Add an option class like ui-responsive to a parent div to make the child grids stack below a certain breakpoint - Jasper/Todd
+* [✓] Responsive option for grid modules - Add an option class like ui-responsive to a parent div to make the child grids stack below a certain breakpoint - Jasper/Todd
 https://github.com/jquery/jquery-mobile/issues/4955
 
 ### Listview 
 
 * [✓] Option to start a filtered listview with all items hidden by default = local autocomplete - Ghislain
 https://github.com/jquery/jquery-mobile/issues/5090
+
+* [✓]Remote auto-complete demo using listview filter hooks added for 1.2 (Ghislain) 
+https://github.com/jquery/jquery-mobile/issues/5096
 
 ### Popup 
 
@@ -85,34 +83,33 @@ https://github.com/jquery/jquery-mobile/issues/4727
 * [✓] Range - dual handle like UI - Alex
 https://github.com/jquery/jquery-mobile/pull/2401
 
-### Nice to have: 1.3 Stretch features
+### New widget: Slide panel
 
-* Add a slide panel widget that opens a panel to the left/right/top/bottom of the screen and either slides over the page (like a menu) or pushes the page over/down/up (like Facebook's menu)
+* [✓] Add a slide panel widget that opens a panel to the left/right of the screen and either slides over the page (like a menu) or pushes the page over/down/up (like Facebook's menu)
 https://github.com/jquery/jquery-mobile/issues/5163
 
-* Add a few more grid types that have non-equal widths - 25/75, 75/25, 25/50/25, 33/66
-https://github.com/jquery/jquery-mobile/issues/5164
-https://github.com/jquery/jquery-mobile/issues/5168
 
-* Key/value pair list type
-https://github.com/jquery/jquery-mobile/pull/2230
 
-* Tile layout - multiple list items arranged in a floated grid arrangement for photos, products, etc. - fixed width vs. fluid width - media queries to adjust the number per line
-https://github.com/jquery/jquery-mobile/issues/4956
+
 
 ***
 
-# 1.4.0 - Scrolling regions & Tabs (Q1 2013)
+# 1.4.0 - Library re-factoring for performance, theming. New Tabs widget (late Q1/early Q2 2013)
 
-## New Plugin: Scrolling region utility
-
-Develop a reliable way to opt browser that support overflow:auto|scroll into scrolling regions, otherwise fall back to scrolling the whole page. Potentially add a hook for a polyfill like iScroll. see Filament Group’s Overthrow: http://filamentgroup.github.com/Overthrow/ 
 
 ## New: Tab widget (based on UI)
 
 Plan to pulling in the UI tab widget and modifying it to use the new theme framework and be shared across both libraries. This will serve as a POC for how to move forward on all widget integration.
 
 ## Features and enhancements
+
+### Re-factoring and jQuery UI convergence initial work
+
+* Re-factor all widgets for consistency, better performance
+* Re-work all CSS to reduce markup decoration, work w/o JS, simplifying theming system
+* Switch to vector icons
+* Resolve conflicts with UI to allow UI widgets to be mixed in. CSS conflicts are the most pressing.
+
 
 ### AJAX Nav
 
@@ -126,10 +123,18 @@ https://github.com/jquery/jquery-mobile/issues/4022
 https://github.com/jquery/jquery-mobile/issues/4565
 https://github.com/jquery/jquery-mobile/issues/5429
 
+
+
+
 ### Listview
 
-* Remote auto-complete demo using listview filter hooks added for 1.2 (Ghislain) 
-https://github.com/jquery/jquery-mobile/issues/5096
+* Key/value pair list type
+https://github.com/jquery/jquery-mobile/pull/2230
+
+* Tile layout - multiple list items arranged in a floated grid arrangement for photos, products, etc. - fixed width vs. fluid width - media queries to adjust the number per line
+https://github.com/jquery/jquery-mobile/issues/4956
+
+
 
 ### Theming
 
@@ -141,6 +146,12 @@ https://github.com/jquery/jquery-mobile/issues/3750
 * Benchmark various aspects of performance so we can instrument across devices
 
 Deprecate nested lists? alternative?
+
+
+## Stretch: Scrolling region utility
+
+Develop a reliable way to opt browser that support overflow:auto|scroll into scrolling regions, otherwise fall back to scrolling the whole page. Potentially add a hook for a polyfill like iScroll. see Filament Group’s Overthrow: http://filamentgroup.github.com/Overthrow/ 
+
 
 ***
 
