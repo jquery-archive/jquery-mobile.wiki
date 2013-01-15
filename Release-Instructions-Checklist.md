@@ -5,9 +5,8 @@
    *  docs/pages/page-anatomy.html there are two paragraphs in that document that need to be updated
    *  docs/pages/page-template.html
    *  docs/pages/multipage-template.html
-* Update docs/pages/page-anatomy.html JQM and jQuery versions in the text paragraph
-* Update docs/about/getting-started.html JQM and jQuery versions in the text paragraph
-* Update supported versions of jQuery core
+* Update docs/pages/page-anatomy.html JQM and jQuery core versions in the text paragraph
+* Update docs/about/getting-started.html JQM and jQuery core versions in the text paragraph
 * Update supported platforms in docs/about/platforms.html
 * Update version in README.md
 * Update version.txt to stable version information for this release. This is important as jquerymobile.com uses this to build the /demos/release-version and redirect both /demo and /demos to the correct area.
