@@ -1,4 +1,5 @@
 # Widget options
+## Options
 During _create(), all options must be applied unconditionally. This can be done by calling _setOption() for each this.options. If two options are not orthogonal,
 	- the same code will be executed twice
 	- the values may not be consistent (i.e., if option1 = x, option2 cannot = y -> which one takes precedence? We need to decide and then document)
