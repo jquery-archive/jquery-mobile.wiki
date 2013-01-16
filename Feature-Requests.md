@@ -129,7 +129,7 @@ As the project moves toward a beta and the eventual 1.0 we'll be focusing on pul
 * [trigger events when listview filter starts/stops](https://github.com/jquery/jquery-mobile/issues/3163)
 * [Make it possible to set iconpos="left" on list items](https://github.com/jquery/jquery-mobile/pull/3157)
 * [Option to configure default icon for listview](https://github.com/jquery/jquery-mobile/issues/4570) - stevegrove
-* [option to group all #'s together in single group](https://github.com/jquery/jquery-mobile/issues/5450) - markusweb
+
 
 ## navigation
 * [changePage does not honor a 303 redirection](https://github.com/jquery/jquery-mobile/pull/2427) - @alangrafu - demo may be sufficient - see comment by @gabrielschulhof right before the issue was first closed
