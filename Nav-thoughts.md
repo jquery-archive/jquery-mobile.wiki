@@ -18,12 +18,18 @@ Another thought (method name is irrelevant):
 // whereTo:
 //  - if boolean, then true means back, false means forward
 //  - if string, it's the URL
-//  - if undefined, it's empty, and deepLink must be false, and the semantics are to simply move to a 
-//    dialogHashKey state off the current location
+//  - if undefined, it's empty, and deepLink must be false,
+//    and the semantics are to simply move to a dialogHashKey
+//    state off the current location
 // deepLink: boolean
 // whenDone: deferred:
-//  - success is called when the browser history has been created and the hashchange/popstate/whatever events have all passed
-//  - failure is called when a default ( such as beforenavigate) has been prevented. In this case, the browser history entry is the same as it was when this method was called.
+//  - success is called when the browser history has been
+//    created and the hashchange/popstate/whatever events
+//    have all passed
+//  - failure is called when a default (such as
+//    beforenavigate) has been prevented. In this case, the
+//    browser history entry is the same as it was when this
+//    method was called.
 $.mobile.go( whereTo, deepLink, whenDone ) {
 }
 ```
