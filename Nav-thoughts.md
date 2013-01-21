@@ -14,7 +14,7 @@ I think our ultimate goal should be to have our elements call this method in one
 Then, we can concentrate our navigation-when-history-is-disabled, stale-dialogHashKey-reuse, initial-url-has-dialogHashKey-corner-case and whatever else into this one place.
 
 Another thought (method name is irrelevant):
-```
+```javascript
 // whereTo:
 //  - if boolean, then true means back, false means forward
 //  - if string, it's the URL
