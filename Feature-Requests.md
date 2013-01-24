@@ -182,6 +182,7 @@ As the project moves toward a beta and the eventual 1.0 we'll be focusing on pul
 * [suggestion: standard width for < select > field](https://github.com/jquery/jquery-mobile/issues/1518) - frequent
 * [Non-Native Select-menu, select all/none button](https://github.com/jquery/jquery-mobile/issues/3570) - eugenb1
 * [Support native multiple selectmenu](https://github.com/jquery/jquery-mobile/issues/3946) - corradolab
+* [Support data-filter for Non-Native Select-menu](https://github.com/jquery/jquery-mobile/issues/5522) - poonkave
 
 ## slider
 * [input range step support](https://github.com/jquery/jquery-mobile/pull/620) - a2ikm - slider step-wise movement
