@@ -21,6 +21,7 @@ As the project moves toward a beta and the eventual 1.0 we'll be focusing on pul
 * [telephone icon for css sprites](https://github.com/jquery/jquery-mobile/issues/1377) - phillpafford
 * [pencil icon for css sprites](https://github.com/jquery/jquery-mobile/issues/2549) - bernesto
 * map and directions icons for css sprites - istrasoft
+* [Big three-bar icon for standard Panel showing](https://github.com/jquery/jquery-mobile/issues/5562) - salamanders
 
 ## icon download builder 
 * custom icon-css-sprite and corresponding JQM.css - maybe as part of the download builder - frequent
