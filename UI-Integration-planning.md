@@ -14,3 +14,7 @@ Need to review the mobile core. lots of problems here.
 
 # Widget things to look for and fix
 * look for places we can use uniqueID in our widgets this will be in ui core.
+
+# on the UI side
+*working on killing zIndex()
+* slimming down ui core. 
