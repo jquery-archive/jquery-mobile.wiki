@@ -211,6 +211,7 @@ As the project moves forward, feature pull requests will be recorded here for fu
 ## theme system
 * [Icons based on CSS](https://github.com/jquery/jquery-mobile/issues/issue/43) - toddparker 
 * [Add selected jQuery-UI layout helper-classes](https://github.com/jquery/jquery-mobile/issues/1638) - stevenblack 
+* Avoid hard coding theme names in JS. Always use theme options we can easily override. IE: too much "a" or "c" themes in the JS code ! - efusien
 
 ## layout grids
 * [Grid reflow](https://github.com/jquery/jquery-mobile/issues/3952) - Trott 
