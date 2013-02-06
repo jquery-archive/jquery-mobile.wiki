@@ -88,6 +88,7 @@ As the project moves forward, feature pull requests will be recorded here for fu
 * [Make it possible to have a link inside checkbox label](https://github.com/jquery/jquery-mobile/issues/3595) - pclinger
 * [Auto switch between horizontal and vertical layout](https://github.com/jquery/jquery-mobile/issues/5046#issuecomment-8757179)
 * [Decimals in sliders] (https://github.com/jquery/jquery-mobile/issues/5074)
+* [Treeview with checkboxes] (https://github.com/jquery/jquery-mobile/issues/5604)
 
 ## form elements (specific)
 * [Need to style file upload in form](https://github.com/jquery/jquery-mobile/issues/2426) - kurteknikk 
