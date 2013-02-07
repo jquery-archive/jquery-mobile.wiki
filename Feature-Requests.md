@@ -235,6 +235,7 @@ As the project moves forward, feature pull requests will be recorded here for fu
 * [signature ability with touch] (https://github.com/jquery/jquery-mobile/issues/1255) - phillpafford
 * [Add to Homescreen mobile Popup/Notification/Bubble] (http://code.google.com/p/mobile-bookmark-bubble/) - phillpafford
 * [Table / grid, basic jqm look & feel, or possibly with sorting/paging] (http://jsfiddle.net/Be6UM/) - digbyk
+* [Treeview with checkboxes](https://github.com/jquery/jquery-mobile/issues/5604) - mikael-duus
 
 ## build scripts
 * [Create a nightly JS file for easy testing](https://github.com/jquery/jquery-mobile/issues/602) - Done - kurteknikk 
