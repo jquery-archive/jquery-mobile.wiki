@@ -22,6 +22,8 @@
 * Make sure the ribbon for the demos with the release number displays correctly (value and format)
 * Make sure the docs footer displays correctly (value)
 
+* Upload release to Microsoft CDN
+
 ## New Year 
 When a new year comes, the following files need to be updated:
 * LICENSE-INFO.txt
