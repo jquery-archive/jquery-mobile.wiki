@@ -12,7 +12,7 @@
 
 ## New widget: Responsive table 
 
-Make tabular data tables responsive by hiding and showing columns based on screen width and adding a chooser to let users control what columns they are viewing. 
+* [✓] Make tabular data tables responsive by hiding and showing columns based on screen width and adding a chooser to let users control what columns they are viewing. 
 https://github.com/jquery/jquery-mobile/issues/5093
 
 Similar to  Filament Group’s table script: http://filamentgroup.com/lab/responsive_design_approach_for_complex_multicolumn_data_tables/
@@ -36,10 +36,6 @@ https://github.com/jquery/jquery-mobile/issues/5163
 * [✓] Make controlgroup function a widget - Gabriel
 https://github.com/jquery/jquery-mobile/issues/3918
 https://github.com/jquery/jquery-mobile/issues/4851
-
-
-* Make page.section widget: can’t enhance header/content/footer with trigger(“create”) - Gabriel
-https://github.com/jquery/jquery-mobile/issues/2215
 
 * [✓] All buttons regardless of markup should get active state - Gabriel
 https://github.com/jquery/jquery-mobile/issues/5009
@@ -95,11 +91,6 @@ https://github.com/jquery/jquery-mobile/issues/4727
 https://github.com/jquery/jquery-mobile/pull/2401
 
 
-
-
-
-
-
 ***
 
 # 1.4.0 - Library re-factoring for performance, theming. New Tabs widget (late Q1/early Q2 2013)
@@ -107,7 +98,7 @@ https://github.com/jquery/jquery-mobile/pull/2401
 
 ## New: Tab widget (based on UI)
 
-Plan to pulling in the UI tab widget and modifying it to use the new theme framework and be shared across both libraries. This will serve as a POC for how to move forward on all widget integration.
+Plan to pulling in the UI tab widget and modifying it to use the new theme framework and be shared across both libraries. This will serve as a POC for how to move forward on all widget integration. https://github.com/jquery/jquery-mobile/issues/5467
 
 ## Features and enhancements
 
@@ -131,17 +122,23 @@ https://github.com/jquery/jquery-mobile/issues/4022
 https://github.com/jquery/jquery-mobile/issues/4565
 https://github.com/jquery/jquery-mobile/issues/5429
 
+* Make page.section widget: can’t enhance header/content/footer with trigger(“create”)
+https://github.com/jquery/jquery-mobile/issues/2215
 
 
+### Filter
+
+* Change listview.filter in a generic widget extension - use filter for listview, table and custom select https://github.com/jquery/jquery-mobile/issues/5629 
 
 ### Listview
 
+* Deprecate nested lists? alternative: collapsible LI? https://github.com/jquery/jquery-mobile/issues/5415
+
 * Key/value pair list type
-https://github.com/jquery/jquery-mobile/pull/2230
+https://github.com/jquery/jquery-mobile/pull/2230 - demo or framework CSS?
 
 * Tile layout - multiple list items arranged in a floated grid arrangement for photos, products, etc. - fixed width vs. fluid width - media queries to adjust the number per line
-https://github.com/jquery/jquery-mobile/issues/4956
-
+https://github.com/jquery/jquery-mobile/issues/4956 - We already added a demo for this in 1.3
 
 
 ### Theming
@@ -153,12 +150,12 @@ https://github.com/jquery/jquery-mobile/issues/3750
 
 * Benchmark various aspects of performance so we can instrument across devices
 
-Deprecate nested lists? alternative?
 
+### Stretch: Scrolling region utility
 
-## Stretch: Scrolling region utility
+Develop a reliable way to opt browser that support overflow:auto|scroll into scrolling regions, otherwise fall back to scrolling the whole page. Potentially add a hook for a polyfill like iScroll. See Filament Group’s Overthrow: http://filamentgroup.github.com/Overthrow/ 
 
-Develop a reliable way to opt browser that support overflow:auto|scroll into scrolling regions, otherwise fall back to scrolling the whole page. Potentially add a hook for a polyfill like iScroll. see Filament Group’s Overthrow: http://filamentgroup.github.com/Overthrow/ 
+* Use the scrolling region utility for the panel widget https://github.com/jquery/jquery-mobile/issues/5493
 
 
 ***
