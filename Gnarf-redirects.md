@@ -1,0 +1,1 @@
+Redirect from the old release view URLS (http://jquerymobile.com/demos/1.2.0/) to the new (view.jquerymobile.com/1.2.0)
