@@ -146,9 +146,16 @@ https://github.com/jquery/jquery-mobile/issues/4956 - We already added a demo fo
 * Add active states per swatch instead of global, update ThemeRoller to accommodate
 https://github.com/jquery/jquery-mobile/issues/3750
 
+
 ### Performance suite
 
 * Benchmark various aspects of performance so we can instrument across devices
+
+
+## Dialogs
+
+* Deprecate dialogs
+* Add option "dialog" to page widget to apply dialog styling
 
 
 ### Stretch: Scrolling region utility
