@@ -132,7 +132,7 @@ https://github.com/jquery/jquery-mobile/issues/2215
 
 ### Listview
 
-* Deprecate nested lists? alternative: collapsible LI? https://github.com/jquery/jquery-mobile/issues/5415
+* Deprecate nested lists? alternative: collapsible LI? https://github.com/jquery/jquery-mobile/issues/5539
 
 * Key/value pair list type
 https://github.com/jquery/jquery-mobile/pull/2230 - demo or framework CSS?
