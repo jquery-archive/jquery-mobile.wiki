@@ -196,6 +196,7 @@ https://github.com/jquery/jquery-mobile/issues/2859
 https://github.com/jquery/jquery-mobile/issues/4806
 
 * Popup reverse transitions
+https://github.com/jquery/jquery-mobile/issues/5134
 https://github.com/jquery/jquery-mobile/issues/4743
 PR: https://github.com/jquery/jquery-mobile/pull/4903
 
