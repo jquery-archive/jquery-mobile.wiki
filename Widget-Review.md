@@ -1,5 +1,8 @@
 # Widget options
 ## Options
+
+Is it feasible to have option-driven widget initialization? That is, during _create() we merely arrange the DOM element, and we do not consult the options at all. Then, we loop over all the options and set each one. This has the effect of initializing the widget while reusing the option-setting code at initialization time and forcing us to make each option settable on-the-fly.
+
 During _create(), all options must be applied unconditionally. This can be done by calling _setOption() for each this.options. If two options are not orthogonal,
 	- the same code will be executed twice
 	- the values may not be consistent (i.e., if option1 = x, option2 cannot = y -> which one takes precedence? We need to decide and then document)
@@ -12,7 +15,7 @@ Option demultiplexing is generally OK, but we need to get rid of the [exceptions
 
 Possible solution for non-orthogonal options:
 During _create():
-We copy this.options, then we null-out all its values, and we call this._setOptions( copyOfOptions ). That will result in unconditionality and widgets that have non-orthogonal options can override the default implementation of _setOptions() which simply iterates over the options and calls _setOption() with each option. This subclassed version of _setOptions() can then chain up to the superclass with the reduced set of options (those that are orthogonal).
+We copy this.options, then we null-out all its values, and we call this._setOptions( copyOfOptions ). That will result in unconditionality and widgets that have non-orthogonal options can override the default implementation of _setOptions() which, as implemented in the widget factory simply iterates over the options and calls _setOption() with each option. This subclassed version of _setOptions() can then chain up to the superclass with the reduced set of options (those that are orthogonal).
 
 This is not good performance-wise, because we do a lot of going through a lot of functions in various widgets instead of dealing with the options in-widget. OTOH, it's much cleaner and more consistent.
 
