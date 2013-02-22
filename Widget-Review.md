@@ -21,4 +21,7 @@ using on vs _on for elements which will be destroyed
  
 how to do one with _on ?
 
-
+## Tasks
+- Implement widget() for all widgets, because we also need to
+- Rename ui-disabled to ui-state-disabled, because the widget factory automatically adds that class to the element returned by widget()
+- The widget factory provides two methods: enable() and disable() - both are implemented via calls to _setOption( "disabled", newValue ). So, instead of writing our own enable() and disable() functions, we should write our own handler for the "disabled" option, if the above facilities are insufficient for a widget.
