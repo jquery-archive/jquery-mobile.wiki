@@ -19,6 +19,16 @@ We copy this.options, then we null-out all its values, and we call this._setOpti
 
 This is not good performance-wise, because we do a lot of going through a lot of functions in various widgets instead of dealing with the options in-widget. OTOH, it's much cleaner and more consistent.
 
+## Random thoughts
+
+We should not assume that the widget is based on an input like we do with slider. Currently, to use the slider with a div you have to add attributes min, max, and step, which are invalid for a div. Does the spec forbid us from using such attributes, or does it simply stipulate that they be ignored if present?
+
+If it's not based on a div, where does the value go? Do we sync a DOM attribute with the value?
+
+We should have a standard for creating the outermost div:
+- if the widget is based on a div, use that div, otherwise
+- if the widget is based on an input, wrap that input in the widget's outermost div
+
 ## Questions that need answering before we start
 using on vs _on for elements which will be destroyed
  
