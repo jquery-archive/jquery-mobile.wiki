@@ -89,6 +89,7 @@ As the project moves forward, feature pull requests will be recorded here for fu
 * [Auto switch between horizontal and vertical layout](https://github.com/jquery/jquery-mobile/issues/5046#issuecomment-8757179)
 * [Decimals in sliders] (https://github.com/jquery/jquery-mobile/issues/5074)
 * [Treeview with checkboxes] (https://github.com/jquery/jquery-mobile/issues/5604)
+* [Self Identifying widget] (https://github.com/jquery/jquery-mobile/issues/5729)
 
 ## form elements (specific)
 * [Need to style file upload in form](https://github.com/jquery/jquery-mobile/issues/2426) - kurteknikk 
