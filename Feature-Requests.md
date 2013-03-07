@@ -243,3 +243,6 @@ As the project moves forward, feature pull requests will be recorded here for fu
 * [Add a compilation feature in Makefile to check for jQuery version](https://github.com/jquery/jquery-mobile/issues/issue/431) - bgrande 
 * [Make should build into a directory](https://github.com/jquery/jquery-mobile/issues#issue/1177) - Done - eddiemonge 
 * Access to resetActivePageHeight() 
+
+## Panels
+* [Floating Panels/ Fixed Panels](https://github.com/jquery/jquery-mobile/issues/5741) - poonkave
