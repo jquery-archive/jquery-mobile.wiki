@@ -4,7 +4,7 @@ As the project moves forward, feature pull requests will be recorded here for fu
 * Feature identification / description - github user handle
 
 ## [Make jQuery Mobile independent from jQuery UI](https://github.com/jquery/jquery-mobile/issues/5777)
-Like they say in this post: http://forum.jquery.com/topic/overriding-jquery-mobile-default-styles -- using jQuery Mobile's built-in UI widgets are great for initial prototyping but most people have their own designs for their apps. Therefore, if we could make jQuery Mobile independent from jQuery UI so that developers won't have to go to such [lengths disabling stuff](http://stackoverflow.com/questions/10014609/how-to-stop-jqm-from-styling-a-page), that would be great. - wuggy
+http://forum.jquery.com/topic/overriding-jquery-mobile-default-styles - wuggy
 
 ## collapsible
 * On a collapsible set with content long enough to require scrolling, when you click another collapsible header, it expands in-place, where it should scroll to the top of the new content. Example: in iOS, I have a collapsible set with several headers and each one is a little lengthy. When I scroll to the bottom of one and expand the next section, instead of the browser scrolling up to start at the beginning of the expanded content, the scroll position stays put and I see the middle of the new content. - zephster
