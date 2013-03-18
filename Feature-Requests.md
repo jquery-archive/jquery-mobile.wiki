@@ -203,6 +203,7 @@ As the project moves forward, feature pull requests will be recorded here for fu
 * [data-corners="false" specifyable on input elements](https://github.com/jquery/jquery-mobile/issues/4764) - frequent
 * [Clear button option for text inputs](https://github.com/jquery/jquery-mobile/issues/1834) - adickson
 * [Add "clearField" event when clearing input type="search"](https://github.com/jquery/jquery-mobile/issues/4683) - commadelimited
+* [additional clear-button options](https://github.com/jquery/jquery-mobile/issues/5774) - ray007
 
 ## labels
 * data-label="label for element" (the ability to generate labels on the fly instead of hard coding them) Use case: I use placeholders instead of labels on smaller devices and labels on larger devices
