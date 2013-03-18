@@ -66,7 +66,7 @@ As the project moves forward, feature pull requests will be recorded here for fu
 * [Allow empty activeBtnClass setting](https://github.com/jquery/jquery-mobile/issues/4811) - TomVanEnckevort
 * [allow to set page to domCache: true after pagecreate event](https://github.com/jquery/jquery-mobile/issues/4052) - pandavault
 * [Check for links with a #href_segment at the end and change transition based on it.](https://github.com/jquery/jquery-mobile/issues/5282) - Marnix_IxD
-* [Cleaner separation between the "jQuery for mobile" bit, and the themes bit (i.e. moving the latter into a new project called jQuery Mobile UI)](https://github.com/jquery/jquery-mobile/issues/5777) - wuggy
+* [Cleaner separation between the "jQuery for mobile" bit and the themes bit (i.e. moving the latter into a new project called jQuery Mobile UI)](https://github.com/jquery/jquery-mobile/issues/5777) - wuggy
 
 ## loader
 * [Modal loading message, prevent interaction with page](https://github.com/jquery/jquery-mobile/issues/2036) - SamuelKC 
