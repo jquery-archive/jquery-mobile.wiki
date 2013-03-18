@@ -3,9 +3,6 @@ As the project moves forward, feature pull requests will be recorded here for fu
 ### Format
 * Feature identification / description - github user handle
 
-## [Make jQuery Mobile independent from jQuery UI](https://github.com/jquery/jquery-mobile/issues/5777)
-http://forum.jquery.com/topic/overriding-jquery-mobile-default-styles - wuggy
-
 ## collapsible
 * On a collapsible set with content long enough to require scrolling, when you click another collapsible header, it expands in-place, where it should scroll to the top of the new content. Example: in iOS, I have a collapsible set with several headers and each one is a little lengthy. When I scroll to the bottom of one and expand the next section, instead of the browser scrolling up to start at the beginning of the expanded content, the scroll position stays put and I see the middle of the new content. - zephster
 * [content formatting like listviews in collapsible headers] (https://github.com/jquery/jquery-mobile/issues/4626) - vpxavier
@@ -69,6 +66,8 @@ http://forum.jquery.com/topic/overriding-jquery-mobile-default-styles - wuggy
 * [Allow empty activeBtnClass setting](https://github.com/jquery/jquery-mobile/issues/4811) - TomVanEnckevort
 * [allow to set page to domCache: true after pagecreate event](https://github.com/jquery/jquery-mobile/issues/4052) - pandavault
 * [Check for links with a #href_segment at the end and change transition based on it.](https://github.com/jquery/jquery-mobile/issues/5282) - Marnix_IxD
+* [Make jQuery Mobile independent from jQuery UI](https://github.com/jquery/jquery-mobile/issues/5777)
+http://forum.jquery.com/topic/overriding-jquery-mobile-default-styles - wuggy
 
 ## loader
 * [Modal loading message, prevent interaction with page](https://github.com/jquery/jquery-mobile/issues/2036) - SamuelKC 
