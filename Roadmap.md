@@ -95,6 +95,7 @@ https://github.com/jquery/jquery-mobile/pull/2401
 
 # 1.4.0 - Library re-factoring for performance, theming. New Tabs widget (late Q1/early Q2 2013)
 
+Detailed 1.4 planning note here: [1.4 wiki page](https://github.com/jquery/jquery-mobile/wiki/1.4-planning)
 
 ## New: Tab widget (based on UI)
 
@@ -132,14 +133,10 @@ https://github.com/jquery/jquery-mobile/issues/2215
 
 ### Listview
 
-* Deprecate nested lists? alternative: collapsible LI? https://github.com/jquery/jquery-mobile/issues/5539
+* Deprecate nested lists. alternative: collapsible LI? https://github.com/jquery/jquery-mobile/issues/5539
 
 * Key/value pair list type
 https://github.com/jquery/jquery-mobile/pull/2230 - demo or framework CSS?
-
-* Tile layout - multiple list items arranged in a floated grid arrangement for photos, products, etc. - fixed width vs. fluid width - media queries to adjust the number per line
-https://github.com/jquery/jquery-mobile/issues/4956 - We already added a demo for this in 1.3
-
 
 ### Theming
 
@@ -154,7 +151,6 @@ https://github.com/jquery/jquery-mobile/issues/3750
 
 ## Dialogs
 
-* Deprecate dialogs
 * Add option "dialog" to page widget to apply dialog styling
 
 
