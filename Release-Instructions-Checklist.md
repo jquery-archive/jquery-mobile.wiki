@@ -30,7 +30,7 @@
 
 To perform a test deploy:
 
-1. change the version in the `package.json`` file
+1. change the version in the `package.json` file
 1. `grunt deploy`
 
 ### Do the release
