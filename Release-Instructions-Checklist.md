@@ -29,6 +29,7 @@
 ### Test deploy
 
 To perform a test deploy:
+
 1. change the version in the ```package.json``` file
 1. ```grunt deploy```
 
@@ -40,11 +41,13 @@ grunt release --releaseBranch=<current-branch> --releaseVersion=<version-to-rele
 ```
 
 This will assert:
+
 * that you're on the branch you say you want to release from
 * that your workspace is clean of any pending modifications
 * that you're not attempting to release a pre version
 
 Once all theses checks have passed it will:
+
 * Change the `package.json` version to the one specified in the `releaseVersion` parameter
 * Commit the version change
 * Tag the repo with `releaseVersion`
