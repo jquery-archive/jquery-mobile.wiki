@@ -58,7 +58,10 @@ Once all theses checks have passed it will:
 
 **NOTE: The last step is manual**
 
-You still need to push manually to the central repo.
+You still need to push manually to the central repo, both the branch and the new tag:
+
+1. `git push origin <current-branch>`
+1. `git push origin <version-to-release`
 
 ## New Year 
 When a new year comes, the following files need to be updated:
