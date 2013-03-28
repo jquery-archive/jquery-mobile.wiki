@@ -54,6 +54,7 @@ Once all theses checks have passed it will:
 * Commit the version change
 
 **NOTE: The last step is manual**
+
 You still need to push manually to the central repo.
 
 ## New Year 
