@@ -133,7 +133,7 @@ As the project moves forward, feature pull requests will be recorded here for fu
 * [trigger events when listview filter starts/stops](https://github.com/jquery/jquery-mobile/issues/3163)
 * [Make it possible to set iconpos="left" on list items](https://github.com/jquery/jquery-mobile/pull/3157)
 * [Option to configure default icon for listview](https://github.com/jquery/jquery-mobile/issues/4570) - stevegrove
-
+* [Support arbitrary filtering via exposing a method filtering items based on a callback](https://github.com/jquery/jquery-mobile/issues/5930) 
 
 ## navigation
 * [Pull down to refresh / Pull up to load more](https://github.com/jquery/jquery-mobile/issues/5479)
