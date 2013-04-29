@@ -105,6 +105,7 @@ As the project moves forward, feature pull requests will be recorded here for fu
 * [Prevent popup from closing when you click outside popup](https://github.com/jquery/jquery-mobile/issues/4727) - arschmitz
 * [fallback alert/confirm on popups](https://github.com/jquery/jquery-mobile/issues/4649) - frequent
 * [limit scroll while popup is open](https://github.com/jquery/jquery-mobile/issues/5070) - damiantaylor
+* [Creating a possibility to have horizontal forms in popups](https://github.com/jquery/jquery-mobile/issues/5946)
 
 ## navbar
 * [ Add submenu for data-role="navbar"] (https://github.com/jquery/jquery-mobile/issues/1582) -Sumeruter
