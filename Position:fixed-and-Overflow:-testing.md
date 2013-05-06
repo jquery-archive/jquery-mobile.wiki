@@ -164,3 +164,5 @@ Overflow, Zoom - Scrolling works, but no momentum
 
 Overflow, no Zoom - Scrolling works, but no momentum
 
+### Meego 1.2
+Fixed: not supported
