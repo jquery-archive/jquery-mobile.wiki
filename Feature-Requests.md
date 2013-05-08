@@ -250,3 +250,6 @@ As the project moves forward, feature pull requests will be recorded here for fu
 ## Panels
 * [Floating Panels/ Fixed Panels](https://github.com/jquery/jquery-mobile/issues/5741) - poonkave
 * [Panel slide drag and snap back](https://github.com/jquery/jquery-mobile/issues/5876) - renatosousafilho
+
+## table widget
+* [Column-Toggle Table Widget: hide the columnBtn](https://github.com/jquery/jquery-mobile/issues/5915) - GavoteLtd
