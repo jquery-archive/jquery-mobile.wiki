@@ -8,7 +8,7 @@
 
 ***
 
-# 1.3.0 - Responsive foundation (early 2013)
+# 1.3.0 - Responsive foundation (early 2013- complete)
 
 ## New widget: Responsive table 
 
