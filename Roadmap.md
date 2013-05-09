@@ -110,6 +110,19 @@ Plan to pulling in the UI tab widget and modifying it to use the new theme frame
 * Switch to vector icons
 * Resolve conflicts with UI to allow UI widgets to be mixed in. CSS conflicts are the most pressing.
 
+### Markup and style - simplification, speed and extensibility
+
+* Markup and CSS re-factor to simplify to eliminate/reduce the need for JS to decorate the markup. May require dropping the grade on older platforms.
+
+* Class configuration per widget: be able to choose what classes are applied based on structural styles. Need to deal with things like corners where they are applied based on complex rules. 
+https://github.com/jquery/jquery-mobile/issues/4630
+
+
+### Icon system re-think 
+
+* Use external sets, font icons, remove the discs behind icons, etc. - see Filament Group’s Unicon for SVG based graphics with PNG fallback
+
+
 
 ### AJAX Nav
 
@@ -230,16 +243,3 @@ https://github.com/jquery/jquery-mobile/issues/4935
 https://github.com/jquery/jquery-mobile/issues/4905
 
 ***
-
-# 1.7 - Front-end refactor (TBD)
-
-## Icon system re-think 
-
-* Use external sets, font icons, remove the discs behind icons, etc. - see Filament Group’s Unicon for SVG based graphics with PNG fallback
-
-## Markup and style - simplification, speed and extensibility
-
-* Markup and CSS re-factor to simplify to eliminate/reduce the need for JS to decorate the markup. May require dropping the grade on older platforms.
-
-* Class configuration per widget: be able to choose what classes are applied based on structural styles. Need to deal with things like corners where they are applied based on complex rules. 
-https://github.com/jquery/jquery-mobile/issues/4630
