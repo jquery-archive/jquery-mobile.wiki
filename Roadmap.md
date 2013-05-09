@@ -93,7 +93,7 @@ https://github.com/jquery/jquery-mobile/pull/2401
 
 ***
 
-# 1.4.0 - Library re-factoring for performance, theming. New Tabs widget (late Q1/early Q2 2013)
+# 1.4.0 - Library re-factoring for performance, theming. New Tabs widget (Q2 2013)
 
 Detailed 1.4 planning note here: [1.4 wiki page](https://github.com/jquery/jquery-mobile/wiki/1.4-planning)
 
@@ -154,16 +154,11 @@ https://github.com/jquery/jquery-mobile/issues/3750
 * Add option "dialog" to page widget to apply dialog styling
 
 
-### Stretch: Scrolling region utility
-
-Develop a reliable way to opt browser that support overflow:auto|scroll into scrolling regions, otherwise fall back to scrolling the whole page. Potentially add a hook for a polyfill like iScroll. See Filament Group’s Overthrow: http://filamentgroup.github.com/Overthrow/ 
-
-* Use the scrolling region utility for the panel widget https://github.com/jquery/jquery-mobile/issues/5493
 
 
 ***
 
-# 1.5 - Carousel (Q2 2013)
+# 1.5 - Carousel (Q3 2013)
 
 ## New Plugin: Touch Carousel
 
@@ -196,9 +191,16 @@ https://github.com/jquery/jquery-mobile/issues/5134
 https://github.com/jquery/jquery-mobile/issues/4743
 PR: https://github.com/jquery/jquery-mobile/pull/4903
 
+### Stretch: Scrolling region utility
+
+Develop a reliable way to opt browser that support overflow:auto|scroll into scrolling regions, otherwise fall back to scrolling the whole page. Potentially add a hook for a polyfill like iScroll. See Filament Group’s Overthrow: http://filamentgroup.github.com/Overthrow/ 
+
+* Use the scrolling region utility for the panel widget https://github.com/jquery/jquery-mobile/issues/5493
+
+
 ***
 
-# 1.6 - Multi-pane loading & history (Q3 2013)
+# 1.6 - Multi-pane loading & history (Q4 2013)
 
 ## New Plugin: Fetchlink utility
 
@@ -229,7 +231,7 @@ https://github.com/jquery/jquery-mobile/issues/4905
 
 ***
 
-# 1.7 - Front-end refactor (Q4 2013)
+# 1.7 - Front-end refactor (TBD)
 
 ## Icon system re-think 
 
