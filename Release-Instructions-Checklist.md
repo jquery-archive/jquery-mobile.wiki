@@ -22,7 +22,6 @@
 * Make sure the ribbon for the demos with the release number displays correctly (value and format)
 * Make sure the docs footer displays correctly (value)
 * Update the page at http://code.jquery.com/ manually
-
 * Upload release to Microsoft CDN
 
 ## How to release with grunt (starting at 1.3-stable)
