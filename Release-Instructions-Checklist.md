@@ -21,6 +21,7 @@
 * Update version and supported browsers on Platform page
 * Make sure the ribbon for the demos with the release number displays correctly (value and format)
 * Make sure the docs footer displays correctly (value)
+* Update the page at http://code.jquery.com/ manually
 
 * Upload release to Microsoft CDN
 
