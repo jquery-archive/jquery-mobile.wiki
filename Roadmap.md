@@ -42,9 +42,6 @@ https://github.com/jquery/jquery-mobile/issues/4630
 
 ### AJAX Nav
 
-* Allow the first page to be removed from the DOM
-https://github.com/jquery/jquery-mobile/issues/4050
-
 * Create TransitionHandler object and expose it as an API
 https://github.com/jquery/jquery-mobile/issues/4022
 
@@ -109,6 +106,9 @@ https://github.com/jquery/jquery-mobile/issues/3616
 
 * Support query params
 https://github.com/jquery/jquery-mobile/issues/2859
+
+* Allow the first page to be removed from the DOM
+https://github.com/jquery/jquery-mobile/issues/4050
 
 ### Popup
 
