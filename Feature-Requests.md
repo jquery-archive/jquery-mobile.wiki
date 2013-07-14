@@ -70,6 +70,7 @@ As the project moves forward, feature pull requests will be recorded here for fu
 ## loader
 * [Modal loading message, prevent interaction with page](https://github.com/jquery/jquery-mobile/issues/2036) - SamuelKC 
 * [Loading Overlay](https://github.com/jquery/jquery-mobile/issues/4789) - blowsie
+* [Don't show loader on devices with fast connection (desktop)](https://github.com/jquery/jquery-mobile/issues/6165) - jhogervorst
 
 ## form elements (general)
 * Consider creating a more compact form style like the iOS preferences panel. Many people have tried to add form elements to listviews to accomplish this effect but that causes a lot of issue because lists are only intended for link list navigation and can really cause formatting and click/tap issues with form elements.
