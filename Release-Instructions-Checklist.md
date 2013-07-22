@@ -35,7 +35,7 @@ To perform a test deploy:
 
 ### Do the release
 
-This assumes that you have the keys to `code.jquery.com`, if that's the case then:
+This assumes that you have the keys to `jqadmin@code.jquery.com`, if that's the case then:
 ```
 grunt release --releaseBranch=<current-branch> --releaseVersion=<version-to-release>
 ```
