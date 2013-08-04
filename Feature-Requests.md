@@ -180,7 +180,7 @@ As the project moves forward, feature pull requests will be recorded here for fu
 * [It should be possible to disable history](https://github.com/jquery/jquery-mobile/issues/5465) - jhogervorst
 
 ## select
-* [add filter to long selects](https://github.com/jquery/jquery-mobile/issues/issue/758) - naton - This may be a performance issue, but is a good idea.  [An implementation trial for same feature request](https://github.com/jquery/jquery-mobile/issues/2304) - aliok ([also here](https://github.com/jquery/jquery-mobile/issues/3571))
+* [filterable select dialog](https://github.com/jquery/jquery-mobile/issues/issue/758) - naton - This may be a performance issue, but is a good idea.  [An implementation trial for same feature request](https://github.com/jquery/jquery-mobile/issues/2304) - aliok ([also here](https://github.com/jquery/jquery-mobile/issues/3571)) - X-O ([related](https://github.com/jquery/jquery-mobile/issues/6282))
 * [horizontal alignment for multiple select menus](https://github.com/jquery/jquery-mobile/issues/issue/770) - psmiley - Perhaps look at extending the controlgroup mechanism for this
 * [change transition for selectmenu](https://github.com/jquery/jquery-mobile/issues/2018) - eugenb1
 * [SelectMenu: data-item-theme](https://github.com/jquery/jquery-mobile/pull/2321) - eugenb1
