@@ -114,6 +114,8 @@ As the project moves forward, feature pull requests will be recorded here for fu
 * [Add support for native select menus in navbars] (https://github.com/jquery/jquery-mobile/issues/2657#issuecomment-2348573) - topa
 
 ## listview
+
+* [Pagination] (https://github.com/jquery/jquery-mobile/issues/6314) - coderDem
 * [Checkbox option in 'Formatted content' list] (https://github.com/jquery/jquery-mobile/issues/5274) - Dallas187
 * [Tile layout for list items] (https://github.com/jquery/jquery-mobile/issues/4956) - vpxavier
 * [Automatically create alphabetical list item group headings](https://github.com/jquery/jquery-mobile/pull/2851) - townxelliot
