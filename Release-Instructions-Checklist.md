@@ -23,6 +23,7 @@
 * Make sure the docs footer displays correctly (value)
 * Update the page at http://code.jquery.com/ manually
 * Upload release to Microsoft CDN
+* Do pull request to update JSBIN  with current release 
 
 ## How to release with grunt (starting at 1.3-stable)
 
