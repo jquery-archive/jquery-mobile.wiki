@@ -258,3 +258,6 @@ As the project moves forward, feature pull requests will be recorded here for fu
 
 ## table widget
 * [Column-Toggle Table Widget: hide the columnBtn](https://github.com/jquery/jquery-mobile/issues/5915) - GavoteLtd
+
+## Filterable widget
+* [Filterable option to hide parent divs](https://github.com/jquery/jquery-mobile/issues/6387) - BubbaJoDog
