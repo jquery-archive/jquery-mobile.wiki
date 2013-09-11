@@ -21,7 +21,7 @@ As the project moves forward, feature pull requests will be recorded here for fu
 * [telephone icon for css sprites](https://github.com/jquery/jquery-mobile/issues/1377) - phillpafford
 * [pencil icon for css sprites](https://github.com/jquery/jquery-mobile/issues/2549) - bernesto
 * map and directions icons for css sprites - istrasoft
-* [Big three-bar icon for standard Panel showing](https://github.com/jquery/jquery-mobile/issues/5562) - salamanders
+* [Cross platform "Share This" icon](https://github.com/jquery/jquery-mobile/issues/6462) - salamanders
 
 ## icon download builder 
 * custom icon-css-sprite and corresponding JQM.css - maybe as part of the download builder - frequent
