@@ -112,6 +112,7 @@ As the project moves forward, feature pull requests will be recorded here for fu
 * [ Add submenu for data-role="navbar"] (https://github.com/jquery/jquery-mobile/issues/1582) -Sumeruter
 * [ Add support for "pageable" navbar buttons/links ] (https://github.com/jquery/jquery-mobile/issues/1677) - begmandev
 * [Add support for native select menus in navbars] (https://github.com/jquery/jquery-mobile/issues/2657#issuecomment-2348573) - topa
+* [Add additional columns](https://github.com/jquery/jquery-mobile/issues/4567) - PhilipK-ca
 
 ## listview
 
