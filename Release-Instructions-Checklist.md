@@ -25,7 +25,15 @@
 * Upload release to Microsoft CDN
 * Do pull request to update JSBIN  with current release 
 
-## How to release with grunt (starting at 1.3-stable)
+## How to release with grunt (starting at 1.4)
+This assumes that you have commit access to [jquery/codeorigin.jquery.com](https://github.com/jquery/codeorigin.jquery.com), [jquery/demos.jquerymobile.com](https://github.com/jquery/demos.jquerymobile.com) and [jquery/jquerymobile.com](https://github.com/jquery/jquerymobile.com)
+
+1. Adjust the version in [jquery/jquery-mobile](https://github.com/jquery/jquery-mobile)'s `package.json` if needed
+1. clone [jquery/jquery-release](https://github.com/jquery/jquery-release)
+1. change directory to jquery-release
+1. `node release.js --remote=jquery/jquery-mobile`
+
+## How to release with grunt (starting at 1.3-stable until 1.4)
 
 ### Test deploy
 
