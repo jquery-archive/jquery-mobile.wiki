@@ -26,51 +26,14 @@
 * Do pull request to update JSBIN  with current release 
 
 ## How to release with grunt (starting at 1.4)
+For 1.3.x release please refer to [1.3 Release script](https://github.com/jquery/jquery-mobile/wiki/1.3-Release-script)
+
 This assumes that you have commit access to [jquery/codeorigin.jquery.com](https://github.com/jquery/codeorigin.jquery.com), [jquery/demos.jquerymobile.com](https://github.com/jquery/demos.jquerymobile.com) and [jquery/jquerymobile.com](https://github.com/jquery/jquerymobile.com)
 
 1. Adjust the version in [jquery/jquery-mobile](https://github.com/jquery/jquery-mobile)'s `package.json` if needed
 1. clone [jquery/jquery-release](https://github.com/jquery/jquery-release)
 1. change directory to jquery-release
 1. `node release.js --remote=jquery/jquery-mobile`
-
-## How to release with grunt (starting at 1.3-stable until 1.4)
-
-### Test deploy
-
-To perform a test deploy:
-
-1. change the version in the `package.json` file
-1. `grunt deploy`
-
-### Do the release
-
-This assumes that you have the keys to `jqadmin@code.jquery.com`, if that's the case then:
-```
-grunt release --releaseBranch=<current-branch> --releaseVersion=<version-to-release>
-```
-
-This will assert:
-
-* that you're on the branch you say you want to release from
-* that your workspace is clean of any pending modifications
-* that you're not attempting to release a pre version
-
-Once all theses checks have passed it will:
-
-* Change the `package.json` version to the one specified in the `releaseVersion` parameter
-* Commit the version change
-* Tag the repo with `releaseVersion`
-* build the library and demos
-* Deploy them to the CDN
-* Change the version to `releaseVersion + ( patch + 1 )``pre`  
-* Commit the version change
-
-**NOTE: The last step is manual**
-
-You still need to push manually to the central repo, both the branch and the new tag:
-
-1. `git push origin <current-branch>`
-1. `git push origin <version-to-release>`
 
 ## New Year 
 When a new year comes, the following files need to be updated:
