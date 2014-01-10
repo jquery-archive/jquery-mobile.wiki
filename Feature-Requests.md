@@ -201,6 +201,7 @@ As the project moves forward, feature pull requests will be recorded here for fu
 * [Slider: options/enhancements to avoid accidental touch in compact UIs](https://github.com/jquery/jquery-mobile/issues/4067)
 * [prevent accidental slider clicks on page scroll](https://github.com/jquery/jquery-mobile/issues/4615)
 * [Rangeslider: Max value between dual sliders](https://github.com/jquery/jquery-mobile/issues/6391) - jeffkevin
+* [Slider should allow vertical orientation](https://github.com/jquery/jquery-mobile/issues/6912)
 
 ## text input
 * [controlgroup styling of vertically grouped text inputs](https://github.com/jquery/jquery-mobile/issues/1031) - codeconsole - like the iOS site login overlay
