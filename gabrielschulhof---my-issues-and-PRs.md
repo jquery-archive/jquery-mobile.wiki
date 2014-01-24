@@ -42,8 +42,10 @@ https://github.com/jquery/jquery-mobile/issues/6898
     Save scrollTop
 
 Autogrow broken in IE8 since 1.4.0
+
 https://github.com/jquery/jquery-mobile/issues/6998
 
 1.5.0:
+
 https://github.com/jquery/jquery-mobile/issues/6925
   - https://github.com/jquery/jquery-mobile/pull/6947
