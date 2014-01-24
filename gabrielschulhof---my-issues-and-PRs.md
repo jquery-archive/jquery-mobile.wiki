@@ -1,19 +1,25 @@
 Unreliable swipe:
+
 https://github.com/jquery/jquery-mobile/issues/5534
 
 Iframe reload (panel):
+
 https://github.com/jquery/jquery-mobile/issues/6885
 
 Dismissible popup closes on iOS
+
 https://github.com/jquery/jquery-mobile/issues/6961
 
 Textarea: Animate from non-zero, provide ability to turn off animation:
+
 https://github.com/jquery/jquery-mobile/issues/6700
 
 Autogrow: Initial scrollbar on FF
+
 https://github.com/jquery/jquery-mobile/issues/6996
 
 1.4.1:
+
 https://github.com/jquery/jquery-mobile/issues/6993
   - https://github.com/jquery/jquery-mobile/pull/6820
 
