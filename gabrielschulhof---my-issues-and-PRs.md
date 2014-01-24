@@ -17,6 +17,7 @@ https://github.com/jquery/jquery-mobile/issues/6700
 Autogrow: Initial scrollbar on FF
 
 https://github.com/jquery/jquery-mobile/issues/6996
+  - https://github.com/jquery/jquery-mobile/pull/6999
 
 1.4.1:
 
