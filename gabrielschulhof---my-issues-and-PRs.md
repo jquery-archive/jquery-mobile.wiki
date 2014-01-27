@@ -26,6 +26,11 @@ API: Document dialog programmatic close
 https://github.com/jquery/api.jquerymobile.com/issues/233
   - https://github.com/jquery/api.jquerymobile.com/pull/235
 
+API: document that selectmenu open-as-dialog is deprecated
+
+https://github.com/jquery/api.jquerymobile.com/issues/236
+  - https://github.com/jquery/api.jquerymobile.com/issues/237
+
 Tab inside panel
 
 https://github.com/jquery/jquery-mobile/issues/6693
