@@ -36,15 +36,20 @@ https://github.com/jquery/jquery-mobile/issues/6975
 https://github.com/jquery/jquery-mobile/issues/6965
   - https://github.com/jquery/jquery-mobile/pull/6981
 
+textarea jump-to-top
+
 https://github.com/jquery/jquery-mobile/issues/6898
   - https://github.com/jquery/jquery-mobile/pull/6988
+
     Use extra div
   - https://github.com/jquery/jquery-mobile/pull/6997
+
     Save scrollTop
 
 Autogrow broken in IE8 since 1.4.0
 
 https://github.com/jquery/jquery-mobile/issues/6998
+  - https://github.com/jquery/jquery-mobile/pull/7007
 
 1.5.0:
 
