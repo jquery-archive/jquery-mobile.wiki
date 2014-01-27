@@ -21,6 +21,10 @@ https://github.com/jquery/jquery-mobile/issues/6996
 
 1.4.1:
 
+API: Document dialog programmatic close
+
+https://github.com/jquery/api.jquerymobile.com/issues/233
+
 Tab inside panel
 
 https://github.com/jquery/jquery-mobile/issues/6693
