@@ -53,5 +53,11 @@ https://github.com/jquery/jquery-mobile/issues/6998
 
 1.5.0:
 
+Close panel on swipe:
+
 https://github.com/jquery/jquery-mobile/issues/6925
   - https://github.com/jquery/jquery-mobile/pull/6947
+
+Do not animate panel closed when navigating off-site
+
+https://github.com/jquery/jquery-mobile/issues/6878
