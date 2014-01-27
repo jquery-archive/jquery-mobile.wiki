@@ -81,3 +81,7 @@ https://github.com/jquery/jquery-mobile/issues/6925
 Do not animate panel closed when navigating off-site
 
 https://github.com/jquery/jquery-mobile/issues/6878
+
+Clean up tests/unit/events/event_core.js:
+
+https://github.com/jquery/jquery-mobile/issues/7012
