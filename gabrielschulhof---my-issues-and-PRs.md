@@ -19,7 +19,12 @@ Autogrow: Initial scrollbar on FF
 https://github.com/jquery/jquery-mobile/issues/6996
   - https://github.com/jquery/jquery-mobile/pull/6999
 
-1.4.1:
+#1.4.1:
+
+API: Warn about navigate method being low-level
+
+https://github.com/jquery/api.jquerymobile.com/issues/238
+  - https://github.com/jquery/api.jquerymobile.com/pull/239
 
 API: Document dialog programmatic close
 
@@ -71,7 +76,7 @@ Autogrow broken in IE8 since 1.4.0
 https://github.com/jquery/jquery-mobile/issues/6998
   - https://github.com/jquery/jquery-mobile/pull/7007
 
-1.5.0:
+#1.5.0:
 
 Close panel on swipe:
 
