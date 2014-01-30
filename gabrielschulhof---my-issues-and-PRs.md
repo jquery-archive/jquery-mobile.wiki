@@ -22,10 +22,6 @@ https://github.com/jquery/jquery-mobile/issues/6996
 #1.4.1:
 
 ##API:
-Warn about navigate method being low-level
-
-✓https://github.com/jquery/api.jquerymobile.com/issues/238
-  - ✓https://github.com/jquery/api.jquerymobile.com/pull/239
 
 Document dialog programmatic close
 
