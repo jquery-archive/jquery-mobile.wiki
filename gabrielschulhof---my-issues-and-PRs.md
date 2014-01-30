@@ -39,6 +39,11 @@ https://github.com/jquery/api.jquerymobile.com/issues/236
 
 ##Library
 
+Re-add tests CSS hack
+
+https://github.com/jquery/jquery-mobile/issues/7025
+  - https://github.com/jquery/jquery-mobile/issues/7026
+
 Initially hide slider tooltip
 
 https://github.com/jquery/jquery-mobile/issues/7020
