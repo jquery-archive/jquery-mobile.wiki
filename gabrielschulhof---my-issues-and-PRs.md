@@ -39,10 +39,15 @@ https://github.com/jquery/api.jquerymobile.com/issues/236
 
 ##Library
 
-Re-add tests CSS hack
+✓Re-add tests CSS hack
 
-https://github.com/jquery/jquery-mobile/issues/7025
-  - https://github.com/jquery/jquery-mobile/issues/7026
+✓https://github.com/jquery/jquery-mobile/issues/7025
+  - ✓https://github.com/jquery/jquery-mobile/issues/7026
+
+Fix slider structure CSS ref for DB
+
+https://github.com/jquery/jquery-mobile/issues/7027
+  - https://github.com/jquery/jquery-mobile/issues/7028
 
 Initially hide slider tooltip
 
