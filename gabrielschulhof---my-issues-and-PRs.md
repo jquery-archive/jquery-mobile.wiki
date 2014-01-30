@@ -21,20 +21,28 @@ https://github.com/jquery/jquery-mobile/issues/6996
 
 #1.4.1:
 
-API: Warn about navigate method being low-level
+##API:
+Warn about navigate method being low-level
 
 https://github.com/jquery/api.jquerymobile.com/issues/238
   - https://github.com/jquery/api.jquerymobile.com/pull/239
 
-API: Document dialog programmatic close
+Document dialog programmatic close
 
 https://github.com/jquery/api.jquerymobile.com/issues/233
   - https://github.com/jquery/api.jquerymobile.com/pull/235
 
-API: document that selectmenu open-as-dialog is deprecated
+document that selectmenu open-as-dialog is deprecated
 
 https://github.com/jquery/api.jquerymobile.com/issues/236
   - https://github.com/jquery/api.jquerymobile.com/issues/237
+
+##Library
+
+Initially hide slider tooltip
+
+https://github.com/jquery/jquery-mobile/issues/7020
+  - https://github.com/jquery/jquery-mobile/pull/7021
 
 Tab inside panel
 
@@ -77,6 +85,8 @@ https://github.com/jquery/jquery-mobile/issues/6998
   - https://github.com/jquery/jquery-mobile/pull/7007
 
 #1.5.0:
+
+##Library
 
 Close panel on swipe:
 
