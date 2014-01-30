@@ -39,11 +39,6 @@ https://github.com/jquery/api.jquerymobile.com/issues/236
 
 ##Library
 
-Initially hide slider tooltip
-
-https://github.com/jquery/jquery-mobile/issues/7020
-  - https://github.com/jquery/jquery-mobile/pull/7021
-
 Tab inside panel
 
 https://github.com/jquery/jquery-mobile/issues/6693
