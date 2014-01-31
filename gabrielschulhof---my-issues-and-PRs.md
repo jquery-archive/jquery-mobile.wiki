@@ -40,11 +40,6 @@ Tab inside panel
 https://github.com/jquery/jquery-mobile/issues/6693
   - https://github.com/jquery/jquery-mobile/pull/6820
 
-<a/> tags inside header should not be autoenhanced
-
-https://github.com/jquery/jquery-mobile/issues/6875
-  - https://github.com/jquery/jquery-mobile/pull/6919
-
 Flipswitch and tab key
 
 https://github.com/jquery/jquery-mobile/issues/6955
