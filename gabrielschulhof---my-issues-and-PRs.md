@@ -39,7 +39,7 @@ Collapsible option inheritance
 
 https://github.com/jquery/jquery-mobile/issues/7044
   - https://github.com/jquery/jquery-mobile/issues/7045
-  - https://github.com/jquery/jquery-mobile/issues/6735 (originally from allsteady)
+  - ✓https://github.com/jquery/jquery-mobile/issues/6735 (originally from allsteady)
 
 Tab inside panel
 
