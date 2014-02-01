@@ -35,6 +35,12 @@ https://github.com/jquery/api.jquerymobile.com/issues/236
 
 ##Library
 
+Collapsible option inheritance
+
+https://github.com/jquery/jquery-mobile/issues/7044
+  - https://github.com/jquery/jquery-mobile/issues/7045
+  - https://github.com/jquery/jquery-mobile/issues/6735 (originally from allsteady)
+
 Tab inside panel
 
 https://github.com/jquery/jquery-mobile/issues/6693
