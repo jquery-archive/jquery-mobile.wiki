@@ -35,6 +35,11 @@ https://github.com/jquery/api.jquerymobile.com/issues/236
 
 ##Library
 
+Remove popup arrow background
+
+https://github.com/jquery/jquery-mobile/issues/7037
+  - https://github.com/jquery/jquery-mobile/pull/7049
+
 Collapsible option inheritance
 
 https://github.com/jquery/jquery-mobile/issues/7044
