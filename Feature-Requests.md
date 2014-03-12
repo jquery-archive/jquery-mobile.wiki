@@ -48,6 +48,7 @@ As the project moves forward, feature pull requests will be recorded here for fu
 * [controlgroup horizontal/vertical switcher](https://github.com/jquery/jquery-mobile/issues/1574) - frequent
 
 ## core
+* [Add automation testing support (New approach)](https://github.com/jquery/jquery-mobile/issues/7241) - lastboy
 * [Right-to-Left reading order](https://github.com/jquery/jquery-mobile/issues/5167) - uqpik
 * [Add DNS Pre-fetch to Template](https://github.com/jquery/jquery-mobile/issues/1679) - codeviking
 * [Provide $.Deferred in $.mobile.changePage as well](https://github.com/jquery/jquery-mobile/issues/2098) - h-andreas
