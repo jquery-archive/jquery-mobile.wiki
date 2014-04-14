@@ -1,9 +1,9 @@
 h2. Business
 
+* "Couchdb hosting free by Couchappy":https://www.couchappy.com
 * "Monster Energy":http://mobile.monsterenergy.com
 * "Safeway":http://mobile.safeway.com/
 * "Verizon Wireless":https://m.verizonwireless.com
-* "Couchdb hosting free by Couchappy":https://www.couchappy.com
 
 h2. Education
 
