@@ -3,7 +3,7 @@ h2. Business
 * "Monster Energy":http://mobile.monsterenergy.com
 * "Safeway":http://mobile.safeway.com/
 * "Verizon Wireless":https://m.verizonwireless.com
-
+* "Couchdb hosting free by Couchappy":https://www.couchappy.com
 h2. Education
 
 (Thanks "dmoulsen":https://twitter.com/dmolsen!)
