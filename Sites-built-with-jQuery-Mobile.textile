@@ -4,6 +4,7 @@ h2. Business
 * "Safeway":http://mobile.safeway.com/
 * "Verizon Wireless":https://m.verizonwireless.com
 * "Couchdb hosting free by Couchappy":https://www.couchappy.com
+
 h2. Education
 
 (Thanks "dmoulsen":https://twitter.com/dmolsen!)
