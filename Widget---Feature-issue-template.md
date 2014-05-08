@@ -71,10 +71,10 @@ CSS
 ```
 # Checklist 
 
-[] Demos page
-[] Demos page added to menu
-[] Api PR # 
-[] update /js/index.php
-[] update /js/jquery.mobile.js
-[] check with download builder
-[] Full test coverage
+[ ] Demos page
+[ ] Demos page added to menu
+[ ] Api PR # 
+[ ] update /js/index.php
+[ ] update /js/jquery.mobile.js
+[ ] check with download builder
+[ ] Full test coverage
