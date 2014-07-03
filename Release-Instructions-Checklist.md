@@ -50,3 +50,6 @@ When a new year comes, the following files need to be updated:
 * Both /githook and /test receive a post commit ping from github whenever there is a new push to the master branch.
 * /demos contains the past stable releases
 * /demos and /demo, when visited directly, will redirect to the latest stable 
+
+# API docs
+* Run set-lib-versions.sh <core_version> <jqm_version> from the root of the API docs repo to update the examples and the resources to the appropriate core resp. jQM version.
