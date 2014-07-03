@@ -53,7 +53,7 @@ When a new year comes, the following files need to be updated:
 
 # API docs
 * Run set-lib-versions.sh <core_version> <jqm_version> from the root of the API docs repo to update the examples and the resources to the appropriate core resp. jQM version.
-* This should update 234 files as follows:
+* This should update *234* files (number correct for 1.4.2 -> 1.4.3) as follows:
   * entries2html.xsl
   * entries/mobileinit.xml
   * entries/pagecontainer.xml
