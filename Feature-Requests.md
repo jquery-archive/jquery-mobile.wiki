@@ -57,6 +57,8 @@ As the project moves forward, feature pull requests will be recorded here for fu
 * [$.mobile.autoInitialize](https://github.com/jquery/jquery-mobile/pull/956) - toreym - defer page initialization until invoked
 * [Add version check and exception for jQuery version ](https://github.com/jquery/jquery-mobile/issues/issue/565) - umbrae 
 * Ability to enhance a subset of HTML automatically [sdhull](https://github.com/jquery/jquery-mobile/issues/1799) and [arsduo ](https://github.com/jquery/jquery-mobile/pull/1732)
+  
+  **Note:** I believe we've satisfied this feature request
 * [Provide a user friendly method to set global options
 ](https://github.com/jquery/jquery-mobile/issues/1880) - gseguin 
 * [Allow execution of script in header on pageLoad](https://github.com/jquery/jquery-mobile/issues/2693)
