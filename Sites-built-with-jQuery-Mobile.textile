@@ -72,3 +72,6 @@ h2. Open Source Projects
 
 h2. Travel
 * "Go Select":https://www.smartdestinations.com/mobile/
+
+h2. Torrents
+* "YIFY Torrents Mobile":http://yify.bl.ee
