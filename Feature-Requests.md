@@ -144,6 +144,7 @@ As the project moves forward, feature pull requests will be recorded here for fu
 * [Make it possible to set iconpos="left" on list items](https://github.com/jquery/jquery-mobile/pull/3157)
 * [Option to configure default icon for listview](https://github.com/jquery/jquery-mobile/issues/4570) - stevegrove
 * [Support arbitrary filtering via exposing a method filtering items based on a callback](https://github.com/jquery/jquery-mobile/issues/5930) 
+* [Allow split "button" radio and checkbox](https://github.com/jquery/jquery-mobile/issues/7557) - frequent
 
 ## navigation
 * [Pull down to refresh / Pull up to load more](https://github.com/jquery/jquery-mobile/issues/5479)
