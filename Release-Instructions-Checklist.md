@@ -60,4 +60,6 @@ When a new year comes, the following files need to be updated:
   * pages/tabs.html
   * resources/icons-list.html
   * resources/results.php
+  * resources/confirm.html
+  * resources/us.html
   * all examples in resources folder (usually resources/widget_name_or_function_name/*.html)
