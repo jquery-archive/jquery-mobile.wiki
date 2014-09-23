@@ -264,6 +264,7 @@ As the project moves forward, feature pull requests will be recorded here for fu
 * [Panel slide drag and snap back](https://github.com/jquery/jquery-mobile/issues/5876) - renatosousafilho
 * [Provide scrolling withing Panels](https://github.com/jquery/jquery-mobile/issues/6156) - gzunino
 * [Sticky footer inside Panels] (https://github.com/jquery/jquery-mobile/issues/6285)
+* [Show left and right panels simultaneously](https://github.com/jquery/jquery-mobile/issues/7704)
 
 ## table widget
 * [Column-Toggle Table Widget: hide the columnBtn](https://github.com/jquery/jquery-mobile/issues/5915) - GavoteLtd
