@@ -11,3 +11,4 @@ Current Goals:
 * Add support for multiple page containers 
 * Create separate auto enhancement module
 * fall back to standard hash handling if you fail to find the internal widget to ```open()``` (comply with spec)
+* Separate out click handler
