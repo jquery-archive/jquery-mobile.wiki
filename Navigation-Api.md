@@ -11,4 +11,8 @@ Current Goals:
 * Add support for multiple page containers 
 * Create separate auto enhancement module
 * fall back to standard hash handling if you fail to find the internal widget to ```open()``` (comply with spec)
+* implement linking to ids ( deep linking ) for scrolling to a position the same as the browsers do already
 * Separate out click handler
+
+Questions:
+If the initial hash contains the id of a widget should we open that widget?
