@@ -15,4 +15,7 @@ Current Goals:
 * Separate out click handler
 
 Questions:
-If the initial hash contains the id of a widget should we open that widget?
+- If the initial hash contains the id of a widget should we open that widget?
+
+    Answer(s):
+  - @gabrielschulhof: Yes, because that means deep linking was allowed during the initial opening of the widget.
