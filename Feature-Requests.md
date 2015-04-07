@@ -106,9 +106,9 @@ As the project moves forward, feature pull requests will be recorded here for fu
 * [Dialog's parent page shouldn't be removed when dialog is open](https://github.com/jquery/jquery-mobile/issues/2558) - kurteknikk
 
 ## popup
-* [Popups can not be defined outside the page they're used in](https://github.com/jquery/jquery-mobile/issues/4565) - AlexHowansky
+* ✓ [Popups can not be defined outside the page they're used in](https://github.com/jquery/jquery-mobile/issues/4565) - AlexHowansky
 * [Popup doesn't take into account positionTo on resize](https://github.com/jquery/jquery-mobile/issues/4905) - DzenisevichK
-* [Prevent popup from closing when you click outside popup](https://github.com/jquery/jquery-mobile/issues/4727) - arschmitz
+* ✓ [Prevent popup from closing when you click outside popup](https://github.com/jquery/jquery-mobile/issues/4727) - arschmitz
 * [fallback alert/confirm on popups](https://github.com/jquery/jquery-mobile/issues/4649) - frequent
 * [limit scroll while popup is open](https://github.com/jquery/jquery-mobile/issues/5070) - damiantaylor
 * [Creating a possibility to have horizontal forms in popups](https://github.com/jquery/jquery-mobile/issues/5946)
