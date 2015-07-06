@@ -272,6 +272,7 @@ As the project moves forward, feature pull requests will be recorded here for fu
 
 ## Filterable widget
 * [Filterable option to hide parent divs](https://github.com/jquery/jquery-mobile/issues/6387) - BubbaJoDog
+* [Add a data-no-filter attribute](https://github.com/jquery/jquery-mobile/issues/8184) - carsonip
 
 ## Page
 * [move resetActivePageHeight() to page widget and trigger "pageresize" event](https://github.com/jquery/jquery-mobile/issues/7386#issuecomment-42935170) - DzenisevichK
