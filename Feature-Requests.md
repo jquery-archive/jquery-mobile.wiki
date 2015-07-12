@@ -276,3 +276,6 @@ As the project moves forward, feature pull requests will be recorded here for fu
 
 ## Page
 * [move resetActivePageHeight() to page widget and trigger "pageresize" event](https://github.com/jquery/jquery-mobile/issues/7386#issuecomment-42935170) - DzenisevichK
+
+## Hover zone
+* ability to change the "collision" of a hover, relative to the element, for example, you could make it 3 pixels larger or 8 pixels smaller. This will allow developers to create more "user-friendly" hovering.  - ferrat1
